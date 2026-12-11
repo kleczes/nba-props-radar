@@ -3,14 +3,14 @@
   "known_injuries": {
     "24": [
       "Keldon Johnson (Out)",
+      "Jayden Quaintance (Out)",
       "Tobias Harris (Out)",
-      "Luke Kornet (Out)",
-      "Jayden Quaintance (Out)"
+      "Luke Kornet (Out)"
     ],
     "2": []
   },
   "alerted_poly_keys": [],
-  "last_poly_scan_ts": 1796992530.095247,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1796998932.019561,
+  "last_heartbeat_hour": 15,
   "no_games_notified": false
 }
