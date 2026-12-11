@@ -2,15 +2,15 @@
   "game_date": "2026-12-11",
   "known_injuries": {
     "24": [
-      "Keldon Johnson (Out)",
+      "Luke Kornet (Out)",
       "Tobias Harris (Out)",
       "Jayden Quaintance (Out)",
-      "Luke Kornet (Out)"
+      "Keldon Johnson (Out)"
     ],
     "2": []
   },
   "alerted_poly_keys": [],
-  "last_poly_scan_ts": 1797019009.292026,
-  "last_heartbeat_hour": 20,
+  "last_poly_scan_ts": 1797022667.1533785,
+  "last_heartbeat_hour": 21,
   "no_games_notified": false
 }
