@@ -1,0 +1,47 @@
+name: NBA Player Props & Lineup Radar
+
+on:
+  schedule:
+    # Co 5 minut od 09:00 CET do 02:55 CET (czasy podane w UTC)
+    - cron: '*/5 8-23 * * *'
+    - cron: '*/5 0-1 * * *'
+  workflow_dispatch:
+    inputs:
+      force_full_report:
+        description: 'Wymuś pełny raport TOP 3 + Polymarket od razu'
+        required: false
+        default: 'true'
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz kod repozytorium
+        uses: actions/checkout@v4
+
+      - name: Skonfiguruj Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Zainstaluj biblioteki
+        run: pip install -r requirements.txt
+
+      - name: Uruchom analizę i monitor
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE_FULL_REPORT: ${{ github.event.inputs.force_full_report || 'false' }}
+        run: python nba_bot.py
+
+      - name: Zapisz stan pamięci (state.json)
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add -A state.json
+          git diff --staged --quiet || (git commit -m "chore: update radar state" && git push)
