@@ -8,14 +8,14 @@
       "Tristan Vukcevic (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
-      "Kyle Kuzma (Out)"
+      "Kyle Kuzma (Out)",
+      "Myles Turner (Out)"
     ],
     "29": [
-      "Ty Jerome (Out)",
-      "Richie Saunders (Out)",
       "Cameron Boozer (Out)",
-      "GG Jackson (Out)"
+      "Richie Saunders (Out)",
+      "GG Jackson (Out)",
+      "Ty Jerome (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -24,13 +24,13 @@
       "Mark Williams (Out)"
     ],
     "5": [
-      "Norchad Omier (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Norchad Omier (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)",
-      "Dean Wade (Out)",
-      "Jaylen Brown (Out)"
+      "Jaylen Brown (Out)",
+      "Dean Wade (Out)"
     ],
     "14": [],
     "18": [
@@ -38,42 +38,42 @@
       "Jordan Clarkson (Out)"
     ],
     "26": [
-      "Jaren Jackson Jr. (Out)",
       "Svi Mykhailiuk (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Jaren Jackson Jr. (Out)"
     ],
     "19": [
+      "Paolo Banchero (Out)",
       "Izaiyah Nelson (Out)",
       "Noah Penda (Out)",
-      "Jonathan Isaac (Out)",
-      "Paolo Banchero (Out)"
+      "Jonathan Isaac (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
-      "Moses Moody (Out)",
       "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)"
+      "Kristaps Porzingis (Out)",
+      "Moses Moody (Out)"
     ],
     "16": [
-      "Donte DiVincenzo (Out)",
+      "LaMelo Ball (Out)",
       "Anthony Edwards (Out)",
-      "Jaylen Clark (Out)",
-      "LaMelo Ball (Out)"
+      "Donte DiVincenzo (Out)",
+      "Jaylen Clark (Out)"
     ],
     "1": [
       "CJ McCollum (Out)",
       "Asa Newell (Out)",
-      "Henri Veesaar (Out)",
+      "Luguentz Dort (Out)",
       "Mouhamed Gueye (Out)",
-      "Luguentz Dort (Out)"
+      "Henri Veesaar (Out)"
     ],
     "22": [
+      "Shaedon Sharpe (Out)",
       "Vit Krejci (Out)",
       "Jrue Holiday (Out)",
-      "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)"
+      "Damian Lillard (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -105,6 +105,6 @@
     "7757522_OVER"
   ],
   "last_poly_scan_ts": 1797087252.6036985,
-  "last_heartbeat_hour": 15,
+  "last_heartbeat_hour": 16,
   "no_games_notified": false
 }
