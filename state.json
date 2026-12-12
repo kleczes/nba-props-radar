@@ -4,18 +4,18 @@
     "27": [
       "Jamir Watkins (Out)",
       "Felix Okpara (Suspension)",
-      "Justin Champagnie (Out)",
-      "Tristan Vukcevic (Out)"
+      "Tristan Vukcevic (Out)",
+      "Justin Champagnie (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
-      "Kyle Kuzma (Out)"
+      "Kyle Kuzma (Out)",
+      "Myles Turner (Out)"
     ],
     "29": [
       "GG Jackson (Out)",
-      "Ty Jerome (Out)",
       "Richie Saunders (Out)",
-      "Cameron Boozer (Out)"
+      "Cameron Boozer (Out)",
+      "Ty Jerome (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -24,13 +24,13 @@
       "Mark Williams (Out)"
     ],
     "5": [
-      "Norchad Omier (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Norchad Omier (Out)"
     ],
     "20": [
-      "Jaylen Brown (Out)",
       "Dean Wade (Out)",
-      "Ariel Hukporti (Out)"
+      "Ariel Hukporti (Out)",
+      "Jaylen Brown (Out)"
     ],
     "14": [],
     "18": [
@@ -38,65 +38,69 @@
       "Jordan Clarkson (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
       "Jaren Jackson Jr. (Out)",
+      "Josh Green (Out)",
       "Svi Mykhailiuk (Out)"
     ],
     "19": [
       "Noah Penda (Out)",
-      "Jonathan Isaac (Out)",
+      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
-      "Izaiyah Nelson (Out)"
+      "Jonathan Isaac (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
+      "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
-      "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)"
+      "Moses Moody (Out)"
     ],
     "16": [
-      "LaMelo Ball (Out)",
       "Anthony Edwards (Out)",
+      "LaMelo Ball (Out)",
       "Jaylen Clark (Out)",
       "Donte DiVincenzo (Out)"
     ],
     "1": [
+      "Henri Veesaar (Out)",
       "Asa Newell (Out)",
-      "CJ McCollum (Out)",
-      "Mouhamed Gueye (Out)",
       "Luguentz Dort (Out)",
-      "Henri Veesaar (Out)"
+      "Mouhamed Gueye (Out)",
+      "CJ McCollum (Out)"
     ],
     "22": [
+      "Vit Krejci (Out)",
       "Jrue Holiday (Out)",
-      "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)",
-      "Vit Krejci (Out)"
+      "Damian Lillard (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7757554_OVER",
-    "7757769_UNDER",
-    "7757525_OVER",
-    "7757324_OVER",
-    "7757563_OVER",
-    "7758152_OVER",
-    "7757970_OVER",
-    "7760741_OVER",
-    "7760606_OVER",
-    "7757831_OVER",
-    "7761954_UNDER",
-    "7757522_OVER",
-    "7761100_OVER",
-    "7760625_OVER",
-    "7757814_OVER",
-    "7757784_UNDER",
     "7760609_OVER",
-    "7760613_OVER"
+    "7761954_UNDER",
+    "7757784_UNDER",
+    "7763130_UNDER",
+    "7757814_OVER",
+    "7760625_OVER",
+    "7757318_OVER",
+    "7757525_OVER",
+    "7757769_UNDER",
+    "7757970_OVER",
+    "7757522_OVER",
+    "7760606_OVER",
+    "7760613_OVER",
+    "7757831_OVER",
+    "7761100_OVER",
+    "7757563_OVER",
+    "7757324_OVER",
+    "7757554_OVER",
+    "7763118_UNDER",
+    "7758152_OVER",
+    "7762240_OVER",
+    "7760741_OVER"
   ],
-  "last_poly_scan_ts": 1797075231.051411,
-  "last_heartbeat_hour": 12,
+  "last_poly_scan_ts": 1797078786.5935104,
+  "last_heartbeat_hour": 13,
   "no_games_notified": false
 }
