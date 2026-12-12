@@ -7,15 +7,15 @@
       "Justin Champagnie (Out)"
     ],
     "15": [
+      "Kyle Kuzma (Out)",
       "Gary Trent Jr. (Out)",
-      "Myles Turner (Out)",
-      "Kyle Kuzma (Out)"
+      "Myles Turner (Out)"
     ],
     "29": [
       "Cameron Boozer (Out)",
-      "GG Jackson (Out)",
+      "Richie Saunders (Out)",
       "Ty Jerome (Out)",
-      "Richie Saunders (Out)"
+      "GG Jackson (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -24,59 +24,59 @@
       "Mark Williams (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Norchad Omier (Out)"
+      "Norchad Omier (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "20": [
-      "Ariel Hukporti (Out)",
       "Dean Wade (Out)",
-      "Jaylen Brown (Out)"
+      "Jaylen Brown (Out)",
+      "Ariel Hukporti (Out)"
     ],
     "14": [
       "Pelle Larsson (Out)"
     ],
     "18": [
-      "Jordan Clarkson (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Jordan Clarkson (Out)"
     ],
     "26": [
-      "Svi Mykhailiuk (Out)",
+      "Josh Green (Out)",
       "Jaren Jackson Jr. (Out)",
-      "Josh Green (Out)"
+      "Svi Mykhailiuk (Out)"
     ],
     "19": [
       "Paolo Banchero (Out)",
-      "Izaiyah Nelson (Out)",
       "Jonathan Isaac (Out)",
-      "Noah Penda (Out)"
+      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
-      "Draymond Green (Out)",
       "Jimmy Butler III (Out)",
-      "Moses Moody (Out)"
+      "Draymond Green (Out)",
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "16": [
+      "Anthony Edwards (Out)",
       "LaMelo Ball (Out)",
       "Jaylen Clark (Out)",
-      "Donte DiVincenzo (Out)",
-      "Anthony Edwards (Out)"
+      "Donte DiVincenzo (Out)"
     ],
     "1": [
-      "CJ McCollum (Out)",
       "Asa Newell (Out)",
-      "Mouhamed Gueye (Out)",
+      "CJ McCollum (Out)",
       "Henri Veesaar (Out)",
-      "Luguentz Dort (Out)"
+      "Luguentz Dort (Out)",
+      "Mouhamed Gueye (Out)"
     ],
     "22": [
-      "Shaedon Sharpe (Out)",
-      "Jrue Holiday (Out)",
+      "Vit Krejci (Out)",
       "Damian Lillard (Out)",
-      "Vit Krejci (Out)"
+      "Jrue Holiday (Out)",
+      "Shaedon Sharpe (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -141,6 +141,6 @@
     "7763118_UNDER"
   ],
   "last_poly_scan_ts": 1797112279.6621876,
-  "last_heartbeat_hour": 22,
+  "last_heartbeat_hour": 23,
   "no_games_notified": false
 }
