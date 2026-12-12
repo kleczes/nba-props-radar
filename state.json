@@ -2,20 +2,20 @@
   "game_date": "2026-12-12",
   "known_injuries": {
     "27": [
-      "Tristan Vukcevic (Out)",
       "Justin Champagnie (Out)",
+      "Felix Okpara (Suspension)",
       "Jamir Watkins (Out)",
-      "Felix Okpara (Suspension)"
+      "Tristan Vukcevic (Out)"
     ],
     "15": [
       "Myles Turner (Out)",
       "Kyle Kuzma (Out)"
     ],
     "29": [
-      "GG Jackson (Out)",
       "Ty Jerome (Out)",
+      "Richie Saunders (Out)",
       "Cameron Boozer (Out)",
-      "Richie Saunders (Out)"
+      "GG Jackson (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -24,85 +24,87 @@
       "Mark Williams (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Norchad Omier (Out)"
+      "Norchad Omier (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "20": [
+      "Ariel Hukporti (Out)",
       "Dean Wade (Out)",
-      "Jaylen Brown (Out)",
-      "Ariel Hukporti (Out)"
+      "Jaylen Brown (Out)"
     ],
     "14": [],
     "18": [
-      "Jordan Clarkson (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Jordan Clarkson (Out)"
     ],
     "26": [
       "Jaren Jackson Jr. (Out)",
-      "Josh Green (Out)",
-      "Svi Mykhailiuk (Out)"
+      "Svi Mykhailiuk (Out)",
+      "Josh Green (Out)"
     ],
     "19": [
       "Izaiyah Nelson (Out)",
-      "Jonathan Isaac (Out)",
       "Noah Penda (Out)",
+      "Jonathan Isaac (Out)",
       "Paolo Banchero (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
       "Moses Moody (Out)",
-      "Jimmy Butler III (Out)"
+      "Jimmy Butler III (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "16": [
-      "LaMelo Ball (Out)",
-      "Jaylen Clark (Out)",
       "Donte DiVincenzo (Out)",
-      "Anthony Edwards (Out)"
+      "Anthony Edwards (Out)",
+      "Jaylen Clark (Out)",
+      "LaMelo Ball (Out)"
     ],
     "1": [
-      "Mouhamed Gueye (Out)",
-      "Luguentz Dort (Out)",
-      "Asa Newell (Out)",
       "CJ McCollum (Out)",
-      "Henri Veesaar (Out)"
+      "Asa Newell (Out)",
+      "Henri Veesaar (Out)",
+      "Mouhamed Gueye (Out)",
+      "Luguentz Dort (Out)"
     ],
     "22": [
-      "Damian Lillard (Out)",
       "Vit Krejci (Out)",
       "Jrue Holiday (Out)",
+      "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7761100_OVER",
-    "7757554_OVER",
-    "7757831_OVER",
-    "7757522_OVER",
-    "7761062_OVER",
-    "7758152_OVER",
-    "7757784_UNDER",
-    "7761954_UNDER",
-    "7763130_UNDER",
-    "7760609_OVER",
-    "7757318_OVER",
-    "7757769_UNDER",
-    "7757970_OVER",
     "7757324_OVER",
-    "7757814_OVER",
+    "7758152_OVER",
+    "7760741_OVER",
+    "7762240_OVER",
+    "7763118_UNDER",
+    "7760606_OVER",
+    "7762601_OVER",
+    "7761062_OVER",
+    "7757318_OVER",
     "7760613_OVER",
     "7757563_OVER",
+    "7757769_UNDER",
+    "7761100_OVER",
     "7757525_OVER",
-    "7760606_OVER",
-    "7760741_OVER",
+    "7757554_OVER",
+    "7763839_OVER",
+    "7757831_OVER",
+    "7757970_OVER",
+    "7761954_UNDER",
+    "7757814_OVER",
+    "7760609_OVER",
+    "7757784_UNDER",
     "7760625_OVER",
-    "7763118_UNDER",
-    "7762240_OVER",
-    "7763839_OVER"
+    "7762489_OVER",
+    "7763130_UNDER",
+    "7757522_OVER"
   ],
-  "last_poly_scan_ts": 1797083747.463476,
-  "last_heartbeat_hour": 14,
+  "last_poly_scan_ts": 1797087252.6036985,
+  "last_heartbeat_hour": 15,
   "no_games_notified": false
 }
