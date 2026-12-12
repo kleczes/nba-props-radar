@@ -2,9 +2,9 @@
   "game_date": "2026-12-12",
   "known_injuries": {
     "27": [
+      "Tristan Vukcevic (Out)",
       "Justin Champagnie (Out)",
       "Felix Okpara (Suspension)",
-      "Tristan Vukcevic (Out)",
       "Jamir Watkins (Out)"
     ],
     "15": [
@@ -12,10 +12,10 @@
       "Myles Turner (Out)"
     ],
     "29": [
-      "Cameron Boozer (Out)",
+      "Richie Saunders (Out)",
       "GG Jackson (Out)",
-      "Ty Jerome (Out)",
-      "Richie Saunders (Out)"
+      "Cameron Boozer (Out)",
+      "Ty Jerome (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -28,9 +28,9 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "20": [
+      "Dean Wade (Out)",
       "Jaylen Brown (Out)",
-      "Ariel Hukporti (Out)",
-      "Dean Wade (Out)"
+      "Ariel Hukporti (Out)"
     ],
     "14": [],
     "18": [
@@ -38,23 +38,23 @@
       "Miles McBride (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
       "Jaren Jackson Jr. (Out)",
-      "Svi Mykhailiuk (Out)"
+      "Svi Mykhailiuk (Out)",
+      "Josh Green (Out)"
     ],
     "19": [
+      "Noah Penda (Out)",
       "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)"
+      "Izaiyah Nelson (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
+      "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
-      "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)"
+      "Moses Moody (Out)"
     ],
     "16": [
       "LaMelo Ball (Out)",
@@ -72,27 +72,31 @@
     "22": [
       "Jrue Holiday (Out)",
       "Vit Krejci (Out)",
-      "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)"
+      "Shaedon Sharpe (Out)",
+      "Damian Lillard (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7760625_OVER",
     "7757814_OVER",
-    "7760613_OVER",
-    "7760606_OVER",
-    "7760609_OVER",
     "7761954_UNDER",
-    "7760741_OVER",
-    "7757324_OVER",
-    "7757769_UNDER",
-    "7757831_OVER",
+    "7757784_UNDER",
+    "7757554_OVER",
+    "7760613_OVER",
+    "7757525_OVER",
+    "7757563_OVER",
     "7757522_OVER",
     "7758152_OVER",
-    "7757784_UNDER",
-    "7757525_OVER"
+    "7757324_OVER",
+    "7757769_UNDER",
+    "7757970_OVER",
+    "7760625_OVER",
+    "7760609_OVER",
+    "7757831_OVER",
+    "7760741_OVER",
+    "7761100_OVER",
+    "7760606_OVER"
   ],
-  "last_poly_scan_ts": 1797066609.9214869,
-  "last_heartbeat_hour": 10,
+  "last_poly_scan_ts": 1797071290.4417343,
+  "last_heartbeat_hour": 11,
   "no_games_notified": false
 }
