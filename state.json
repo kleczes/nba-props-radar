@@ -2,19 +2,19 @@
   "game_date": "2026-12-12",
   "known_injuries": {
     "27": [
-      "Tristan Vukcevic (Out)",
       "Jamir Watkins (Out)",
-      "Justin Champagnie (Out)"
+      "Justin Champagnie (Out)",
+      "Tristan Vukcevic (Out)"
     ],
     "15": [
       "Kyle Kuzma (Out)",
       "Myles Turner (Out)"
     ],
     "29": [
-      "Cameron Boozer (Out)",
-      "Richie Saunders (Out)",
       "Ty Jerome (Out)",
-      "GG Jackson (Out)"
+      "GG Jackson (Out)",
+      "Richie Saunders (Out)",
+      "Cameron Boozer (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -23,20 +23,20 @@
       "Mark Williams (Out)"
     ],
     "5": [
-      "Norchad Omier (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Norchad Omier (Out)"
     ],
     "20": [
-      "Dean Wade (Out)",
       "Ariel Hukporti (Out)",
+      "Dean Wade (Out)",
       "Jaylen Brown (Out)"
     ],
     "14": [
       "Pelle Larsson (Out)"
     ],
     "18": [
-      "Jordan Clarkson (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Jordan Clarkson (Out)"
     ],
     "26": [
       "Svi Mykhailiuk (Out)",
@@ -45,37 +45,37 @@
     ],
     "19": [
       "Jonathan Isaac (Out)",
-      "Noah Penda (Out)",
       "Izaiyah Nelson (Out)",
+      "Noah Penda (Out)",
       "Paolo Banchero (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
-      "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)",
       "Draymond Green (Out)",
-      "Jimmy Butler III (Out)"
+      "Kristaps Porzingis (Out)",
+      "Jimmy Butler III (Out)",
+      "Moses Moody (Out)"
     ],
     "16": [
       "LaMelo Ball (Out)",
+      "Donte DiVincenzo (Out)",
       "Jaylen Clark (Out)",
-      "Anthony Edwards (Out)",
-      "Donte DiVincenzo (Out)"
+      "Anthony Edwards (Out)"
     ],
     "1": [
-      "Henri Veesaar (Out)",
+      "Mouhamed Gueye (Out)",
+      "Luguentz Dort (Out)",
       "CJ McCollum (Out)",
       "Asa Newell (Out)",
-      "Luguentz Dort (Out)",
-      "Mouhamed Gueye (Out)"
+      "Henri Veesaar (Out)"
     ],
     "22": [
-      "Vit Krejci (Out)",
       "Shaedon Sharpe (Out)",
       "Jrue Holiday (Out)",
-      "Damian Lillard (Out)"
+      "Damian Lillard (Out)",
+      "Vit Krejci (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -124,6 +124,6 @@
     "7762352_OVER"
   ],
   "last_poly_scan_ts": 1797105161.2284398,
-  "last_heartbeat_hour": 20,
+  "last_heartbeat_hour": 21,
   "no_games_notified": false
 }
