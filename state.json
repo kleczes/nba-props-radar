@@ -2,20 +2,20 @@
   "game_date": "2026-12-12",
   "known_injuries": {
     "27": [
+      "Justin Champagnie (Out)",
       "Tristan Vukcevic (Out)",
-      "Jamir Watkins (Out)",
-      "Justin Champagnie (Out)"
+      "Jamir Watkins (Out)"
     ],
     "15": [
+      "Myles Turner (Out)",
       "Kyle Kuzma (Out)",
-      "Gary Trent Jr. (Out)",
-      "Myles Turner (Out)"
+      "Gary Trent Jr. (Out)"
     ],
     "29": [
       "Cameron Boozer (Out)",
-      "Richie Saunders (Out)",
       "Ty Jerome (Out)",
-      "GG Jackson (Out)"
+      "GG Jackson (Out)",
+      "Richie Saunders (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -28,9 +28,9 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "20": [
-      "Dean Wade (Out)",
       "Jaylen Brown (Out)",
-      "Ariel Hukporti (Out)"
+      "Ariel Hukporti (Out)",
+      "Dean Wade (Out)"
     ],
     "14": [
       "Pelle Larsson (Out)"
@@ -40,15 +40,16 @@
       "Jordan Clarkson (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
       "Jaren Jackson Jr. (Out)",
-      "Svi Mykhailiuk (Out)"
+      "Svi Mykhailiuk (Out)",
+      "Josh Green (Out)"
     ],
     "19": [
+      "Alex Morales (Out)",
+      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
-      "Jonathan Isaac (Out)",
       "Noah Penda (Out)",
-      "Izaiyah Nelson (Out)"
+      "Jonathan Isaac (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
@@ -66,81 +67,93 @@
       "Donte DiVincenzo (Out)"
     ],
     "1": [
+      "Henri Veesaar (Out)",
       "Asa Newell (Out)",
       "CJ McCollum (Out)",
-      "Henri Veesaar (Out)",
       "Luguentz Dort (Out)",
       "Mouhamed Gueye (Out)"
     ],
     "22": [
+      "Shaedon Sharpe (Out)",
       "Vit Krejci (Out)",
-      "Damian Lillard (Out)",
       "Jrue Holiday (Out)",
-      "Shaedon Sharpe (Out)"
+      "Damian Lillard (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7758244_OVER",
-    "7757769_UNDER",
-    "7757331_OVER",
-    "7757801_OVER",
-    "7761044_OVER",
-    "7757814_OVER",
-    "7757563_OVER",
-    "7762002_OVER",
-    "7762507_UNDER",
-    "7761950_OVER",
-    "7763130_UNDER",
-    "7757771_OVER",
-    "7762582_UNDER",
-    "7757831_OVER",
-    "7757524_OVER",
-    "7760613_OVER",
-    "7762247_OVER",
-    "7760741_OVER",
-    "7762547_UNDER",
-    "7758230_OVER",
-    "7762343_OVER",
-    "7758152_OVER",
-    "7762363_OVER",
-    "7762352_OVER",
-    "7757522_OVER",
-    "7758221_OVER",
-    "7758071_OVER",
-    "7758173_OVER",
-    "7762601_OVER",
     "7761954_UNDER",
-    "7760609_OVER",
-    "7764795_OVER",
-    "7760606_OVER",
-    "7761100_OVER",
-    "7757970_OVER",
-    "7757962_OVER",
-    "7757318_OVER",
-    "7757525_OVER",
-    "7757784_UNDER",
-    "7760625_OVER",
-    "7757554_OVER",
-    "7762404_OVER",
-    "7762489_OVER",
-    "7762395_OVER",
-    "7762307_UNDER",
-    "7757781_OVER",
+    "7762247_OVER",
     "7757324_OVER",
-    "7762227_UNDER",
-    "7763110_UNDER",
-    "7762240_OVER",
-    "7758048_OVER",
+    "7758071_OVER",
+    "7757325_OVER",
+    "7757554_OVER",
+    "7762825_OVER",
     "7761190_OVER",
-    "7757322_OVER",
-    "7772913_UNDER",
-    "7762323_OVER",
+    "7762352_OVER",
     "7763839_OVER",
-    "7762243_OVER",
+    "7757524_OVER",
+    "7757330_OVER",
+    "7761950_OVER",
+    "7760609_OVER",
+    "7763118_UNDER",
+    "7757771_OVER",
+    "7761044_OVER",
+    "7758230_OVER",
+    "7757317_OVER",
     "7761062_OVER",
-    "7763118_UNDER"
+    "7762404_OVER",
+    "7762395_OVER",
+    "7762601_OVER",
+    "7762002_OVER",
+    "7758244_OVER",
+    "7758152_OVER",
+    "7760606_OVER",
+    "7757525_OVER",
+    "7757318_OVER",
+    "7757526_OVER",
+    "7761100_OVER",
+    "7758207_OVER",
+    "7760741_OVER",
+    "7762323_OVER",
+    "7757831_OVER",
+    "7757522_OVER",
+    "7757875_OVER",
+    "7757781_OVER",
+    "7762363_OVER",
+    "7762489_OVER",
+    "7757563_OVER",
+    "7762240_OVER",
+    "7757962_OVER",
+    "7757814_OVER",
+    "7758221_OVER",
+    "7764795_OVER",
+    "7772913_UNDER",
+    "7762582_UNDER",
+    "7760625_OVER",
+    "7763130_UNDER",
+    "7757784_UNDER",
+    "7757911_OVER",
+    "7762304_OVER",
+    "7757970_OVER",
+    "7757801_OVER",
+    "7762307_UNDER",
+    "7762343_OVER",
+    "7763110_UNDER",
+    "7758048_OVER",
+    "7757765_OVER",
+    "7758338_OVER",
+    "7757331_OVER",
+    "7762547_UNDER",
+    "7762227_UNDER",
+    "7760613_OVER",
+    "7762243_OVER",
+    "7762507_UNDER",
+    "7757769_UNDER",
+    "7758173_OVER",
+    "7757322_OVER",
+    "7760618_OVER"
   ],
-  "last_poly_scan_ts": 1797112279.6621876,
-  "last_heartbeat_hour": 23,
+  "last_poly_scan_ts": 1797119005.740407,
+  "last_heartbeat_hour": 0,
   "no_games_notified": false
 }
