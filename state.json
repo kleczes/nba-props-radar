@@ -12,10 +12,10 @@
       "Myles Turner (Out)"
     ],
     "29": [
-      "Cameron Boozer (Out)",
-      "Richie Saunders (Out)",
+      "Ty Jerome (Out)",
       "GG Jackson (Out)",
-      "Ty Jerome (Out)"
+      "Richie Saunders (Out)",
+      "Cameron Boozer (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -24,8 +24,8 @@
       "Mark Williams (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Norchad Omier (Out)"
+      "Norchad Omier (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)",
@@ -34,77 +34,83 @@
     ],
     "14": [],
     "18": [
-      "Miles McBride (Out)",
-      "Jordan Clarkson (Out)"
+      "Jordan Clarkson (Out)",
+      "Miles McBride (Out)"
     ],
     "26": [
-      "Svi Mykhailiuk (Out)",
       "Josh Green (Out)",
-      "Jaren Jackson Jr. (Out)"
+      "Jaren Jackson Jr. (Out)",
+      "Svi Mykhailiuk (Out)"
     ],
     "19": [
-      "Paolo Banchero (Out)",
       "Izaiyah Nelson (Out)",
+      "Jonathan Isaac (Out)",
       "Noah Penda (Out)",
-      "Jonathan Isaac (Out)"
+      "Paolo Banchero (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
       "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
-      "Moses Moody (Out)"
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "16": [
-      "LaMelo Ball (Out)",
+      "Jaylen Clark (Out)",
       "Anthony Edwards (Out)",
-      "Donte DiVincenzo (Out)",
-      "Jaylen Clark (Out)"
+      "LaMelo Ball (Out)",
+      "Donte DiVincenzo (Out)"
     ],
     "1": [
-      "CJ McCollum (Out)",
+      "Henri Veesaar (Out)",
       "Asa Newell (Out)",
       "Luguentz Dort (Out)",
       "Mouhamed Gueye (Out)",
-      "Henri Veesaar (Out)"
+      "CJ McCollum (Out)"
     ],
     "22": [
-      "Shaedon Sharpe (Out)",
-      "Vit Krejci (Out)",
       "Jrue Holiday (Out)",
-      "Damian Lillard (Out)"
+      "Vit Krejci (Out)",
+      "Damian Lillard (Out)",
+      "Shaedon Sharpe (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7757324_OVER",
-    "7758152_OVER",
-    "7760741_OVER",
-    "7762240_OVER",
-    "7763118_UNDER",
-    "7760606_OVER",
-    "7762601_OVER",
-    "7761062_OVER",
-    "7757318_OVER",
-    "7760613_OVER",
-    "7757563_OVER",
-    "7757769_UNDER",
-    "7761100_OVER",
-    "7757525_OVER",
-    "7757554_OVER",
-    "7763839_OVER",
     "7757831_OVER",
-    "7757970_OVER",
-    "7761954_UNDER",
-    "7757814_OVER",
+    "7757554_OVER",
+    "7757525_OVER",
     "7760609_OVER",
+    "7762404_OVER",
+    "7757771_OVER",
+    "7757970_OVER",
+    "7757563_OVER",
+    "7757318_OVER",
+    "7760606_OVER",
+    "7757769_UNDER",
+    "7757801_OVER",
+    "7758071_OVER",
+    "7763839_OVER",
+    "7757814_OVER",
+    "7758173_OVER",
+    "7757522_OVER",
     "7757784_UNDER",
     "7760625_OVER",
-    "7762489_OVER",
+    "7757324_OVER",
+    "7761062_OVER",
+    "7761954_UNDER",
+    "7758152_OVER",
+    "7762601_OVER",
+    "7760613_OVER",
+    "7763118_UNDER",
     "7763130_UNDER",
-    "7757522_OVER"
+    "7762240_OVER",
+    "7757962_OVER",
+    "7761100_OVER",
+    "7760741_OVER",
+    "7762489_OVER"
   ],
-  "last_poly_scan_ts": 1797087252.6036985,
-  "last_heartbeat_hour": 16,
+  "last_poly_scan_ts": 1797093865.6557512,
+  "last_heartbeat_hour": 17,
   "no_games_notified": false
 }
