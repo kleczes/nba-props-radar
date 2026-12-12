@@ -2,20 +2,20 @@
   "game_date": "2026-12-12",
   "known_injuries": {
     "27": [
-      "Jamir Watkins (Out)",
-      "Felix Okpara (Suspension)",
       "Tristan Vukcevic (Out)",
-      "Justin Champagnie (Out)"
+      "Justin Champagnie (Out)",
+      "Jamir Watkins (Out)",
+      "Felix Okpara (Suspension)"
     ],
     "15": [
-      "Kyle Kuzma (Out)",
-      "Myles Turner (Out)"
+      "Myles Turner (Out)",
+      "Kyle Kuzma (Out)"
     ],
     "29": [
       "GG Jackson (Out)",
-      "Richie Saunders (Out)",
+      "Ty Jerome (Out)",
       "Cameron Boozer (Out)",
-      "Ty Jerome (Out)"
+      "Richie Saunders (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -29,13 +29,13 @@
     ],
     "20": [
       "Dean Wade (Out)",
-      "Ariel Hukporti (Out)",
-      "Jaylen Brown (Out)"
+      "Jaylen Brown (Out)",
+      "Ariel Hukporti (Out)"
     ],
     "14": [],
     "18": [
-      "Miles McBride (Out)",
-      "Jordan Clarkson (Out)"
+      "Jordan Clarkson (Out)",
+      "Miles McBride (Out)"
     ],
     "26": [
       "Jaren Jackson Jr. (Out)",
@@ -43,64 +43,66 @@
       "Svi Mykhailiuk (Out)"
     ],
     "19": [
-      "Noah Penda (Out)",
       "Izaiyah Nelson (Out)",
-      "Paolo Banchero (Out)",
-      "Jonathan Isaac (Out)"
+      "Jonathan Isaac (Out)",
+      "Noah Penda (Out)",
+      "Paolo Banchero (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "9": [
       "Kristaps Porzingis (Out)",
-      "Jimmy Butler III (Out)",
-      "Moses Moody (Out)"
+      "Moses Moody (Out)",
+      "Jimmy Butler III (Out)"
     ],
     "16": [
-      "Anthony Edwards (Out)",
       "LaMelo Ball (Out)",
       "Jaylen Clark (Out)",
-      "Donte DiVincenzo (Out)"
+      "Donte DiVincenzo (Out)",
+      "Anthony Edwards (Out)"
     ],
     "1": [
-      "Henri Veesaar (Out)",
-      "Asa Newell (Out)",
-      "Luguentz Dort (Out)",
       "Mouhamed Gueye (Out)",
-      "CJ McCollum (Out)"
+      "Luguentz Dort (Out)",
+      "Asa Newell (Out)",
+      "CJ McCollum (Out)",
+      "Henri Veesaar (Out)"
     ],
     "22": [
+      "Damian Lillard (Out)",
       "Vit Krejci (Out)",
       "Jrue Holiday (Out)",
-      "Shaedon Sharpe (Out)",
-      "Damian Lillard (Out)"
+      "Shaedon Sharpe (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7760609_OVER",
-    "7761954_UNDER",
+    "7761100_OVER",
+    "7757554_OVER",
+    "7757831_OVER",
+    "7757522_OVER",
+    "7761062_OVER",
+    "7758152_OVER",
     "7757784_UNDER",
+    "7761954_UNDER",
     "7763130_UNDER",
-    "7757814_OVER",
-    "7760625_OVER",
+    "7760609_OVER",
     "7757318_OVER",
-    "7757525_OVER",
     "7757769_UNDER",
     "7757970_OVER",
-    "7757522_OVER",
-    "7760606_OVER",
-    "7760613_OVER",
-    "7757831_OVER",
-    "7761100_OVER",
-    "7757563_OVER",
     "7757324_OVER",
-    "7757554_OVER",
+    "7757814_OVER",
+    "7760613_OVER",
+    "7757563_OVER",
+    "7757525_OVER",
+    "7760606_OVER",
+    "7760741_OVER",
+    "7760625_OVER",
     "7763118_UNDER",
-    "7758152_OVER",
     "7762240_OVER",
-    "7760741_OVER"
+    "7763839_OVER"
   ],
-  "last_poly_scan_ts": 1797078786.5935104,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1797083747.463476,
+  "last_heartbeat_hour": 14,
   "no_games_notified": false
 }
