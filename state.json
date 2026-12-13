@@ -2,15 +2,15 @@
   "game_date": "2026-12-13",
   "known_injuries": {
     "25": [
-      "Chet Holmgren (Out)",
       "Thomas Sorber (Out)",
       "Cason Wallace (Out)",
+      "Chet Holmgren (Out)",
       "Jalen Williams (Out)"
     ],
     "10": [],
     "4": [
-      "Caleb Wilson (Out)",
-      "Norman Powell (Out)"
+      "Norman Powell (Out)",
+      "Caleb Wilson (Out)"
     ],
     "28": [
       "Kawhi Leonard (Out)",
@@ -18,20 +18,20 @@
     ],
     "8": [
       "Cade Cunningham (Out)",
+      "Jalen Duren (Out)",
       "Taurean Prince (Out)",
-      "Javonte Green (Out)",
       "Paul Reed (Out)",
-      "Jalen Duren (Out)"
+      "Javonte Green (Out)"
     ],
     "17": [
       "Nolan Traore (Out)",
-      "Moritz Wagner (Out)",
-      "Grant Nelson (Out)"
+      "Grant Nelson (Out)",
+      "Moritz Wagner (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
       "Yanic Konan Niederhauser (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)"
     ],
     "11": [
       "Quenton Jackson (Out)",
@@ -53,20 +53,23 @@
     ]
   },
   "alerted_poly_keys": [
-    "7788339_OVER",
-    "7783613_OVER",
     "7784359_OVER",
-    "7784404_OVER",
-    "7784329_OVER",
     "7784374_OVER",
-    "7788346_OVER",
-    "7784479_OVER",
-    "7783616_OVER",
     "7784419_OVER",
-    "7787318_OVER",
-    "7784900_OVER"
+    "7784900_OVER",
+    "7783613_OVER",
+    "7784479_OVER",
+    "7784329_OVER",
+    "7787482_OVER",
+    "7788346_OVER",
+    "7784404_OVER",
+    "7783616_OVER",
+    "7790003_UNDER",
+    "7788339_OVER",
+    "7784922_OVER",
+    "7787318_OVER"
   ],
-  "last_poly_scan_ts": 1797152624.1599782,
-  "last_heartbeat_hour": 10,
+  "last_poly_scan_ts": 1797159379.9592204,
+  "last_heartbeat_hour": 11,
   "no_games_notified": false
 }
