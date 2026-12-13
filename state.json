@@ -2,10 +2,10 @@
   "game_date": "2026-12-13",
   "known_injuries": {
     "25": [
-      "Jalen Williams (Out)",
+      "Thomas Sorber (Out)",
       "Cason Wallace (Out)",
-      "Chet Holmgren (Out)",
-      "Thomas Sorber (Out)"
+      "Jalen Williams (Out)",
+      "Chet Holmgren (Out)"
     ],
     "10": [],
     "4": [
@@ -13,74 +13,80 @@
       "Norman Powell (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "8": [
-      "Cade Cunningham (Out)",
-      "Paul Reed (Out)",
-      "Javonte Green (Out)",
       "Taurean Prince (Out)",
+      "Javonte Green (Out)",
+      "Paul Reed (Out)",
+      "Cade Cunningham (Out)",
       "Jalen Duren (Out)"
     ],
     "17": [
       "Moritz Wagner (Out)",
-      "Grant Nelson (Out)",
-      "Nolan Traore (Out)"
+      "Nolan Traore (Out)",
+      "Grant Nelson (Out)"
     ],
     "12": [
+      "Yanic Konan Niederhauser (Out)",
       "Jordan Miller (Out)",
-      "Bradley Beal (Out)",
-      "Yanic Konan Niederhauser (Out)"
+      "Bradley Beal (Out)"
     ],
     "11": [
       "Ben Sheppard (Out)",
-      "Quenton Jackson (Out)"
+      "Quenton Jackson (Out)",
+      "Johnny Furphy (Out)"
     ],
     "2": [
       "Payton Pritchard (Out)"
     ],
     "24": [
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)",
+      "Keldon Johnson (Out)",
       "Tobias Harris (Out)",
-      "Keldon Johnson (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "23": [
       "Ben Simmons (Out)"
     ],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7784329_OVER",
-    "7788339_OVER",
-    "7788661_OVER",
-    "7787482_OVER",
-    "7784374_OVER",
-    "7784494_OVER",
-    "7783996_OVER",
-    "7790003_UNDER",
-    "7784359_OVER",
-    "7784404_OVER",
-    "7784922_OVER",
-    "7783613_OVER",
-    "7783604_OVER",
-    "7783616_OVER",
     "7784900_OVER",
-    "7788747_OVER",
     "7784419_OVER",
-    "7787514_OVER",
-    "7787318_OVER",
-    "7785171_OVER",
-    "7784479_OVER",
+    "7784359_OVER",
+    "7784374_OVER",
     "7784760_OVER",
+    "7787514_OVER",
+    "7785171_OVER",
+    "7788747_OVER",
+    "7790003_UNDER",
+    "7788661_OVER",
+    "7787318_OVER",
+    "7784922_OVER",
+    "7784702_OVER",
+    "7783613_OVER",
+    "7784479_OVER",
+    "7783604_OVER",
+    "7784917_OVER",
+    "7783616_OVER",
+    "7784484_OVER",
     "7787506_OVER",
-    "7788346_OVER"
+    "7784404_OVER",
+    "7784464_OVER",
+    "7783996_OVER",
+    "7788339_OVER",
+    "7788346_OVER",
+    "7784329_OVER",
+    "7787482_OVER",
+    "7788546_OVER",
+    "7784494_OVER"
   ],
-  "last_poly_scan_ts": 1797176212.1033309,
-  "last_heartbeat_hour": 16,
+  "last_poly_scan_ts": 1797179947.258243,
+  "last_heartbeat_hour": 17,
   "no_games_notified": false
 }
