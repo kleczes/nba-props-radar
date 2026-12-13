@@ -2,35 +2,35 @@
   "game_date": "2026-12-13",
   "known_injuries": {
     "25": [
-      "Chet Holmgren (Out)",
       "Thomas Sorber (Out)",
       "Jalen Williams (Out)",
+      "Chet Holmgren (Out)",
       "Cason Wallace (Out)"
     ],
     "10": [],
     "4": [
-      "Norman Powell (Out)",
-      "Caleb Wilson (Out)"
+      "Caleb Wilson (Out)",
+      "Norman Powell (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "8": [
+      "Taurean Prince (Out)",
       "Jalen Duren (Out)",
       "Javonte Green (Out)",
       "Paul Reed (Out)",
-      "Taurean Prince (Out)",
       "Cade Cunningham (Out)"
     ],
     "17": [
-      "Moritz Wagner (Out)",
+      "Nolan Traore (Out)",
       "Grant Nelson (Out)",
-      "Nolan Traore (Out)"
+      "Moritz Wagner (Out)"
     ],
     "12": [
-      "Yanic Konan Niederhauser (Out)",
       "Jordan Miller (Out)",
+      "Yanic Konan Niederhauser (Out)",
       "Bradley Beal (Out)"
     ],
     "11": [
@@ -39,10 +39,10 @@
     ],
     "2": [],
     "24": [
-      "Keldon Johnson (Out)",
-      "Tobias Harris (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)"
+      "Jayden Quaintance (Out)",
+      "Keldon Johnson (Out)",
+      "Tobias Harris (Out)"
     ],
     "23": [
       "Ben Simmons (Out)"
@@ -53,26 +53,26 @@
     ]
   },
   "alerted_poly_keys": [
-    "7787514_OVER",
-    "7784359_OVER",
-    "7784374_OVER",
-    "7784419_OVER",
     "7784479_OVER",
-    "7787482_OVER",
-    "7788346_OVER",
-    "7784329_OVER",
-    "7783616_OVER",
-    "7790003_UNDER",
-    "7788339_OVER",
+    "7784404_OVER",
     "7787318_OVER",
     "7784900_OVER",
-    "7783613_OVER",
     "7787506_OVER",
+    "7783613_OVER",
+    "7784329_OVER",
+    "7788339_OVER",
+    "7788346_OVER",
+    "7787482_OVER",
     "7784922_OVER",
+    "7787514_OVER",
+    "7790003_UNDER",
     "7783604_OVER",
-    "7784404_OVER"
+    "7784374_OVER",
+    "7784359_OVER",
+    "7783616_OVER",
+    "7784419_OVER"
   ],
-  "last_poly_scan_ts": 1797166776.7949667,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1797171894.629455,
+  "last_heartbeat_hour": 15,
   "no_games_notified": false
 }
