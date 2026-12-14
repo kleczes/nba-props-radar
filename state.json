@@ -2,27 +2,27 @@
   "game_date": "2026-12-13",
   "known_injuries": {
     "25": [
-      "Isaiah Hartenstein (Out)",
-      "Cason Wallace (Out)",
-      "Chet Holmgren (Out)",
       "Jalen Williams (Out)",
-      "Thomas Sorber (Out)"
+      "Cason Wallace (Out)",
+      "Isaiah Hartenstein (Out)",
+      "Thomas Sorber (Out)",
+      "Chet Holmgren (Out)"
     ],
     "10": [],
     "4": [
       "Leonard Miller (Out)",
-      "Norman Powell (Out)",
-      "Caleb Wilson (Out)"
+      "Caleb Wilson (Out)",
+      "Norman Powell (Out)"
     ],
     "28": [
       "Collin Murray-Boyles (Out)",
       "Trayce Jackson-Davis (Out)"
     ],
     "8": [
-      "Paul Reed (Out)",
       "Taurean Prince (Out)",
-      "Cade Cunningham (Out)",
       "Jalen Duren (Out)",
+      "Cade Cunningham (Out)",
+      "Paul Reed (Out)",
       "Javonte Green (Out)"
     ],
     "17": [
@@ -32,33 +32,33 @@
     ],
     "12": [
       "Yanic Konan Niederhauser (Out)",
-      "Jordan Miller (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)"
     ],
     "11": [
-      "Johnny Furphy (Out)",
+      "Ben Sheppard (Out)",
       "Tyrese Haliburton (Out)",
       "Quenton Jackson (Out)",
-      "Ben Sheppard (Out)"
+      "Johnny Furphy (Out)"
     ],
     "2": [
       "Payton Pritchard (Out)",
-      "Neemias Queta (Out)",
-      "Paul George (Out)"
+      "Paul George (Out)",
+      "Neemias Queta (Out)"
     ],
     "24": [
-      "Dylan Harper (Out)",
-      "Jayden Quaintance (Out)",
+      "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
-      "Keldon Johnson (Out)"
+      "Dylan Harper (Out)",
+      "Jayden Quaintance (Out)"
     ],
     "23": [
       "Ben Simmons (Out)",
       "Keegan Murray (Out)"
     ],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -150,6 +150,6 @@
     "7788671_OVER"
   ],
   "last_poly_scan_ts": 1797208610.594841,
-  "last_heartbeat_hour": 1,
+  "last_heartbeat_hour": 2,
   "no_games_notified": false
 }
