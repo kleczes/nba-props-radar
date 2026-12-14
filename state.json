@@ -11,14 +11,13 @@
       "Kon Knueppel (Out)"
     ],
     "17": [
-      "Moritz Wagner (Out)",
-      "Grant Nelson (Out)",
-      "Nolan Traore (Out)"
+      "Nolan Traore (Out)",
+      "Moritz Wagner (Out)"
     ],
     "27": [
-      "Jamir Watkins (Out)",
+      "Tristan Vukcevic (Out)",
       "Justin Champagnie (Out)",
-      "Tristan Vukcevic (Out)"
+      "Jamir Watkins (Out)"
     ],
     "8": [
       "Jalen Duren (Out)",
@@ -27,20 +26,20 @@
     ],
     "19": [
       "Paolo Banchero (Out)",
-      "Noah Penda (Out)",
       "Franz Wagner (Out)",
       "Izaiyah Nelson (Out)",
+      "Noah Penda (Out)",
       "Jonathan Isaac (Out)"
     ],
     "20": [
-      "Jaylen Brown (Out)",
+      "Ariel Hukporti (Out)",
       "Dean Wade (Out)",
-      "Ariel Hukporti (Out)"
+      "Jaylen Brown (Out)"
     ],
     "2": [],
     "6": [
-      "Tarik Biberovic (Out)",
       "Dereck Lively II (Out)",
+      "Tarik Biberovic (Out)",
       "Sergio de Larrea (Out)"
     ],
     "21": [
@@ -48,7 +47,6 @@
       "Luke Kennard (Out)"
     ],
     "15": [
-      "Kasparas Jakucionis (Out)",
       "Myles Turner (Out)"
     ],
     "14": [],
@@ -60,20 +58,21 @@
     "29": [
       "Richie Saunders (Out)",
       "Cameron Boozer (Out)",
-      "GG Jackson (Out)",
-      "Ty Jerome (Out)"
+      "Karim Lopez (Out)",
+      "Ty Jerome (Out)",
+      "GG Jackson (Out)"
     ],
     "1": [
       "Mouhamed Gueye (Out)",
+      "Luguentz Dort (Out)",
+      "Asa Newell (Out)",
       "CJ McCollum (Out)",
       "Jalen Johnson (Out)",
-      "Henri Veesaar (Out)",
-      "Asa Newell (Out)",
-      "Luguentz Dort (Out)"
+      "Henri Veesaar (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "Moses Moody (Out)",
+      "Jimmy Butler III (Out)",
       "Kristaps Porzingis (Out)"
     ],
     "26": [
@@ -88,36 +87,42 @@
       "Luka Doncic (Out)"
     ],
     "16": [
-      "LaMelo Ball (Out)",
       "Donte DiVincenzo (Out)",
+      "Jaylen Clark (Out)",
       "Anthony Edwards (Out)",
-      "Jaylen Clark (Out)"
+      "LaMelo Ball (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7807067_OVER",
-    "7807128_OVER",
-    "7810112_UNDER",
-    "7807064_OVER",
-    "7804941_UNDER",
-    "7809231_OVER",
-    "7808111_UNDER",
-    "7810399_OVER",
-    "7807135_OVER",
-    "7807715_OVER",
-    "7809204_OVER",
-    "7809859_UNDER",
-    "7807665_OVER",
     "7805583_OVER",
-    "7807183_OVER",
-    "7808317_OVER",
-    "7807155_OVER",
-    "7807609_UNDER",
+    "7809231_OVER",
+    "7809859_UNDER",
+    "7807715_OVER",
+    "7808111_UNDER",
+    "7811583_OVER",
+    "7807135_OVER",
     "7805573_UNDER",
+    "7808317_OVER",
+    "7804943_OVER",
+    "7807067_OVER",
+    "7807750_OVER",
+    "7807155_OVER",
+    "7807665_OVER",
+    "7809204_OVER",
+    "7809198_OVER",
+    "7804941_UNDER",
+    "7810085_OVER",
+    "7810399_OVER",
+    "7807183_OVER",
+    "7807064_OVER",
+    "7810112_UNDER",
+    "7807609_UNDER",
     "7807171_OVER",
-    "7807750_OVER"
+    "7807637_OVER",
+    "7807128_OVER",
+    "7809367_OVER"
   ],
-  "last_poly_scan_ts": 1797262848.589936,
-  "last_heartbeat_hour": 16,
+  "last_poly_scan_ts": 1797268534.700832,
+  "last_heartbeat_hour": 18,
   "no_games_notified": false
 }
