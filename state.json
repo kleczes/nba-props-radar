@@ -5,8 +5,8 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "24": [
-      "De'Aaron Fox (Out)",
       "Keldon Johnson (Out)",
+      "De'Aaron Fox (Out)",
       "Luke Kornet (Out)",
       "Jayden Quaintance (Out)"
     ],
@@ -14,18 +14,20 @@
       "Spencer Jones (Out)"
     ],
     "22": [
-      "Jrue Holiday (Out)",
       "Vit Krejci (Out)",
+      "Jrue Holiday (Out)",
       "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7831179_OVER",
+    "7830089_UNDER",
     "7828776_OVER",
-    "7830089_UNDER"
+    "7830131_OVER",
+    "7831179_OVER",
+    "7830143_OVER"
   ],
-  "last_poly_scan_ts": 1797328008.7034032,
-  "last_heartbeat_hour": 10,
+  "last_poly_scan_ts": 1797333647.2624128,
+  "last_heartbeat_hour": 12,
   "no_games_notified": false
 }
