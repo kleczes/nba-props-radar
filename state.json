@@ -14,28 +14,31 @@
       "Spencer Jones (Out)"
     ],
     "22": [
+      "Vit Krejci (Out)",
       "Jrue Holiday (Out)",
-      "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)",
-      "Vit Krejci (Out)"
+      "Damian Lillard (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7830089_UNDER",
+    "7829575_UNDER",
     "7828716_OVER",
     "7829571_UNDER",
-    "7828712_OVER",
-    "7831179_OVER",
-    "7829575_UNDER",
     "7828714_OVER",
+    "7830089_UNDER",
+    "7828665_OVER",
+    "7832055_OVER",
+    "7828776_OVER",
+    "7830101_OVER",
+    "7828781_OVER",
     "7830131_OVER",
     "7828668_OVER",
-    "7830143_OVER",
     "7828691_OVER",
-    "7832055_OVER",
-    "7828776_OVER"
+    "7828712_OVER",
+    "7830143_OVER",
+    "7831179_OVER"
   ],
-  "last_poly_scan_ts": 1797339229.5223742,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1797345534.740822,
+  "last_heartbeat_hour": 15,
   "no_games_notified": false
 }
