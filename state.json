@@ -2,60 +2,60 @@
   "game_date": "2026-12-16",
   "known_injuries": {
     "21": [
+      "Koa Peat (Out)",
       "Collin Gillespie (Out)",
       "Mark Williams (Out)",
-      "Koa Peat (Out)",
       "Luke Kennard (Out)"
     ],
     "8": [
-      "Taurean Prince (Out)",
-      "Javonte Green (Out)",
-      "Cade Cunningham (Out)",
       "Paul Reed (Out)",
-      "Jalen Duren (Out)"
+      "Cade Cunningham (Out)",
+      "Jalen Duren (Out)",
+      "Javonte Green (Out)",
+      "Taurean Prince (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
     ],
     "2": [],
     "11": [
-      "Quenton Jackson (Out)",
       "Ben Sheppard (Out)",
+      "Quenton Jackson (Out)",
       "Johnny Furphy (Out)"
     ],
     "12": [
-      "Bradley Beal (Out)",
       "Yanic Konan Niederhauser (Out)",
-      "Jordan Miller (Out)"
+      "Jordan Miller (Out)",
+      "Bradley Beal (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
+      "Moses Moody (Out)",
       "Jimmy Butler III (Out)",
-      "Moses Moody (Out)"
+      "Kristaps Porzingis (Out)"
     ],
     "27": [
+      "Jamir Watkins (Out)",
       "Tristan Vukcevic (Out)",
-      "Justin Champagnie (Out)",
-      "Jamir Watkins (Out)"
+      "Justin Champagnie (Out)"
     ],
     "19": [
+      "Jonathan Isaac (Out)",
+      "Paolo Banchero (Out)",
       "Franz Wagner (Out)",
       "Noah Penda (Out)",
-      "Jonathan Isaac (Out)",
-      "Izaiyah Nelson (Out)",
-      "Paolo Banchero (Out)"
+      "Izaiyah Nelson (Out)"
     ],
     "5": [
       "Nae'Qwan Tomlin (Out)"
     ],
     "4": [
-      "Caleb Wilson (Out)",
-      "Leonard Miller (Out)"
+      "Leonard Miller (Out)",
+      "Caleb Wilson (Out)"
     ],
     "6": [
       "Dereck Lively II (Out)",
-      "Sergio de Larrea (Out)",
-      "Tarik Biberovic (Out)"
+      "Tarik Biberovic (Out)",
+      "Sergio de Larrea (Out)"
     ],
     "17": [
       "Nolan Traore (Out)",
@@ -67,31 +67,31 @@
     ],
     "29": [
       "Cameron Boozer (Out)",
-      "Ty Jerome (Out)",
       "GG Jackson (Out)",
+      "Richie Saunders (Out)",
       "Karim Lopez (Out)",
-      "Richie Saunders (Out)"
+      "Ty Jerome (Out)"
     ],
     "18": [
       "Miles McBride (Out)",
-      "Mohamed Diawara (Out)",
-      "Jordan Clarkson (Out)"
+      "Jordan Clarkson (Out)",
+      "Mohamed Diawara (Out)"
     ],
     "24": [
-      "De'Aaron Fox (Out)",
-      "Luke Kornet (Out)",
       "Keldon Johnson (Out)",
+      "De'Aaron Fox (Out)",
       "Dylan Harper (Out)",
+      "Luke Kornet (Out)",
       "Jayden Quaintance (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
-      "Darryn Peterson (Out)"
+      "Darryn Peterson (Out)",
+      "Josh Green (Out)"
     ],
     "14": [],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ],
     "15": [
       "Jaime Jaquez Jr. (Out)",
@@ -106,10 +106,10 @@
       "Bronny James (Out)"
     ],
     "25": [
+      "Thomas Sorber (Out)",
       "Chet Holmgren (Out)",
-      "Jalen Williams (Out)",
       "Cason Wallace (Out)",
-      "Thomas Sorber (Out)"
+      "Jalen Williams (Out)"
     ],
     "10": [],
     "23": [
@@ -117,27 +117,32 @@
     ]
   },
   "alerted_poly_keys": [
-    "7856279_OVER",
-    "7855645_OVER",
-    "7849912_OVER",
-    "7852190_OVER",
-    "7857260_OVER",
-    "7852409_OVER",
     "7855690_UNDER",
+    "7857260_OVER",
+    "7855242_OVER",
+    "7852228_OVER",
+    "7860285_OVER",
+    "7849907_OVER",
+    "7855645_OVER",
+    "7852190_OVER",
+    "7855699_OVER",
+    "7852747_OVER",
+    "7856991_OVER",
+    "7856969_OVER",
+    "7857135_OVER",
     "7858588_OVER",
-    "7854131_OVER",
+    "7852409_OVER",
     "7857537_OVER",
+    "7849908_OVER",
+    "7855733_OVER",
+    "7856279_OVER",
     "7858992_OVER",
     "7858574_OVER",
-    "7856969_OVER",
-    "7849908_OVER",
-    "7857135_OVER",
+    "7849912_OVER",
     "7852238_OVER",
-    "7855242_OVER",
-    "7849907_OVER",
-    "7856991_OVER"
+    "7854131_OVER"
   ],
-  "last_poly_scan_ts": 1797422048.667833,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1797427868.8393264,
+  "last_heartbeat_hour": 14,
   "no_games_notified": false
 }
