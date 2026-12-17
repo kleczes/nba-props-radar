@@ -3,70 +3,73 @@
   "known_injuries": {
     "11": [
       "Quenton Jackson (Out)",
-      "Tyrese Haliburton (Out)",
       "Johnny Furphy (Out)",
+      "Tyrese Haliburton (Out)",
       "Ben Sheppard (Out)"
     ],
     "20": [
-      "Ariel Hukporti (Out)",
       "Jaylen Brown (Out)",
-      "Dean Wade (Out)"
+      "Dean Wade (Out)",
+      "Ariel Hukporti (Out)"
     ],
     "7": [
-      "Rui Hachimura (Out)",
       "Spencer Jones (Out)",
+      "Rui Hachimura (Out)",
       "Kris Dunn (Out)",
       "Derrick Jones Jr. (Out)"
     ],
     "1": [
       "Henri Veesaar (Out)",
-      "CJ McCollum (Out)",
       "Asa Newell (Out)",
+      "Jalen Johnson (Out)",
       "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)"
+      "CJ McCollum (Out)"
     ],
     "22": [
-      "Shaedon Sharpe (Out)",
+      "Damian Lillard (Out)",
       "Jrue Holiday (Out)",
+      "Shaedon Sharpe (Out)",
       "Vit Krejci (Out)",
-      "Yang Hansen (Out)",
-      "Damian Lillard (Out)"
+      "Yang Hansen (Out)"
     ],
     "6": [
-      "P.J. Washington (Out)",
-      "Tarik Biberovic (Out)",
-      "Jett Howard (Out)",
-      "Sergio de Larrea (Out)",
+      "Kyrie Irving (Out)",
       "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)"
+      "Tarik Biberovic (Out)",
+      "Sergio de Larrea (Out)",
+      "P.J. Washington (Out)",
+      "Jett Howard (Out)"
     ]
   },
   "alerted_poly_keys": [
+    "7875204_OVER",
+    "7876688_OVER",
+    "7875214_OVER",
+    "7876746_OVER",
+    "7877060_OVER",
     "7876710_OVER",
-    "7875666_UNDER",
-    "7878677_UNDER",
-    "7875609_UNDER",
     "7876728_UNDER",
     "7877059_OVER",
-    "7876923_UNDER",
-    "7876722_UNDER",
-    "7878608_OVER",
-    "7878829_UNDER",
-    "7876746_OVER",
-    "7875226_UNDER",
-    "7876688_OVER",
-    "7875204_OVER",
-    "7875214_OVER",
-    "7876674_OVER",
+    "7878677_UNDER",
+    "7876725_OVER",
     "7875320_OVER",
+    "7878829_UNDER",
+    "7876923_UNDER",
+    "7876716_OVER",
     "7875302_OVER",
     "7876925_UNDER",
-    "7876725_OVER",
+    "7875609_UNDER",
+    "7876674_OVER",
+    "7875666_UNDER",
+    "7882119_UNDER",
     "7876686_UNDER",
-    "7876716_OVER",
-    "7878679_OVER"
+    "7878679_OVER",
+    "7875226_UNDER",
+    "7876722_UNDER",
+    "7876971_UNDER",
+    "7878608_OVER"
   ],
-  "last_poly_scan_ts": 1797538996.9604526,
-  "last_heartbeat_hour": 21,
+  "last_poly_scan_ts": 1797543029.8872743,
+  "last_heartbeat_hour": 22,
   "no_games_notified": false
 }
