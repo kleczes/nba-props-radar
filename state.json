@@ -3,42 +3,42 @@
   "known_injuries": {
     "11": [
       "Quenton Jackson (Out)",
-      "Ben Sheppard (Out)",
       "Johnny Furphy (Out)",
+      "Ben Sheppard (Out)",
       "Tyrese Haliburton (Out)"
     ],
     "20": [
-      "Dean Wade (Out)",
+      "Jaylen Brown (Out)",
       "Ariel Hukporti (Out)",
-      "Jaylen Brown (Out)"
+      "Dean Wade (Out)"
     ],
     "7": [
+      "Spencer Jones (Out)",
       "Rui Hachimura (Out)",
       "Derrick Jones Jr. (Out)",
-      "Kris Dunn (Out)",
-      "Spencer Jones (Out)"
+      "Kris Dunn (Out)"
     ],
     "1": [
       "CJ McCollum (Out)",
       "Asa Newell (Out)",
+      "Mouhamed Gueye (Out)",
       "Henri Veesaar (Out)",
-      "Jalen Johnson (Out)",
-      "Mouhamed Gueye (Out)"
+      "Jalen Johnson (Out)"
     ],
     "22": [
-      "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)",
       "Yang Hansen (Out)",
       "Jrue Holiday (Out)",
-      "Vit Krejci (Out)"
+      "Damian Lillard (Out)",
+      "Vit Krejci (Out)",
+      "Shaedon Sharpe (Out)"
     ],
     "6": [
       "Dereck Lively II (Out)",
+      "Jett Howard (Out)",
+      "Sergio de Larrea (Out)",
       "P.J. Washington (Out)",
       "Kyrie Irving (Out)",
-      "Tarik Biberovic (Out)",
-      "Jett Howard (Out)",
-      "Sergio de Larrea (Out)"
+      "Tarik Biberovic (Out)"
     ]
   },
   "alerted_poly_keys": [
