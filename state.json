@@ -7,49 +7,51 @@
       "Quenton Jackson (Out)"
     ],
     "20": [
-      "Jaylen Brown (Out)",
       "Ariel Hukporti (Out)",
-      "Dean Wade (Out)"
+      "Dean Wade (Out)",
+      "Jaylen Brown (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "1": [
-      "Asa Newell (Out)",
+      "Henri Veesaar (Out)",
       "CJ McCollum (Out)",
-      "Jalen Johnson (Out)",
+      "Asa Newell (Out)",
       "Mouhamed Gueye (Out)",
-      "Henri Veesaar (Out)"
+      "Jalen Johnson (Out)"
     ],
     "22": [
-      "Yang Hansen (Out)",
-      "Jrue Holiday (Out)",
-      "Vit Krejci (Out)",
       "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)"
+      "Jrue Holiday (Out)",
+      "Yang Hansen (Out)",
+      "Shaedon Sharpe (Out)",
+      "Vit Krejci (Out)"
     ],
     "6": [
+      "Tarik Biberovic (Out)",
       "Dereck Lively II (Out)",
-      "P.J. Washington (Out)",
       "Sergio de Larrea (Out)",
-      "Tarik Biberovic (Out)"
+      "P.J. Washington (Out)"
     ]
   },
   "alerted_poly_keys": [
+    "7875302_OVER",
     "7876725_OVER",
-    "7876686_UNDER",
+    "7876728_UNDER",
     "7876716_OVER",
+    "7875666_UNDER",
+    "7876710_OVER",
     "7875226_UNDER",
+    "7875214_OVER",
+    "7878677_UNDER",
     "7876688_OVER",
+    "7876686_UNDER",
     "7875609_UNDER",
     "7875204_OVER",
-    "7875302_OVER",
-    "7876728_UNDER",
-    "7876710_OVER",
-    "7876674_OVER",
-    "7875214_OVER"
+    "7876674_OVER"
   ],
-  "last_poly_scan_ts": 1797519988.6475224,
-  "last_heartbeat_hour": 16,
+  "last_poly_scan_ts": 1797524374.1749506,
+  "last_heartbeat_hour": 17,
   "no_games_notified": false
 }
