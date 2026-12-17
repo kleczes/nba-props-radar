@@ -2,41 +2,41 @@
   "game_date": "2026-12-17",
   "known_injuries": {
     "11": [
-      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
+      "Tyrese Haliburton (Out)",
       "Johnny Furphy (Out)",
-      "Tyrese Haliburton (Out)"
+      "Ben Sheppard (Out)"
     ],
     "20": [
-      "Dean Wade (Out)",
       "Ariel Hukporti (Out)",
-      "Jaylen Brown (Out)"
+      "Jaylen Brown (Out)",
+      "Dean Wade (Out)"
     ],
     "7": [
       "Rui Hachimura (Out)",
       "Spencer Jones (Out)",
-      "Derrick Jones Jr. (Out)",
-      "Kris Dunn (Out)"
+      "Kris Dunn (Out)",
+      "Derrick Jones Jr. (Out)"
     ],
     "1": [
-      "Jalen Johnson (Out)",
-      "Mouhamed Gueye (Out)",
-      "CJ McCollum (Out)",
       "Henri Veesaar (Out)",
-      "Asa Newell (Out)"
+      "CJ McCollum (Out)",
+      "Asa Newell (Out)",
+      "Mouhamed Gueye (Out)",
+      "Jalen Johnson (Out)"
     ],
     "22": [
-      "Yang Hansen (Out)",
-      "Jrue Holiday (Out)",
       "Shaedon Sharpe (Out)",
-      "Damian Lillard (Out)",
-      "Vit Krejci (Out)"
+      "Jrue Holiday (Out)",
+      "Vit Krejci (Out)",
+      "Yang Hansen (Out)",
+      "Damian Lillard (Out)"
     ],
     "6": [
-      "Sergio de Larrea (Out)",
-      "Jett Howard (Out)",
-      "Tarik Biberovic (Out)",
       "P.J. Washington (Out)",
+      "Tarik Biberovic (Out)",
+      "Jett Howard (Out)",
+      "Sergio de Larrea (Out)",
       "Dereck Lively II (Out)",
       "Kyrie Irving (Out)"
     ]
