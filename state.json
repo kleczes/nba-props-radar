@@ -2,53 +2,55 @@
   "game_date": "2026-12-17",
   "known_injuries": {
     "11": [
-      "Quenton Jackson (Out)",
+      "Johnny Furphy (Out)",
       "Ben Sheppard (Out)",
-      "Johnny Furphy (Out)"
+      "Quenton Jackson (Out)"
     ],
     "20": [
+      "Ariel Hukporti (Out)",
       "Jaylen Brown (Out)",
-      "Dean Wade (Out)",
-      "Ariel Hukporti (Out)"
+      "Dean Wade (Out)"
     ],
     "7": [
       "Spencer Jones (Out)"
     ],
     "1": [
-      "Jalen Johnson (Out)",
+      "Asa Newell (Out)",
       "Henri Veesaar (Out)",
       "Mouhamed Gueye (Out)",
-      "Asa Newell (Out)",
-      "CJ McCollum (Out)"
+      "CJ McCollum (Out)",
+      "Jalen Johnson (Out)"
     ],
     "22": [
-      "Vit Krejci (Out)",
-      "Damian Lillard (Out)",
       "Yang Hansen (Out)",
       "Shaedon Sharpe (Out)",
+      "Damian Lillard (Out)",
+      "Vit Krejci (Out)",
       "Jrue Holiday (Out)"
     ],
     "6": [
+      "Dereck Lively II (Out)",
+      "Tarik Biberovic (Out)",
       "P.J. Washington (Out)",
       "Jett Howard (Out)",
-      "Dereck Lively II (Out)",
-      "Tobi Lawal (Out)",
       "Sergio de Larrea (Out)",
-      "Tarik Biberovic (Out)"
+      "Tobi Lawal (Out)"
     ]
   },
   "alerted_poly_keys": [
+    "7875214_OVER",
+    "7876728_UNDER",
+    "7875226_UNDER",
+    "7876725_OVER",
+    "7875204_OVER",
+    "7876674_OVER",
     "7876686_UNDER",
+    "7875609_UNDER",
     "7876710_OVER",
     "7876688_OVER",
-    "7876728_UNDER",
-    "7875214_OVER",
-    "7876725_OVER",
-    "7875609_UNDER",
-    "7876674_OVER",
-    "7875204_OVER"
+    "7875302_OVER"
   ],
-  "last_poly_scan_ts": 1797506545.026779,
-  "last_heartbeat_hour": 12,
+  "last_poly_scan_ts": 1797510989.0310767,
+  "last_heartbeat_hour": 13,
   "no_games_notified": false
 }
