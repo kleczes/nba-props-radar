@@ -2,61 +2,65 @@
   "game_date": "2026-12-17",
   "known_injuries": {
     "11": [
-      "Johnny Furphy (Out)",
-      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
+      "Ben Sheppard (Out)",
+      "Johnny Furphy (Out)",
       "Tyrese Haliburton (Out)"
     ],
     "20": [
-      "Ariel Hukporti (Out)",
       "Dean Wade (Out)",
+      "Ariel Hukporti (Out)",
       "Jaylen Brown (Out)"
     ],
     "7": [
+      "Rui Hachimura (Out)",
+      "Derrick Jones Jr. (Out)",
+      "Kris Dunn (Out)",
       "Spencer Jones (Out)"
     ],
     "1": [
       "CJ McCollum (Out)",
-      "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)",
       "Asa Newell (Out)",
-      "Henri Veesaar (Out)"
+      "Henri Veesaar (Out)",
+      "Jalen Johnson (Out)",
+      "Mouhamed Gueye (Out)"
     ],
     "22": [
-      "Shaedon Sharpe (Out)",
-      "Vit Krejci (Out)",
       "Damian Lillard (Out)",
+      "Shaedon Sharpe (Out)",
+      "Yang Hansen (Out)",
       "Jrue Holiday (Out)",
-      "Yang Hansen (Out)"
+      "Vit Krejci (Out)"
     ],
     "6": [
-      "Kyrie Irving (Out)",
       "Dereck Lively II (Out)",
+      "P.J. Washington (Out)",
+      "Kyrie Irving (Out)",
       "Tarik Biberovic (Out)",
       "Jett Howard (Out)",
-      "P.J. Washington (Out)",
       "Sergio de Larrea (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7875302_OVER",
-    "7875666_UNDER",
-    "7876716_OVER",
-    "7875214_OVER",
-    "7875204_OVER",
-    "7878608_OVER",
-    "7876674_OVER",
-    "7876725_OVER",
-    "7875609_UNDER",
-    "7876728_UNDER",
-    "7876710_OVER",
     "7876688_OVER",
+    "7878608_OVER",
+    "7876716_OVER",
+    "7875666_UNDER",
+    "7875214_OVER",
+    "7876725_OVER",
+    "7875204_OVER",
     "7876746_OVER",
     "7878677_UNDER",
     "7875226_UNDER",
-    "7876686_UNDER"
+    "7876674_OVER",
+    "7876710_OVER",
+    "7875302_OVER",
+    "7875609_UNDER",
+    "7876728_UNDER",
+    "7876686_UNDER",
+    "7877059_OVER"
   ],
-  "last_poly_scan_ts": 1797532552.2478037,
-  "last_heartbeat_hour": 19,
+  "last_poly_scan_ts": 1797535356.9892163,
+  "last_heartbeat_hour": 20,
   "no_games_notified": false
 }
