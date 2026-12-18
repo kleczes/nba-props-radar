@@ -3,42 +3,42 @@
   "known_injuries": {
     "11": [
       "Quenton Jackson (Out)",
-      "Tyrese Haliburton (Out)",
+      "Ben Sheppard (Out)",
       "Johnny Furphy (Out)",
-      "Ben Sheppard (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)",
       "Jabari Walker (Out)"
     ],
     "7": [
-      "Rui Hachimura (Out)",
-      "Spencer Jones (Out)",
       "Derrick Jones Jr. (Out)",
-      "Kris Dunn (Out)"
+      "Rui Hachimura (Out)",
+      "Kris Dunn (Out)",
+      "Spencer Jones (Out)"
     ],
     "1": [
-      "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)",
-      "Henri Veesaar (Out)",
       "CJ McCollum (Out)",
-      "Asa Newell (Out)"
+      "Jalen Johnson (Out)",
+      "Mouhamed Gueye (Out)",
+      "Asa Newell (Out)",
+      "Henri Veesaar (Out)"
     ],
     "22": [
-      "Damian Lillard (Out)",
       "Jrue Holiday (Out)",
       "Vit Krejci (Out)",
-      "Yang Hansen (Out)",
-      "Shaedon Sharpe (Out)"
+      "Damian Lillard (Out)",
+      "Shaedon Sharpe (Out)",
+      "Yang Hansen (Out)"
     ],
     "6": [
+      "Tarik Biberovic (Out)",
+      "Kyrie Irving (Out)",
+      "Sergio de Larrea (Out)",
       "Dereck Lively II (Out)",
       "P.J. Washington (Out)",
       "Jett Howard (Out)",
-      "Sergio de Larrea (Out)",
-      "Tobi Lawal (Out)",
-      "Kyrie Irving (Out)",
-      "Tarik Biberovic (Out)"
+      "Tobi Lawal (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -88,6 +88,6 @@
     "7882119_UNDER"
   ],
   "last_poly_scan_ts": 1797554821.4139633,
-  "last_heartbeat_hour": 1,
+  "last_heartbeat_hour": 2,
   "no_games_notified": false
 }
