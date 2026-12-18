@@ -2,37 +2,37 @@
   "game_date": "2026-12-18",
   "known_injuries": {
     "25": [
-      "Alex Caruso (Out)",
-      "Thomas Sorber (Out)",
-      "Jalen Williams (Out)",
+      "Cason Wallace (Out)",
       "Chet Holmgren (Out)",
-      "Cason Wallace (Out)"
+      "Thomas Sorber (Out)",
+      "Alex Caruso (Out)",
+      "Jalen Williams (Out)"
     ],
     "27": [
       "Tristan Vukcevic (Out)",
-      "Justin Champagnie (Out)",
-      "Jamir Watkins (Out)"
+      "Jamir Watkins (Out)",
+      "Justin Champagnie (Out)"
     ],
     "19": [
-      "Franz Wagner (Out)",
-      "Noah Penda (Out)",
       "Paolo Banchero (Out)",
+      "Franz Wagner (Out)",
       "Izaiyah Nelson (Out)",
+      "Noah Penda (Out)",
       "Jonathan Isaac (Out)"
     ],
     "30": [
-      "Coby White (Out)",
-      "Kon Knueppel (Out)"
+      "Kon Knueppel (Out)",
+      "Coby White (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
       "Trayce Jackson-Davis (Out)",
-      "Scottie Barnes (Out)",
-      "Collin Murray-Boyles (Out)"
+      "Collin Murray-Boyles (Out)",
+      "Kawhi Leonard (Out)",
+      "Scottie Barnes (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "Moses Moody (Out)",
+      "Jimmy Butler III (Out)",
       "Kristaps Porzingis (Out)"
     ],
     "5": [
@@ -42,49 +42,49 @@
       "Payton Pritchard (Out)"
     ],
     "18": [
-      "Jordan Clarkson (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Jordan Clarkson (Out)"
     ],
     "8": [
-      "Cade Cunningham (Out)",
       "Paul Reed (Out)",
-      "Javonte Green (Out)",
-      "Taurean Prince (Out)"
+      "Taurean Prince (Out)",
+      "Cade Cunningham (Out)",
+      "Javonte Green (Out)"
     ],
     "29": [
-      "GG Jackson (Out)",
-      "Richie Saunders (Out)",
       "Karim Lopez (Out)",
+      "Richie Saunders (Out)",
       "Ty Jerome (Out)",
-      "Cameron Boozer (Out)"
+      "Cameron Boozer (Out)",
+      "GG Jackson (Out)"
     ],
     "12": [
-      "Aaron Gordon (Out)",
-      "Jordan Miller (Out)",
       "Bradley Beal (Out)",
-      "Zeke Nnaji (Out)"
+      "Jordan Miller (Out)",
+      "Zeke Nnaji (Out)",
+      "Aaron Gordon (Out)"
     ],
     "10": [],
     "26": [
-      "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Darryn Peterson (Out)"
     ],
     "21": [
-      "Koa Peat (Out)",
       "Mark Williams (Out)",
+      "Collin Gillespie (Out)",
       "Luke Kennard (Out)",
-      "Collin Gillespie (Out)"
+      "Koa Peat (Out)"
     ],
     "16": [
-      "Anthony Edwards (Out)",
-      "Terrence Shannon Jr. (Out)",
       "Joan Beringer (Out)",
-      "Donte DiVincenzo (Out)"
+      "Donte DiVincenzo (Out)",
+      "Anthony Edwards (Out)",
+      "Terrence Shannon Jr. (Out)"
     ],
     "15": [
+      "Myles Turner (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Kyle Kuzma (Out)",
-      "Myles Turner (Out)"
+      "Kyle Kuzma (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
@@ -93,17 +93,17 @@
       "Bronny James (Out)"
     ],
     "24": [
+      "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)",
-      "Keldon Johnson (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "23": [
       "Keegan Murray (Out)",
       "Ben Simmons (Out)"
     ],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ],
     "14": [],
     "17": [
@@ -141,6 +141,6 @@
     "7892306_OVER"
   ],
   "last_poly_scan_ts": 1797603630.2839327,
-  "last_heartbeat_hour": 15,
+  "last_heartbeat_hour": 16,
   "no_games_notified": false
 }
