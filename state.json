@@ -3,37 +3,37 @@
   "known_injuries": {
     "25": [
       "Thomas Sorber (Out)",
-      "Cason Wallace (Out)",
       "Alex Caruso (Out)",
-      "Chet Holmgren (Out)",
-      "Jalen Williams (Out)"
+      "Cason Wallace (Out)",
+      "Jalen Williams (Out)",
+      "Chet Holmgren (Out)"
     ],
     "27": [
       "Tristan Vukcevic (Out)",
-      "Justin Champagnie (Out)",
-      "Jamir Watkins (Out)"
+      "Jamir Watkins (Out)",
+      "Justin Champagnie (Out)"
     ],
     "19": [
-      "Franz Wagner (Out)",
-      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
-      "Jonathan Isaac (Out)",
-      "Noah Penda (Out)"
+      "Izaiyah Nelson (Out)",
+      "Franz Wagner (Out)",
+      "Noah Penda (Out)",
+      "Jonathan Isaac (Out)"
     ],
     "30": [
-      "Kon Knueppel (Out)",
-      "Coby White (Out)"
+      "Coby White (Out)",
+      "Kon Knueppel (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)",
       "Collin Murray-Boyles (Out)",
-      "Kawhi Leonard (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Scottie Barnes (Out)"
     ],
     "9": [
+      "Kristaps Porzingis (Out)",
       "Moses Moody (Out)",
-      "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)"
+      "Jimmy Butler III (Out)"
     ],
     "5": [
       "Nae'Qwan Tomlin (Out)"
@@ -47,23 +47,23 @@
       "Jordan Clarkson (Out)"
     ],
     "8": [
-      "Taurean Prince (Out)",
       "Cade Cunningham (Out)",
       "Paul Reed (Out)",
+      "Taurean Prince (Out)",
       "Javonte Green (Out)"
     ],
     "29": [
-      "Cameron Boozer (Out)",
-      "Ty Jerome (Out)",
-      "Karim Lopez (Out)",
       "GG Jackson (Out)",
-      "Richie Saunders (Out)"
+      "Ty Jerome (Out)",
+      "Cameron Boozer (Out)",
+      "Richie Saunders (Out)",
+      "Karim Lopez (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
-      "Aaron Gordon (Out)",
+      "Zeke Nnaji (Out)",
       "Bradley Beal (Out)",
-      "Zeke Nnaji (Out)"
+      "Aaron Gordon (Out)",
+      "Jordan Miller (Out)"
     ],
     "10": [],
     "26": [
@@ -71,16 +71,16 @@
       "Darryn Peterson (Out)"
     ],
     "21": [
-      "Collin Gillespie (Out)",
-      "Koa Peat (Out)",
       "Luke Kennard (Out)",
+      "Koa Peat (Out)",
+      "Collin Gillespie (Out)",
       "Mark Williams (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
+      "Terrence Shannon Jr. (Out)",
       "Donte DiVincenzo (Out)",
-      "Anthony Edwards (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Joan Beringer (Out)",
+      "Anthony Edwards (Out)"
     ],
     "15": [
       "Myles Turner (Out)",
@@ -103,8 +103,8 @@
       "Keegan Murray (Out)"
     ],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ],
     "14": [],
     "17": [
@@ -112,49 +112,53 @@
     ]
   },
   "alerted_poly_keys": [
-    "7899065_OVER",
-    "7896827_UNDER",
-    "7892641_OVER",
-    "7892939_OVER",
-    "7891112_OVER",
-    "7891082_OVER",
-    "7892870_OVER",
-    "7892635_UNDER",
-    "7891609_OVER",
-    "7893023_OVER",
-    "7891508_OVER",
-    "7892715_OVER",
-    "7896993_OVER",
-    "7892494_UNDER",
-    "7898072_UNDER",
-    "7894035_OVER",
-    "7892710_OVER",
-    "7891507_OVER",
-    "7898533_OVER",
-    "7893668_OVER",
-    "7891120_OVER",
-    "7891229_OVER",
-    "7899064_OVER",
-    "7894849_OVER",
-    "7896374_OVER",
-    "7895542_OVER",
-    "7894093_OVER",
-    "7893665_OVER",
-    "7891241_OVER",
     "7897672_OVER",
     "7895016_OVER",
-    "7896787_OVER",
-    "7895011_OVER",
-    "7895003_OVER",
-    "7894889_OVER",
+    "7892651_OVER",
+    "7896374_OVER",
+    "7891112_OVER",
+    "7891609_OVER",
+    "7893668_OVER",
+    "7892494_UNDER",
+    "7894849_OVER",
     "7892007_OVER",
-    "7892316_OVER",
-    "7898543_OVER",
+    "7892663_UNDER",
+    "7891508_OVER",
+    "7892715_OVER",
+    "7894093_OVER",
+    "7893023_OVER",
+    "7894035_OVER",
+    "7899065_OVER",
+    "7891229_OVER",
+    "7898533_OVER",
+    "7893665_OVER",
     "7895511_OVER",
+    "7895011_OVER",
+    "7891507_OVER",
+    "7898072_UNDER",
+    "7891241_OVER",
+    "7892939_OVER",
+    "7892710_OVER",
+    "7891082_OVER",
+    "7892728_OVER",
+    "7894489_OVER",
+    "7898543_OVER",
+    "7892316_OVER",
+    "7892955_OVER",
+    "7896787_OVER",
     "7892306_OVER",
-    "7892651_OVER"
+    "7899064_OVER",
+    "7892641_OVER",
+    "7892635_UNDER",
+    "7895003_OVER",
+    "7896827_UNDER",
+    "7895542_OVER",
+    "7891120_OVER",
+    "7896993_OVER",
+    "7894889_OVER",
+    "7892870_OVER"
   ],
-  "last_poly_scan_ts": 1797612266.5629632,
+  "last_poly_scan_ts": 1797616146.63753,
   "last_heartbeat_hour": 18,
   "no_games_notified": false
 }
