@@ -2,12 +2,12 @@
   "game_date": "2026-12-19",
   "known_injuries": {
     "1": [
-      "Mouhamed Gueye (Out)",
+      "Aaron Wiggins (Out)",
       "Jalen Johnson (Out)",
-      "CJ McCollum (Out)",
-      "Asa Newell (Out)",
       "Henri Veesaar (Out)",
-      "Aaron Wiggins (Out)"
+      "Mouhamed Gueye (Out)",
+      "Asa Newell (Out)",
+      "CJ McCollum (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -16,32 +16,32 @@
       "Trevon Brazile (Out)"
     ],
     "22": [
-      "Yang Hansen (Out)",
-      "Jrue Holiday (Out)",
+      "Shaedon Sharpe (Out)",
       "Vit Krejci (Out)",
-      "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)"
+      "Jrue Holiday (Out)",
+      "Yang Hansen (Out)",
+      "Damian Lillard (Out)"
     ],
     "13": [
       "Bronny James (Out)"
     ],
     "6": [
-      "Tarik Biberovic (Out)",
       "Sergio de Larrea (Out)",
-      "Jett Howard (Out)",
-      "Kyrie Irving (Out)",
       "Dereck Lively II (Out)",
-      "P.J. Washington (Out)"
+      "Jett Howard (Out)",
+      "Tarik Biberovic (Out)",
+      "P.J. Washington (Out)",
+      "Kyrie Irving (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
     ],
     "19": [
-      "Paolo Banchero (Out)",
-      "Jonathan Isaac (Out)",
+      "Franz Wagner (Out)",
       "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)",
-      "Franz Wagner (Out)"
+      "Jonathan Isaac (Out)",
+      "Paolo Banchero (Out)",
+      "Noah Penda (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -57,6 +57,6 @@
     "7918618_OVER"
   ],
   "last_poly_scan_ts": 1797668809.2453694,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": false
 }
