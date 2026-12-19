@@ -4,10 +4,10 @@
     "1": [
       "Henri Veesaar (Out)",
       "Mouhamed Gueye (Out)",
-      "Aaron Wiggins (Out)",
       "Jalen Johnson (Out)",
-      "Asa Newell (Out)",
-      "CJ McCollum (Out)"
+      "Aaron Wiggins (Out)",
+      "CJ McCollum (Out)",
+      "Asa Newell (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -16,9 +16,9 @@
       "Trevon Brazile (Out)"
     ],
     "22": [
+      "Vit Krejci (Out)",
       "Yang Hansen (Out)",
       "Jrue Holiday (Out)",
-      "Vit Krejci (Out)",
       "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)"
     ],
@@ -26,47 +26,47 @@
       "Bronny James (Out)"
     ],
     "6": [
-      "Sergio de Larrea (Out)",
       "Jett Howard (Out)",
-      "Tarik Biberovic (Out)",
-      "P.J. Washington (Out)",
+      "Kyrie Irving (Out)",
       "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)"
+      "Sergio de Larrea (Out)",
+      "P.J. Washington (Out)",
+      "Tarik Biberovic (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
     ],
     "19": [
-      "Izaiyah Nelson (Out)",
-      "Franz Wagner (Out)",
-      "Noah Penda (Out)",
       "Paolo Banchero (Out)",
-      "Jonathan Isaac (Out)"
+      "Izaiyah Nelson (Out)",
+      "Jonathan Isaac (Out)",
+      "Noah Penda (Out)",
+      "Franz Wagner (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7918588_OVER",
-    "7918050_OVER",
-    "7918566_OVER",
-    "7918313_OVER",
-    "7918618_OVER",
-    "7918578_OVER",
     "7917002_UNDER",
-    "7918046_OVER",
+    "7918588_OVER",
+    "7918313_OVER",
     "7918600_OVER",
-    "7918166_OVER",
-    "7918643_OVER",
+    "7917005_UNDER",
+    "7916993_UNDER",
+    "7917030_OVER",
+    "7918255_OVER",
+    "7918566_OVER",
+    "7918578_OVER",
+    "7918046_OVER",
     "7918038_OVER",
     "7917081_OVER",
-    "7917030_OVER",
     "7917111_UNDER",
     "7918032_OVER",
-    "7918255_OVER",
+    "7918618_OVER",
+    "7918643_OVER",
+    "7918050_OVER",
     "7919249_OVER",
-    "7917005_UNDER",
-    "7916993_UNDER"
+    "7918166_OVER"
   ],
-  "last_poly_scan_ts": 1797694887.4838192,
+  "last_poly_scan_ts": 1797698605.4991088,
   "last_heartbeat_hour": 17,
   "no_games_notified": false
 }
