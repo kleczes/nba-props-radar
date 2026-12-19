@@ -3,11 +3,11 @@
   "known_injuries": {
     "1": [
       "Mouhamed Gueye (Out)",
-      "Henri Veesaar (Out)",
-      "Aaron Wiggins (Out)",
       "Asa Newell (Out)",
       "Jalen Johnson (Out)",
-      "CJ McCollum (Out)"
+      "CJ McCollum (Out)",
+      "Aaron Wiggins (Out)",
+      "Henri Veesaar (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -16,9 +16,9 @@
       "Trevon Brazile (Out)"
     ],
     "22": [
-      "Yang Hansen (Out)",
       "Vit Krejci (Out)",
       "Shaedon Sharpe (Out)",
+      "Yang Hansen (Out)",
       "Jrue Holiday (Out)",
       "Damian Lillard (Out)"
     ],
@@ -26,22 +26,22 @@
       "Bronny James (Out)"
     ],
     "6": [
-      "Sergio de Larrea (Out)",
-      "P.J. Washington (Out)",
       "Tarik Biberovic (Out)",
       "Kyrie Irving (Out)",
+      "Sergio de Larrea (Out)",
       "Dereck Lively II (Out)",
-      "Jett Howard (Out)"
+      "Jett Howard (Out)",
+      "P.J. Washington (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
     ],
     "19": [
       "Jonathan Isaac (Out)",
+      "Noah Penda (Out)",
       "Paolo Banchero (Out)",
       "Franz Wagner (Out)",
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)"
+      "Izaiyah Nelson (Out)"
     ]
   },
   "alerted_poly_keys": [
