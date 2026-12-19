@@ -2,12 +2,12 @@
   "game_date": "2026-12-19",
   "known_injuries": {
     "1": [
-      "Mouhamed Gueye (Out)",
-      "Asa Newell (Out)",
-      "Jalen Johnson (Out)",
       "CJ McCollum (Out)",
+      "Mouhamed Gueye (Out)",
+      "Jalen Johnson (Out)",
       "Aaron Wiggins (Out)",
-      "Henri Veesaar (Out)"
+      "Henri Veesaar (Out)",
+      "Asa Newell (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -16,55 +16,55 @@
       "Trevon Brazile (Out)"
     ],
     "22": [
+      "Damian Lillard (Out)",
       "Vit Krejci (Out)",
-      "Shaedon Sharpe (Out)",
       "Yang Hansen (Out)",
-      "Jrue Holiday (Out)",
-      "Damian Lillard (Out)"
+      "Shaedon Sharpe (Out)",
+      "Jrue Holiday (Out)"
     ],
     "13": [
       "Bronny James (Out)"
     ],
     "6": [
-      "Tarik Biberovic (Out)",
       "Kyrie Irving (Out)",
-      "Sergio de Larrea (Out)",
-      "Dereck Lively II (Out)",
       "Jett Howard (Out)",
-      "P.J. Washington (Out)"
+      "Tarik Biberovic (Out)",
+      "Sergio de Larrea (Out)",
+      "P.J. Washington (Out)",
+      "Dereck Lively II (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
     ],
     "19": [
-      "Jonathan Isaac (Out)",
-      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
       "Franz Wagner (Out)",
-      "Izaiyah Nelson (Out)"
+      "Jonathan Isaac (Out)",
+      "Noah Penda (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7918600_OVER",
-    "7918618_OVER",
-    "7917111_UNDER",
-    "7917081_OVER",
-    "7918255_OVER",
-    "7918566_OVER",
-    "7917002_UNDER",
-    "7917030_OVER",
     "7918588_OVER",
-    "7918313_OVER",
-    "7916993_UNDER",
-    "7918032_OVER",
-    "7918643_OVER",
-    "7918050_OVER",
-    "7918578_OVER",
     "7918166_OVER",
+    "7917081_OVER",
+    "7918032_OVER",
     "7918038_OVER",
-    "7917005_UNDER"
+    "7917030_OVER",
+    "7917002_UNDER",
+    "7918255_OVER",
+    "7918050_OVER",
+    "7918643_OVER",
+    "7918618_OVER",
+    "7918600_OVER",
+    "7918578_OVER",
+    "7918566_OVER",
+    "7917005_UNDER",
+    "7917111_UNDER",
+    "7916993_UNDER",
+    "7918313_OVER"
   ],
-  "last_poly_scan_ts": 1797686181.5828414,
-  "last_heartbeat_hour": 14,
+  "last_poly_scan_ts": 1797689708.4285328,
+  "last_heartbeat_hour": 15,
   "no_games_notified": false
 }
