@@ -3,11 +3,11 @@
   "known_injuries": {
     "1": [
       "Asa Newell (Out)",
-      "Mouhamed Gueye (Out)",
-      "Henri Veesaar (Out)",
       "CJ McCollum (Out)",
+      "Mouhamed Gueye (Out)",
+      "Aaron Wiggins (Out)",
       "Jalen Johnson (Out)",
-      "Aaron Wiggins (Out)"
+      "Henri Veesaar (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -16,32 +16,32 @@
       "Trevon Brazile (Out)"
     ],
     "22": [
+      "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)",
       "Jrue Holiday (Out)",
-      "Vit Krejci (Out)",
       "Yang Hansen (Out)",
-      "Damian Lillard (Out)"
+      "Vit Krejci (Out)"
     ],
     "13": [
       "Bronny James (Out)"
     ],
     "6": [
-      "P.J. Washington (Out)",
-      "Tarik Biberovic (Out)",
-      "Sergio de Larrea (Out)",
       "Jett Howard (Out)",
       "Kyrie Irving (Out)",
-      "Dereck Lively II (Out)"
+      "Dereck Lively II (Out)",
+      "Tarik Biberovic (Out)",
+      "P.J. Washington (Out)",
+      "Sergio de Larrea (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
     ],
     "19": [
-      "Franz Wagner (Out)",
-      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
-      "Noah Penda (Out)"
+      "Noah Penda (Out)",
+      "Franz Wagner (Out)",
+      "Izaiyah Nelson (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -94,6 +94,6 @@
     "7917111_UNDER"
   ],
   "last_poly_scan_ts": 1797707576.1312106,
-  "last_heartbeat_hour": 20,
+  "last_heartbeat_hour": 21,
   "no_games_notified": false
 }
