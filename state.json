@@ -2,12 +2,12 @@
   "game_date": "2026-12-19",
   "known_injuries": {
     "1": [
-      "Asa Newell (Out)",
-      "Aaron Wiggins (Out)",
-      "Jalen Johnson (Out)",
-      "Henri Veesaar (Out)",
       "CJ McCollum (Out)",
-      "Mouhamed Gueye (Out)"
+      "Jalen Johnson (Out)",
+      "Mouhamed Gueye (Out)",
+      "Aaron Wiggins (Out)",
+      "Henri Veesaar (Out)",
+      "Asa Newell (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
@@ -18,30 +18,30 @@
     "22": [
       "Jrue Holiday (Out)",
       "Vit Krejci (Out)",
-      "Shaedon Sharpe (Out)",
       "Yang Hansen (Out)",
+      "Shaedon Sharpe (Out)",
       "Damian Lillard (Out)"
     ],
     "13": [
       "Bronny James (Out)"
     ],
     "6": [
-      "Tarik Biberovic (Out)",
-      "Jett Howard (Out)",
       "Sergio de Larrea (Out)",
-      "P.J. Washington (Out)",
+      "Tarik Biberovic (Out)",
       "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)"
+      "P.J. Washington (Out)",
+      "Kyrie Irving (Out)",
+      "Jett Howard (Out)"
     ],
     "4": [
       "Caleb Wilson (Out)"
     ],
     "19": [
-      "Noah Penda (Out)",
-      "Izaiyah Nelson (Out)",
+      "Franz Wagner (Out)",
       "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
-      "Franz Wagner (Out)"
+      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)"
     ]
   },
   "alerted_poly_keys": [
