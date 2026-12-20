@@ -5,8 +5,8 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
-      "Darryn Peterson (Out)"
+      "Darryn Peterson (Out)",
+      "Josh Green (Out)"
     ],
     "27": [
       "Justin Champagnie (Out)",
@@ -14,56 +14,56 @@
       "Jamir Watkins (Out)"
     ],
     "29": [
-      "Ty Jerome (Out)",
-      "GG Jackson (Out)",
       "Karim Lopez (Out)",
+      "Richie Saunders (Out)",
       "Quinten Post (Out)",
+      "Ty Jerome (Out)",
       "Cameron Boozer (Out)",
-      "Richie Saunders (Out)"
+      "GG Jackson (Out)"
     ],
     "23": [
       "Ben Simmons (Out)",
       "Keegan Murray (Out)"
     ],
     "28": [
+      "Scottie Barnes (Out)",
       "Trayce Jackson-Davis (Out)",
-      "Kawhi Leonard (Out)",
-      "Scottie Barnes (Out)"
+      "Kawhi Leonard (Out)"
     ],
     "10": [
       "Steven Adams (Out)"
     ],
     "21": [
-      "Collin Gillespie (Out)",
-      "Mark Williams (Out)",
       "Koa Peat (Out)",
-      "Luke Kennard (Out)"
+      "Collin Gillespie (Out)",
+      "Luke Kennard (Out)",
+      "Mark Williams (Out)"
     ],
     "14": [],
     "17": [
       "Nolan Traore (Out)"
     ],
     "25": [
-      "Cason Wallace (Out)",
       "Alex Caruso (Out)",
       "Ajay Mitchell (Out)",
-      "Thomas Sorber (Out)",
       "Jalen Williams (Out)",
-      "Chet Holmgren (Out)"
+      "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)",
+      "Cason Wallace (Out)"
     ],
     "2": [],
     "1": [
-      "Aaron Wiggins (Out)",
       "CJ McCollum (Out)",
-      "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)",
+      "Henri Veesaar (Out)",
       "Asa Newell (Out)",
-      "Henri Veesaar (Out)"
+      "Mouhamed Gueye (Out)",
+      "Aaron Wiggins (Out)",
+      "Jalen Johnson (Out)"
     ],
     "24": [
+      "Keldon Johnson (Out)",
       "Tobias Harris (Out)",
       "De'Aaron Fox (Out)",
-      "Keldon Johnson (Out)",
       "Jayden Quaintance (Out)"
     ],
     "3": [
@@ -71,29 +71,29 @@
       "Bennedict Mathurin (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Jaime Jaquez Jr. (Out)",
+      "Myles Turner (Out)"
     ],
     "8": [
-      "Javonte Green (Out)",
-      "Taurean Prince (Out)",
+      "Paul Reed (Out)",
       "Cade Cunningham (Out)",
-      "Paul Reed (Out)"
+      "Javonte Green (Out)",
+      "Taurean Prince (Out)"
     ],
     "12": [
-      "Bradley Beal (Out)",
-      "Aaron Gordon (Out)",
       "Yanic Konan Niederhauser (Out)",
-      "Jordan Miller (Out)"
+      "Aaron Gordon (Out)",
+      "Jordan Miller (Out)",
+      "Bradley Beal (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "Kristaps Porzingis (Out)",
+      "Jimmy Butler III (Out)",
       "Moses Moody (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
       "Johnny Furphy (Out)",
+      "Tyrese Haliburton (Out)",
       "Ben Sheppard (Out)",
       "Quenton Jackson (Out)"
     ]
@@ -109,6 +109,6 @@
     "7934572_OVER"
   ],
   "last_poly_scan_ts": 1797759445.10708,
-  "last_heartbeat_hour": 10,
+  "last_heartbeat_hour": 11,
   "no_games_notified": false
 }
