@@ -5,22 +5,22 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
-      "Darryn Peterson (Out)"
+      "Darryn Peterson (Out)",
+      "Josh Green (Out)"
     ],
     "27": [
+      "Jamir Watkins (Out)",
       "Justin Champagnie (Out)",
-      "Tre Johnson (Out)",
       "Tristan Vukcevic (Out)",
-      "Jamir Watkins (Out)"
+      "Tre Johnson (Out)"
     ],
     "29": [
+      "Cameron Boozer (Out)",
       "Ty Jerome (Out)",
       "Karim Lopez (Out)",
       "GG Jackson (Out)",
-      "Richie Saunders (Out)",
       "Quinten Post (Out)",
-      "Cameron Boozer (Out)"
+      "Richie Saunders (Out)"
     ],
     "23": [
       "Ben Simmons (Out)",
@@ -29,17 +29,17 @@
     "28": [
       "Jakob Poeltl (Out)",
       "Kawhi Leonard (Out)",
-      "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Scottie Barnes (Out)"
     ],
     "10": [
       "Steven Adams (Out)"
     ],
     "21": [
+      "Dillon Brooks (Out)",
       "Mark Williams (Out)",
-      "Koa Peat (Out)",
       "Collin Gillespie (Out)",
-      "Dillon Brooks (Out)"
+      "Koa Peat (Out)"
     ],
     "14": [
       "Andrew Wiggins (Out)"
@@ -49,57 +49,57 @@
     ],
     "25": [
       "Cason Wallace (Out)",
+      "Chet Holmgren (Out)",
+      "Alex Caruso (Out)",
       "Ajay Mitchell (Out)",
       "Jalen Williams (Out)",
-      "Jaylin Williams (Out)",
       "Thomas Sorber (Out)",
-      "Alex Caruso (Out)",
-      "Chet Holmgren (Out)"
+      "Jaylin Williams (Out)"
     ],
     "2": [],
     "1": [
       "Aaron Wiggins (Out)",
       "Mouhamed Gueye (Out)",
-      "Henri Veesaar (Out)",
-      "CJ McCollum (Out)",
       "Jalen Johnson (Out)",
-      "Asa Newell (Out)"
+      "Asa Newell (Out)",
+      "CJ McCollum (Out)",
+      "Henri Veesaar (Out)"
     ],
     "24": [
-      "Jayden Quaintance (Out)",
       "Keldon Johnson (Out)",
-      "Tobias Harris (Out)",
-      "De'Aaron Fox (Out)"
+      "Jayden Quaintance (Out)",
+      "De'Aaron Fox (Out)",
+      "Tobias Harris (Out)"
     ],
     "3": [
-      "Bennedict Mathurin (Out)",
+      "Trendon Watford (Out)",
       "Karlo Matkovic (Out)",
-      "Trendon Watford (Out)"
+      "Bennedict Mathurin (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
-      "Caris LeVert (Out)",
+      "Jaime Jaquez Jr. (Out)",
       "Nate Ament (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Caris LeVert (Out)",
+      "Myles Turner (Out)"
     ],
     "8": [
-      "Jalen Duren (Out)",
-      "Paul Reed (Out)",
+      "Taurean Prince (Out)",
       "Javonte Green (Out)",
+      "Paul Reed (Out)",
       "Cade Cunningham (Out)",
-      "Taurean Prince (Out)"
+      "Jalen Duren (Out)"
     ],
     "12": [
-      "Aaron Gordon (Out)",
-      "Jordan Miller (Out)",
       "Bradley Beal (Out)",
-      "Yanic Konan Niederhauser (Out)"
+      "Jordan Miller (Out)",
+      "Yanic Konan Niederhauser (Out)",
+      "Aaron Gordon (Out)"
     ],
     "9": [
-      "Draymond Green (Out)",
-      "Moses Moody (Out)",
       "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)"
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)",
+      "Draymond Green (Out)"
     ],
     "11": [
       "Tyrese Haliburton (Out)",
@@ -253,6 +253,6 @@
     "7943658_UNDER"
   ],
   "last_poly_scan_ts": 1797806501.314445,
-  "last_heartbeat_hour": 23,
+  "last_heartbeat_hour": 0,
   "no_games_notified": false
 }
