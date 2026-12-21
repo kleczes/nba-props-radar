@@ -7,118 +7,121 @@
     ],
     "17": [
       "Mikel Brown Jr. (Out)",
-      "Trey Murphy III (Out)",
-      "Nolan Traore (Out)"
+      "Nolan Traore (Out)",
+      "Trey Murphy III (Out)"
     ],
     "23": [
       "Keegan Murray (Out)",
       "Ben Simmons (Out)"
     ],
     "22": [
+      "Shaedon Sharpe (Out)",
       "Damian Lillard (Out)",
-      "Vit Krejci (Out)",
-      "Shaedon Sharpe (Out)"
+      "Vit Krejci (Out)"
     ],
     "18": [
       "Jalen Brunson (Out)",
-      "Miles McBride (Out)",
       "Jordan Clarkson (Out)",
-      "Mohamed Diawara (Out)",
-      "Landry Shamet (Out)"
+      "Landry Shamet (Out)",
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
     ],
     "16": [
-      "Bones Hyland (Out)",
-      "Donte DiVincenzo (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Joan Beringer (Out)",
-      "Anthony Edwards (Out)"
+      "Donte DiVincenzo (Out)",
+      "Bones Hyland (Out)",
+      "Anthony Edwards (Out)",
+      "Joan Beringer (Out)"
     ],
     "4": [
-      "Caleb Wilson (Out)",
-      "Jalen Smith (Out)"
+      "Jalen Smith (Out)",
+      "Caleb Wilson (Out)"
     ],
     "21": [
-      "Collin Gillespie (Out)",
       "Koa Peat (Out)",
+      "Collin Gillespie (Out)",
       "Mark Williams (Out)"
     ],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ],
     "13": [],
     "20": [
-      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)",
       "Rayan Rupert (Out)",
-      "Ariel Hukporti (Out)"
+      "Joel Embiid (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
       "Ben Sheppard (Out)",
+      "Tyrese Haliburton (Out)",
       "Quenton Jackson (Out)"
     ],
     "12": [
-      "Yanic Konan Niederhauser (Out)",
-      "Bradley Beal (Out)",
       "Jordan Miller (Out)",
-      "Aaron Gordon (Out)"
+      "Yanic Konan Niederhauser (Out)",
+      "Aaron Gordon (Out)",
+      "Bradley Beal (Out)"
     ],
     "24": [
+      "Victor Wembanyama (Out)",
       "Devin Vassell (Out)",
       "Keldon Johnson (Out)",
       "Jayden Quaintance (Out)",
-      "De'Aaron Fox (Out)",
-      "Victor Wembanyama (Out)"
+      "De'Aaron Fox (Out)"
     ],
     "7": [
       "Trevon Brazile (Out)"
     ],
     "19": [
-      "Noah Penda (Out)",
-      "Izaiyah Nelson (Out)",
-      "Franz Wagner (Out)",
+      "Goga Bitadze (Out)",
       "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
-      "Goga Bitadze (Out)"
+      "Izaiyah Nelson (Out)",
+      "Noah Penda (Out)",
+      "Franz Wagner (Out)"
     ],
     "29": [
-      "Karim Lopez (Out)",
       "Quinten Post (Out)",
-      "Richie Saunders (Out)",
-      "Cameron Boozer (Out)",
+      "GG Jackson (Out)",
       "Ty Jerome (Out)",
-      "GG Jackson (Out)"
+      "Cameron Boozer (Out)",
+      "Karim Lopez (Out)",
+      "Richie Saunders (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
+      "Tyler Herro (Out)",
+      "Nate Ament (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Nate Ament (Out)"
+      "Myles Turner (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7962847_OVER",
-    "7957576_OVER",
-    "7956721_OVER",
     "7962046_OVER",
-    "7960365_OVER",
-    "7958468_OVER",
-    "7958413_OVER",
-    "7956204_OVER",
-    "7960369_OVER",
-    "7959172_OVER",
-    "7956872_UNDER",
-    "7960373_OVER",
     "7956222_OVER",
+    "7960620_OVER",
     "7956689_OVER",
     "7959624_UNDER",
-    "7960620_OVER",
-    "7959674_OVER",
-    "7958389_OVER"
+    "7956872_UNDER",
+    "7958389_OVER",
+    "7957576_OVER",
+    "7958391_UNDER",
+    "7960373_OVER",
+    "7958468_OVER",
+    "7960365_OVER",
+    "7958429_UNDER",
+    "7959172_OVER",
+    "7960369_OVER",
+    "7956721_OVER",
+    "7962847_OVER",
+    "7958413_OVER",
+    "7956204_OVER",
+    "7959674_OVER"
   ],
-  "last_poly_scan_ts": 1797878446.935385,
-  "last_heartbeat_hour": 19,
+  "last_poly_scan_ts": 1797881222.1096885,
+  "last_heartbeat_hour": 20,
   "no_games_notified": false
 }
