@@ -20,115 +20,118 @@
       "Shaedon Sharpe (Out)"
     ],
     "18": [
-      "Miles McBride (Out)",
-      "Landry Shamet (Out)",
-      "Jalen Brunson (Out)",
       "Mohamed Diawara (Out)",
-      "Jordan Clarkson (Out)"
+      "Landry Shamet (Out)",
+      "Miles McBride (Out)",
+      "Jordan Clarkson (Out)",
+      "Jalen Brunson (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
     ],
     "16": [
-      "Bones Hyland (Out)",
       "Terrence Shannon Jr. (Out)",
+      "Donte DiVincenzo (Out)",
       "Joan Beringer (Out)",
       "Anthony Edwards (Out)",
-      "Donte DiVincenzo (Out)"
+      "Bones Hyland (Out)"
     ],
     "4": [
-      "Caleb Wilson (Out)",
-      "Jalen Smith (Out)"
+      "Jalen Smith (Out)",
+      "Caleb Wilson (Out)"
     ],
     "21": [
-      "Koa Peat (Out)",
       "Mark Williams (Out)",
+      "Dillon Brooks (Out)",
       "Collin Gillespie (Out)",
-      "Dillon Brooks (Out)"
+      "Koa Peat (Out)"
     ],
     "3": [
-      "Bennedict Mathurin (Out)",
-      "Karlo Matkovic (Out)"
+      "Karlo Matkovic (Out)",
+      "Bennedict Mathurin (Out)"
     ],
-    "13": [],
+    "13": [
+      "Adou Thiero (Out)"
+    ],
     "20": [
-      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)",
       "Rayan Rupert (Out)",
-      "Ariel Hukporti (Out)"
+      "Joel Embiid (Out)"
     ],
     "11": [
-      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
+      "Braden Smith (Out)",
+      "Ben Sheppard (Out)",
       "Tyrese Haliburton (Out)"
     ],
     "12": [
-      "Darius Garland (Out)",
-      "Bradley Beal (Out)",
       "Jordan Miller (Out)",
-      "Isaiah Jackson (Out)"
+      "Isaiah Jackson (Out)",
+      "Darius Garland (Out)",
+      "Bradley Beal (Out)"
     ],
     "24": [
-      "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)",
-      "Devin Vassell (Out)",
       "Victor Wembanyama (Out)",
-      "Keldon Johnson (Out)"
+      "Devin Vassell (Out)",
+      "Keldon Johnson (Out)",
+      "De'Aaron Fox (Out)",
+      "Jayden Quaintance (Out)"
     ],
     "7": [
       "Trevon Brazile (Out)"
     ],
     "19": [
-      "Franz Wagner (Out)",
-      "Noah Penda (Out)",
-      "Jonathan Isaac (Out)",
-      "Paolo Banchero (Out)",
       "Goga Bitadze (Out)",
-      "Izaiyah Nelson (Out)"
+      "Jonathan Isaac (Out)",
+      "Franz Wagner (Out)",
+      "Izaiyah Nelson (Out)",
+      "Paolo Banchero (Out)",
+      "Noah Penda (Out)"
     ],
     "29": [
+      "Karim Lopez (Out)",
       "Ty Jerome (Out)",
+      "Richie Saunders (Out)",
       "GG Jackson (Out)",
       "Cameron Boozer (Out)",
-      "Quinten Post (Out)",
-      "Karim Lopez (Out)",
-      "Richie Saunders (Out)"
+      "Quinten Post (Out)"
     ],
     "15": [
+      "Jaime Jaquez Jr. (Out)",
+      "Caris LeVert (Out)",
       "Tyler Herro (Out)",
       "Kyle Kuzma (Out)",
-      "Myles Turner (Out)",
-      "Caris LeVert (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Myles Turner (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7959172_OVER",
-    "7959674_OVER",
-    "7960620_OVER",
-    "7957576_OVER",
-    "7956222_OVER",
-    "7960373_OVER",
-    "7962046_OVER",
-    "7958389_OVER",
-    "7959251_UNDER",
-    "7956721_OVER",
-    "7958391_UNDER",
-    "7962847_OVER",
-    "7958468_OVER",
-    "7956872_UNDER",
-    "7956771_OVER",
-    "7956689_OVER",
-    "7957127_UNDER",
-    "7958413_OVER",
-    "7967261_UNDER",
-    "7956204_OVER",
     "7959624_UNDER",
+    "7958468_OVER",
+    "7958391_UNDER",
+    "7962046_OVER",
+    "7960365_OVER",
+    "7957576_OVER",
+    "7958413_OVER",
     "7958429_UNDER",
+    "7959674_OVER",
     "7960369_OVER",
+    "7957127_UNDER",
     "7957611_OVER",
-    "7960365_OVER"
+    "7962847_OVER",
+    "7967261_UNDER",
+    "7959172_OVER",
+    "7956222_OVER",
+    "7956721_OVER",
+    "7959251_UNDER",
+    "7956204_OVER",
+    "7956872_UNDER",
+    "7960373_OVER",
+    "7956689_OVER",
+    "7958389_OVER",
+    "7956771_OVER",
+    "7960620_OVER"
   ],
-  "last_poly_scan_ts": 1797885636.1385093,
-  "last_heartbeat_hour": 21,
+  "last_poly_scan_ts": 1797887924.4823043,
+  "last_heartbeat_hour": 22,
   "no_games_notified": false
 }
