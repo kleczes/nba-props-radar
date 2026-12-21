@@ -15,40 +15,40 @@
       "Keegan Murray (Out)"
     ],
     "22": [
-      "Shaedon Sharpe (Out)",
       "Damian Lillard (Out)",
-      "Vit Krejci (Out)"
+      "Vit Krejci (Out)",
+      "Shaedon Sharpe (Out)"
     ],
     "18": [
-      "Jordan Clarkson (Out)",
       "Mohamed Diawara (Out)",
-      "Jalen Brunson (Out)",
       "Miles McBride (Out)",
+      "Jordan Clarkson (Out)",
+      "Jalen Brunson (Out)",
       "Landry Shamet (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
     ],
     "16": [
+      "Donte DiVincenzo (Out)",
       "Anthony Edwards (Out)",
       "Joan Beringer (Out)",
-      "Terrence Shannon Jr. (Out)",
-      "Donte DiVincenzo (Out)"
+      "Terrence Shannon Jr. (Out)"
     ],
     "4": [
       "Jalen Smith (Out)",
       "Caleb Wilson (Out)"
     ],
     "21": [
-      "Koa Peat (Out)",
+      "Dillon Brooks (Out)",
       "Collin Gillespie (Out)",
-      "Mark Williams (Out)",
-      "Dillon Brooks (Out)"
+      "Koa Peat (Out)",
+      "Mark Williams (Out)"
     ],
     "3": [
-      "Trendon Watford (Out)",
+      "Karlo Matkovic (Out)",
       "Bennedict Mathurin (Out)",
-      "Karlo Matkovic (Out)"
+      "Trendon Watford (Out)"
     ],
     "13": [],
     "20": [
@@ -56,16 +56,16 @@
       "Ariel Hukporti (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
-      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
-      "Braden Smith (Out)"
+      "Braden Smith (Out)",
+      "Ben Sheppard (Out)",
+      "Tyrese Haliburton (Out)"
     ],
     "12": [
-      "Yanic Konan Niederhauser (Out)",
+      "Jordan Miller (Out)",
       "Bradley Beal (Out)",
       "Aaron Gordon (Out)",
-      "Jordan Miller (Out)"
+      "Yanic Konan Niederhauser (Out)"
     ],
     "24": [
       "De'Aaron Fox (Out)",
@@ -76,27 +76,27 @@
       "Trevon Brazile (Out)"
     ],
     "19": [
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)",
-      "Jonathan Isaac (Out)",
       "Goga Bitadze (Out)",
       "Franz Wagner (Out)",
-      "Paolo Banchero (Out)"
+      "Paolo Banchero (Out)",
+      "Noah Penda (Out)",
+      "Jonathan Isaac (Out)",
+      "Izaiyah Nelson (Out)"
     ],
     "29": [
-      "Richie Saunders (Out)",
-      "Cameron Boozer (Out)",
       "GG Jackson (Out)",
-      "Karim Lopez (Out)",
       "Ty Jerome (Out)",
-      "Quinten Post (Out)"
+      "Quinten Post (Out)",
+      "Cameron Boozer (Out)",
+      "Richie Saunders (Out)",
+      "Karim Lopez (Out)"
     ],
     "15": [
       "Nate Ament (Out)",
-      "Caris LeVert (Out)",
-      "Tyler Herro (Out)",
+      "Jaime Jaquez Jr. (Out)",
       "Myles Turner (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Tyler Herro (Out)",
+      "Caris LeVert (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -115,6 +115,6 @@
     "7959172_OVER"
   ],
   "last_poly_scan_ts": 1797860783.0053024,
-  "last_heartbeat_hour": 14,
+  "last_heartbeat_hour": 15,
   "no_games_notified": false
 }
