@@ -365,6 +365,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "7977927_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "PTS",
+      "player": "Daniel Gafford",
+      "norm_name": "daniel gafford",
+      "match": "DAL vs GS",
+      "side": "OVER / YES",
+      "line": 10.5,
+      "odds": 2.0,
+      "ask_cents": 50.0,
+      "model_prob": 56.7,
+      "value_pct": 13.4,
+      "proj": 12.56,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "7977977_UNDER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "AST",
+      "player": "Zaccharie Risacher",
+      "norm_name": "zaccharie risacher",
+      "match": "DAL vs GS",
+      "side": "UNDER",
+      "line": 1.5,
+      "odds": 1.59,
+      "ask_cents": 63.0,
+      "model_prob": 70.3,
+      "value_pct": 11.6,
+      "proj": 1.19,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
