@@ -613,6 +613,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "7978309_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "PTS",
+      "player": "Jamison Battle",
+      "norm_name": "jamison battle",
+      "match": "TOR vs WSH",
+      "side": "OVER / YES",
+      "line": 9.5,
+      "odds": 2.17,
+      "ask_cents": 46.0,
+      "model_prob": 62.2,
+      "value_pct": 35.2,
+      "proj": 11.63,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "7981908_UNDER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "PTS",
+      "player": "Gui Santos",
+      "norm_name": "gui santos",
+      "match": "GS vs DAL",
+      "side": "UNDER",
+      "line": 10.5,
+      "odds": 1.75,
+      "ask_cents": 57.0,
+      "model_prob": 63.5,
+      "value_pct": 11.4,
+      "proj": 8.3,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
