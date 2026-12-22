@@ -2,36 +2,36 @@
   "game_date": "2026-12-22",
   "known_injuries": {
     "25": [
-      "Thomas Sorber (Out)",
-      "Chet Holmgren (Out)",
       "Cason Wallace (Out)",
-      "Jalen Williams (Out)",
+      "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)",
       "Ajay Mitchell (Out)",
+      "Jalen Williams (Out)",
       "Alex Caruso (Out)"
     ],
     "8": [
-      "Cade Cunningham (Out)",
       "Jalen Duren (Out)",
-      "Taurean Prince (Out)"
+      "Taurean Prince (Out)",
+      "Cade Cunningham (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
+      "Trayce Jackson-Davis (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Kawhi Leonard (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
-      "Moses Moody (Out)"
+      "Jimmy Butler III (Out)",
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "6": [
-      "Tarik Biberovic (Out)",
-      "Dereck Lively II (Out)",
-      "P.J. Washington (Out)",
+      "Kyrie Irving (Out)",
       "Jett Howard (Out)",
+      "P.J. Washington (Out)",
+      "Tarik Biberovic (Out)",
       "Sergio de Larrea (Out)",
-      "Kyrie Irving (Out)"
+      "Dereck Lively II (Out)"
     ],
     "27": [
       "Jamir Watkins (Out)",
@@ -40,17 +40,18 @@
     ]
   },
   "alerted_poly_keys": [
-    "7979344_OVER",
-    "7977620_OVER",
-    "7977977_UNDER",
-    "7977959_OVER",
-    "7981914_OVER",
-    "7977921_OVER",
     "7977927_OVER",
-    "7977971_OVER"
+    "7977620_OVER",
+    "7977971_OVER",
+    "7979344_OVER",
+    "7977921_OVER",
+    "7977959_OVER",
+    "7978411_UNDER",
+    "7977977_UNDER",
+    "7981914_OVER"
   ],
-  "last_poly_scan_ts": 1797951812.0484653,
-  "last_heartbeat_hour": 16,
+  "last_poly_scan_ts": 1797957090.7077994,
+  "last_heartbeat_hour": 17,
   "no_games_notified": false,
   "last_settle_attempt_ts": 0
 }

@@ -407,6 +407,27 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "7978411_UNDER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "REB",
+      "player": "Cooper Flagg",
+      "norm_name": "cooper flagg",
+      "match": "DAL vs GS",
+      "side": "UNDER",
+      "line": 7.5,
+      "odds": 1.79,
+      "ask_cents": 56.0,
+      "model_prob": 63.1,
+      "value_pct": 12.7,
+      "proj": 7.0,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
