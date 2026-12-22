@@ -13,6 +13,7 @@ import requests
 # ==========================================
 # 1. KONFIGURACJA GŁÓWNA
 # ==========================================
+MODEL_VERSION = "v3.1"      # Wersja modelu zapisywana w history.json (fix podwójnych minut)
 MIN_MINUTES = 24.0          # Minimalna średnia minut gracza w sezonie
 MIN_HIT_RATE_L10 = 50.0     # Min. % meczów w L10, w których gracz przekracza swoją średnią sezonową
 TOP_PER_MARKET = 3          # Liczba najlepszych propozycji dla KAŻDEGO rynku
@@ -348,8 +349,11 @@ def fetch_player_gamelog(player: dict):
             return None
 
         df_g = pd.DataFrame(games)
+        l5_df = df_g.head(5)
         szn_min = df_g["MIN"].mean()
-        l5_min = df_g.head(5)["MIN"].mean()
+        l5_min = l5_df["MIN"].mean()
+        szn_total_min = max(float(df_g["MIN"].sum()), 1e-6)
+        l5_total_min = max(float(l5_df["MIN"].sum()), 1e-6)
 
         res = {
             **player,
@@ -361,11 +365,14 @@ def fetch_player_gamelog(player: dict):
         }
         for col in ["PTS", "REB", "AST", "3PM", "2PM", "FTM", "PRA"]:
             szn_val = df_g[col].mean()
-            l5_val = df_g.head(5)[col].mean()
+            l5_val = l5_df[col].mean()
             l10_series = df_g.head(10)[col]
             hit_l10 = (l10_series >= szn_val).mean() * 100.0
             res[f"{col}_SZN"] = szn_val
             res[f"{col}_L5"] = l5_val
+            # Tempo na minutę liczone z sumy (odporne na krótkie występy / urazy)
+            res[f"{col}_RATE_SZN"] = float(df_g[col].sum()) / szn_total_min
+            res[f"{col}_RATE_L5"] = float(l5_df[col].sum()) / l5_total_min
             res[f"{col}_HIT_L10"] = hit_l10
         return res
     except Exception:
@@ -386,10 +393,12 @@ def record_props_picks(history: dict, game_date: str, top_rows: list):
                     "proj": row["proj"],
                     "edge_pct": row["edge_pct"],
                     "match": row["match"],
+                    "model_ver": MODEL_VERSION,
                 })
         else:
             entry = {
                 "id": p_id,
+                "model_ver": MODEL_VERSION,
                 "game_date": game_date,
                 "market": row["code"],
                 "player": row["player"],
@@ -416,6 +425,7 @@ def record_poly_picks(history: dict, game_date: str, sent_findings: list):
             continue
         history["poly_picks"].append({
             "id": p_id,
+            "model_ver": MODEL_VERSION,
             "game_date": game_date,
             "market": item["code"],
             "player": item["player"],
@@ -493,9 +503,9 @@ def fetch_boxscores_for_date(date_str: str):
                 if "MIN" in row and parse_minutes(row["MIN"]) <= 0:
                     continue
                 try:
-                    fgm, _ = parse_made_att(row.get("FG", "0-0"))
-                    fg3m, _ = parse_made_att(row.get("3PT", "0-0"))
-                    ftm, _ = parse_made_att(row.get("FT", "0-0"))
+                    fgm = parse_made_att(row.get("FG", "0-0"))[0]
+                    fg3m = parse_made_att(row.get("3PT", "0-0"))[0]
+                    ftm = parse_made_att(row.get("FT", "0-0"))[0]
                     pts = float(row.get("PTS", 0))
                     reb = float(row.get("REB", 0))
                     ast = float(row.get("AST", 0))
@@ -611,7 +621,6 @@ def settle_history(history: dict, current_game_date: str):
 def send_settlement_summary(history: dict, newly_props: list, newly_poly: list):
     lines = ["📊 <b>ROZLICZENIE TYPÓW I BILANS ŁĄCZNY</b>\n"]
 
-    # 1. Nowo rozliczone
     if newly_props or newly_poly:
         dates_str = ", ".join(sorted({p["game_date"] for p in newly_props + newly_poly}))
         lines.append(f"🗓️ <b>Nowo rozliczone ({dates_str}):</b>")
@@ -661,7 +670,6 @@ def send_settlement_summary(history: dict, newly_props: list, newly_poly: list):
                     )
         lines.append("")
 
-    # 2. Bilans łączny
     all_props = [p for p in history["props_picks"] if p.get("status") in ("HIT", "MISS")]
     all_poly = [p for p in history["poly_picks"] if p.get("status") in ("WIN", "LOSS")]
     pending_cnt = sum(1 for p in history["props_picks"] + history["poly_picks"] if not p.get("settled"))
@@ -707,7 +715,7 @@ def send_settlement_summary(history: dict, newly_props: list, newly_poly: list):
 
 
 # ==========================================
-# 5. SILNIK ANALIZY PROJEKCJI NBA
+# 5. SILNIK ANALIZY PROJEKCJI NBA (PER-MINUTE)
 # ==========================================
 def run_full_analysis(
     game_date: str,
@@ -716,7 +724,7 @@ def run_full_analysis(
     send_report: bool = True,
     history: dict = None,
 ):
-    print(f"📊 Przeliczam pełne projekcje NBA ({game_date}) dla {len(all_players)} aktywnych graczy...")
+    print(f"📊 Przeliczam projekcje NBA {MODEL_VERSION} ({game_date}) dla {len(all_players)} aktywnych graczy...")
 
     team_pace = {}
     team_recent_events = {}
@@ -788,17 +796,22 @@ def run_full_analysis(
     for p in player_profiles:
         tid, oid = p["team_id"], p["opp_id"]
         pace_factor = ((team_pace[tid] + team_pace[oid]) / 2.0) / avg_pace
-        min_ratio = max(0.88, min(1.12, p["MIN_L5"] / p["MIN_SZN"]))
+
+        # Prognozowane minuty bez podwójnego liczenia (0.55 sezon + 0.45 L5, bezpiecznik +/-12% od średniej sezonowej)
+        raw_proj_min = 0.55 * p["MIN_SZN"] + 0.45 * p["MIN_L5"]
+        proj_min = max(0.88 * p["MIN_SZN"], min(1.12 * p["MIN_SZN"], raw_proj_min))
+        p["proj_min"] = proj_min
 
         p["projections"] = {}
         for label, code, min_vol in stat_map:
             szn_val = p[f"{code}_SZN"]
-            l5_val = p[f"{code}_L5"]
             hit_l10 = p[f"{code}_HIT_L10"]
+            szn_rate = p[f"{code}_RATE_SZN"]
+            l5_rate = p[f"{code}_RATE_L5"]
 
             opp_stat_factor = team_opp_allowed[oid][code] / avg_allowed[code]
-            base = 0.55 * szn_val + 0.45 * l5_val
-            proj = base * pace_factor * opp_stat_factor * min_ratio
+            base_rate = 0.55 * szn_rate + 0.45 * l5_rate
+            proj = base_rate * proj_min * pace_factor * opp_stat_factor
             p["projections"][code] = proj
 
             if p["MIN_SZN"] < MIN_MINUTES or szn_val < min_vol:
@@ -817,6 +830,7 @@ def run_full_analysis(
                 "norm_name": p["norm_name"],
                 "Mecz": f"{p['team_abbr']} vs {p['opp_abbr']}",
                 "Min_Diff": f"{p['MIN_DIFF']:+.1f}",
+                "Proj_Min": round(proj_min, 1),
                 "Śr_Sezon": round(szn_val, 2),
                 "Hit_L10": f"{hit_l10:.0f}%",
                 "Projekcja": round(proj, 2),
@@ -838,13 +852,13 @@ def run_full_analysis(
             .reset_index(drop=True)
         )
 
-        msg_lines = [f"🏀 <b>NBA Player Props Radar v3 ({game_date})</b>\n"]
+        msg_lines = [f"🏀 <b>NBA Player Props Radar {MODEL_VERSION} ({game_date})</b>\n"]
         top_rows_to_log = []
         for market_name, group in top_per_market_df.groupby("Rynek", sort=False):
             msg_lines.append(f"📌 <b>{market_name}</b>")
             for _, row in group.iterrows():
                 msg_lines.append(
-                    f"• <b>{row['Zawodnik']}</b> ({row['Mecz']} | min {row['Min_Diff']})"
+                    f"• <b>{row['Zawodnik']}</b> ({row['Mecz']} | ~{row['Proj_Min']} min, {row['Min_Diff']})"
                     f"\n  Śr: {row['Śr_Sezon']} → Proj: <b>{row['Projekcja']}</b>"
                     f" (+{row['Edge_%']}%) | Hit L10: {row['Hit_L10']}"
                 )
@@ -1107,7 +1121,7 @@ def scan_polymarket_value(
             new_findings.sort(key=lambda x: x["value_pct"], reverse=True)
             sent_findings = new_findings[:8]
             lines = [
-                f"💎 <b>POLYMARKET VALUE RADAR (Model ≥ {POLY_MIN_MODEL_PROB:.0f}% |"
+                f"💎 <b>POLYMARKET VALUE RADAR ({MODEL_VERSION} | Model ≥ {POLY_MIN_MODEL_PROB:.0f}% |"
                 f" kurs ≥ {POLY_MIN_ODDS:.2f})</b>\n"
             ]
             for item in sent_findings:
@@ -1116,171 +1130,4 @@ def scan_polymarket_value(
                     f"  Rynek: <b>{item['side']} {item['line']} {item['code']}</b>\n"
                     f"  Polymarket Ask: <b>{item['poly_price_cents']}¢</b> (kurs ~{item['poly_odds']:.2f} | spread {item['spread_cents']:.0f}¢) "
                     f"| Model: <b>{item['model_prob']}%</b> (Proj: {item['proj']})\n"
-                    f"  🔥 <b>VALUE: +{item['value_pct']}%</b> | Hit L10: {item['hr_l10']:.0f}%"
-                )
-
-            if history is not None and game_date:
-                record_poly_picks(history, game_date, sent_findings)
-
-            send_telegram("\n".join(lines))
-
-    except Exception as e:
-        print(f"⚠️ Pominięto skan Polymarket: {e}")
-
-
-# ==========================================
-# 7. GŁÓWNY CYKL WYKONAWCZY
-# ==========================================
-def main():
-    warsaw_now = get_warsaw_now()
-    now_str = warsaw_now.strftime("%H:%M %Z")
-    now_ts = time.time()
-    game_date = get_nba_date()
-
-    state = load_state()
-    history = load_history()
-    is_new_day = state.get("game_date") != game_date
-
-    print(
-        f"⏱️ Start cyklu: {now_str} | Dzień NBA: {game_date} | Nowy dzień: {is_new_day}"
-        f" | Force report: {FORCE_FULL_REPORT} | Force settle: {FORCE_SETTLE}"
-    )
-
-    # 0. Automatyczne rozliczanie zaległych typów (przed pobraniem dzisiejszych meczów)
-    has_pending_old = any(
-        (not p.get("settled") and p.get("game_date", "") < game_date)
-        for p in history["props_picks"] + history["poly_picks"]
-    )
-    should_try_settle = FORCE_SETTLE or (
-        has_pending_old
-        and (is_new_day or now_ts - float(state.get("last_settle_attempt_ts", 0)) >= POLY_INTERVAL_SEC)
-    )
-    if should_try_settle:
-        state["last_settle_attempt_ts"] = now_ts
-        newly_props, newly_poly = settle_history(history, game_date)
-        if newly_props or newly_poly or FORCE_SETTLE:
-            send_settlement_summary(history, newly_props, newly_poly)
-
-    teams_playing = get_todays_teams(game_date)
-    if not teams_playing:
-        print(f"⚠️ Brak meczów NBA w dniu {game_date}.")
-        if is_new_day:
-            state.update({
-                "game_date": game_date,
-                "known_injuries": {},
-                "alerted_poly_keys": [],
-                "no_games_notified": True,
-            })
-        save_state(state)
-        save_history(history)
-        return
-
-    # 1. Aktualne składy i kontuzje
-    all_players = []
-    current_injuries = {}
-    with ThreadPoolExecutor(max_workers=10) as ex:
-        futures = [
-            ex.submit(fetch_team_roster, info) for info in teams_playing.values()
-        ]
-        for f in as_completed(futures):
-            tid, players, injured = f.result()
-            all_players.extend(players)
-            current_injuries[tid] = injured
-
-    # 2. Nowy dzień NBA lub ręczne uruchomienie raportu
-    if is_new_day or FORCE_FULL_REPORT:
-        state["game_date"] = game_date
-        state["known_injuries"] = current_injuries
-        if is_new_day:
-            state["alerted_poly_keys"] = []
-        state["last_poly_scan_ts"] = now_ts
-        state["last_heartbeat_hour"] = warsaw_now.hour
-
-        profiles = run_full_analysis(
-            game_date,
-            teams_playing,
-            all_players,
-            send_report=True,
-            history=history,
-        )
-        scan_polymarket_value(profiles, state, history=history, game_date=game_date)
-        save_state(state)
-        save_history(history)
-        return
-
-    # 3. Standardowy cykl — sprawdzanie zmian w składach
-    prev_injuries = state.get("known_injuries", {})
-    new_out_alerts = []
-    new_return_alerts = []
-
-    for tid, info in teams_playing.items():
-        if tid not in current_injuries:
-            continue
-        cur_list = current_injuries[tid]
-        if not cur_list and not any(p["team_id"] == tid for p in all_players):
-            continue
-
-        prev_set = set(prev_injuries.get(tid, []))
-        cur_set = set(cur_list)
-
-        added = cur_set - prev_set
-        returned = prev_set - cur_set
-        abbr = info["team_abbr"]
-
-        if added:
-            new_out_alerts.append(f"• <b>{abbr}</b>: {', '.join(added)}")
-        if returned:
-            new_return_alerts.append(f"• <b>{abbr}</b>: {', '.join(returned)}")
-
-        prev_injuries[tid] = list(cur_set)
-
-    state["known_injuries"] = prev_injuries
-
-    if new_out_alerts or new_return_alerts:
-        msg_parts = [f"🚨 <b>ZMIANY W SKŁADACH NBA ({now_str})</b>"]
-        if new_out_alerts:
-            msg_parts.append(
-                "🚑 <b>Nowe absencje (Out/Doubtful):</b>\n" + "\n".join(new_out_alerts)
-            )
-        if new_return_alerts:
-            msg_parts.append(
-                "✅ <b>Powroty do składu (zdjęci z listy Out):</b>\n" + "\n".join(new_return_alerts)
-            )
-        msg_parts.append("🔄 Przeliczam projekcje i wysyłam zaktualizowany raport...")
-        send_telegram("\n\n".join(msg_parts))
-
-        profiles = run_full_analysis(
-            game_date,
-            teams_playing,
-            all_players,
-            send_report=True,
-            history=history,
-        )
-        state["last_poly_scan_ts"] = now_ts
-        scan_polymarket_value(profiles, state, history=history, game_date=game_date)
-
-    # 4. Zbiorczy skan Polymarket co ~60 minut
-    elif now_ts - float(state.get("last_poly_scan_ts", 0)) >= POLY_INTERVAL_SEC:
-        state["last_poly_scan_ts"] = now_ts
-        profiles = run_full_analysis(
-            game_date,
-            teams_playing,
-            all_players,
-            send_report=False,
-        )
-        scan_polymarket_value(profiles, state, history=history, game_date=game_date)
-
-    # 5. Heartbeat co pełną godzinę
-    if warsaw_now.hour != int(state.get("last_heartbeat_hour", -1)):
-        state["last_heartbeat_hour"] = warsaw_now.hour
-        send_telegram(
-            f"💓 <b>NBA Radar Heartbeat</b> ({now_str}) — GitHub Actions aktywny"
-            f" (check co 5 min | Polymarket co 60 min)."
-        )
-
-    save_state(state)
-    save_history(history)
-
-
-if __name__ == "__main__":
-    main()
+                    f"  🔥 <b>VALUE: +{
