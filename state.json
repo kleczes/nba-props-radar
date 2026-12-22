@@ -2,36 +2,39 @@
   "game_date": "2026-12-22",
   "known_injuries": {
     "25": [
-      "Ajay Mitchell (Out)",
       "Thomas Sorber (Out)",
-      "Chet Holmgren (Out)",
       "Jalen Williams (Out)",
+      "Chet Holmgren (Out)",
       "Cason Wallace (Out)",
+      "Ajay Mitchell (Out)",
       "Alex Caruso (Out)"
     ],
     "8": [
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)",
-      "Taurean Prince (Out)"
+      "Taurean Prince (Out)",
+      "Jalen Duren (Out)"
     ],
     "28": [
+      "Scottie Barnes (Out)",
       "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)",
-      "Scottie Barnes (Out)"
+      "Trayce Jackson-Davis (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
-      "Jimmy Butler III (Out)",
+      "Draymond Green (Out)",
       "De'Anthony Melton (Out)",
-      "Moses Moody (Out)"
+      "Jimmy Butler III (Out)",
+      "Al Horford (Out)",
+      "Kristaps Porzingis (Out)",
+      "Moses Moody (Out)",
+      "Stephen Curry (Out)"
     ],
     "6": [
-      "Tarik Biberovic (Out)",
       "Sergio de Larrea (Out)",
+      "P.J. Washington (Out)",
       "Jett Howard (Out)",
-      "Kyrie Irving (Out)",
       "Dereck Lively II (Out)",
-      "P.J. Washington (Out)"
+      "Tarik Biberovic (Out)",
+      "Kyrie Irving (Out)"
     ],
     "27": [
       "Tristan Vukcevic (Out)",
@@ -40,20 +43,25 @@
     ]
   },
   "alerted_poly_keys": [
-    "7977921_OVER",
     "7979344_OVER",
-    "7977977_UNDER",
-    "7977971_OVER",
-    "7981914_OVER",
-    "7978411_UNDER",
     "7977620_OVER",
+    "7981413_UNDER",
     "7977927_OVER",
+    "7977971_OVER",
     "7981407_UNDER",
-    "7981406_UNDER",
+    "7979234_OVER",
+    "7981914_OVER",
+    "7989566_UNDER",
+    "7991406_UNDER",
     "7977959_OVER",
-    "7979234_OVER"
+    "7991409_UNDER",
+    "7978411_UNDER",
+    "7981406_UNDER",
+    "7977977_UNDER",
+    "7988323_OVER",
+    "7977921_OVER"
   ],
-  "last_poly_scan_ts": 1797967797.651947,
+  "last_poly_scan_ts": 1797972939.2942843,
   "last_heartbeat_hour": 21,
   "no_games_notified": false,
   "last_settle_attempt_ts": 0
