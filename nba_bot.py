@@ -1130,4 +1130,171 @@ def scan_polymarket_value(
                     f"  Rynek: <b>{item['side']} {item['line']} {item['code']}</b>\n"
                     f"  Polymarket Ask: <b>{item['poly_price_cents']}¢</b> (kurs ~{item['poly_odds']:.2f} | spread {item['spread_cents']:.0f}¢) "
                     f"| Model: <b>{item['model_prob']}%</b> (Proj: {item['proj']})\n"
-                    f"  🔥 <b>VALUE: +{
+f"  🔥 <b>VALUE: +{item['value_pct']}%</b> | Hit L10: {item['hr_l10']:.0f}%"
+                )
+
+            if history is not None and game_date:
+                record_poly_picks(history, game_date, sent_findings)
+
+            send_telegram("\n".join(lines))
+
+    except Exception as e:
+        print(f"⚠️ Pominięto skan Polymarket: {e}")
+
+
+# ==========================================
+# 7. GŁÓWNY CYKL WYKONAWCZY
+# ==========================================
+def main():
+    warsaw_now = get_warsaw_now()
+    now_str = warsaw_now.strftime("%H:%M %Z")
+    now_ts = time.time()
+    game_date = get_nba_date()
+
+    state = load_state()
+    history = load_history()
+    is_new_day = state.get("game_date") != game_date
+
+    print(
+        f"⏱️ Start cyklu ({MODEL_VERSION}): {now_str} | Dzień NBA: {game_date} | Nowy dzień: {is_new_day}"
+        f" | Force report: {FORCE_FULL_REPORT} | Force settle: {FORCE_SETTLE}"
+    )
+
+    # 0. Automatyczne rozliczanie zaległych typów
+    has_pending_old = any(
+        (not p.get("settled") and p.get("game_date", "") < game_date)
+        for p in history["props_picks"] + history["poly_picks"]
+    )
+    should_try_settle = FORCE_SETTLE or (
+        has_pending_old
+        and (is_new_day or now_ts - float(state.get("last_settle_attempt_ts", 0)) >= POLY_INTERVAL_SEC)
+    )
+    if should_try_settle:
+        state["last_settle_attempt_ts"] = now_ts
+        newly_props, newly_poly = settle_history(history, game_date)
+        if newly_props or newly_poly or FORCE_SETTLE:
+            send_settlement_summary(history, newly_props, newly_poly)
+
+    teams_playing = get_todays_teams(game_date)
+    if not teams_playing:
+        print(f"⚠️ Brak meczów NBA w dniu {game_date}.")
+        if is_new_day:
+            state.update({
+                "game_date": game_date,
+                "known_injuries": {},
+                "alerted_poly_keys": [],
+                "no_games_notified": True,
+            })
+        save_state(state)
+        save_history(history)
+        return
+
+    # 1. Aktualne składy i kontuzje
+    all_players = []
+    current_injuries = {}
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        futures = [
+            ex.submit(fetch_team_roster, info) for info in teams_playing.values()
+        ]
+        for f in as_completed(futures):
+            tid, players, injured = f.result()
+            all_players.extend(players)
+            current_injuries[tid] = injured
+
+    # 2. Nowy dzień NBA lub ręczne uruchomienie raportu
+    if is_new_day or FORCE_FULL_REPORT:
+        state["game_date"] = game_date
+        state["known_injuries"] = current_injuries
+        if is_new_day:
+            state["alerted_poly_keys"] = []
+        state["last_poly_scan_ts"] = now_ts
+        state["last_heartbeat_hour"] = warsaw_now.hour
+
+        profiles = run_full_analysis(
+            game_date,
+            teams_playing,
+            all_players,
+            send_report=True,
+            history=history,
+        )
+        scan_polymarket_value(profiles, state, history=history, game_date=game_date)
+        save_state(state)
+        save_history(history)
+        return
+
+    # 3. Standardowy cykl — sprawdzanie zmian w składach
+    prev_injuries = state.get("known_injuries", {})
+    new_out_alerts = []
+    new_return_alerts = []
+
+    for tid, info in teams_playing.items():
+        if tid not in current_injuries:
+            continue
+        cur_list = current_injuries[tid]
+        if not cur_list and not any(p["team_id"] == tid for p in all_players):
+            continue
+
+        prev_set = set(prev_injuries.get(tid, []))
+        cur_set = set(cur_list)
+
+        added = cur_set - prev_set
+        returned = prev_set - cur_set
+        abbr = info["team_abbr"]
+
+        if added:
+            new_out_alerts.append(f"• <b>{abbr}</b>: {', '.join(added)}")
+        if returned:
+            new_return_alerts.append(f"• <b>{abbr}</b>: {', '.join(returned)}")
+
+        prev_injuries[tid] = list(cur_set)
+
+    state["known_injuries"] = prev_injuries
+
+    if new_out_alerts or new_return_alerts:
+        msg_parts = [f"🚨 <b>ZMIANY W SKŁADACH NBA ({now_str})</b>"]
+        if new_out_alerts:
+            msg_parts.append(
+                "🚑 <b>Nowe absencje (Out/Doubtful):</b>\n" + "\n".join(new_out_alerts)
+            )
+        if new_return_alerts:
+            msg_parts.append(
+                "✅ <b>Powroty do składu (zdjęci z listy Out):</b>\n" + "\n".join(new_return_alerts)
+            )
+        msg_parts.append("🔄 Przeliczam projekcje i wysyłam zaktualizowany raport...")
+        send_telegram("\n\n".join(msg_parts))
+
+        profiles = run_full_analysis(
+            game_date,
+            teams_playing,
+            all_players,
+            send_report=True,
+            history=history,
+        )
+        state["last_poly_scan_ts"] = now_ts
+        scan_polymarket_value(profiles, state, history=history, game_date=game_date)
+
+    # 4. Zbiorczy skan Polymarket co ~60 minut
+    elif now_ts - float(state.get("last_poly_scan_ts", 0)) >= POLY_INTERVAL_SEC:
+        state["last_poly_scan_ts"] = now_ts
+        profiles = run_full_analysis(
+            game_date,
+            teams_playing,
+            all_players,
+            send_report=False,
+        )
+        scan_polymarket_value(profiles, state, history=history, game_date=game_date)
+
+    # 5. Heartbeat co pełną godzinę
+    if warsaw_now.hour != int(state.get("last_heartbeat_hour", -1)):
+        state["last_heartbeat_hour"] = warsaw_now.hour
+        send_telegram(
+            f"💓 <b>NBA Radar Heartbeat ({MODEL_VERSION})</b> ({now_str}) — GitHub Actions aktywny"
+            f" (check co 5 min | Polymarket co 60 min)."
+        )
+
+    save_state(state)
+    save_history(history)
+
+
+if __name__ == "__main__":
+    main()
