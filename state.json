@@ -2,12 +2,12 @@
   "game_date": "2026-12-22",
   "known_injuries": {
     "25": [
-      "Jalen Williams (Out)",
-      "Chet Holmgren (Out)",
-      "Alex Caruso (Out)",
+      "Ajay Mitchell (Out)",
       "Cason Wallace (Out)",
-      "Thomas Sorber (Out)",
-      "Ajay Mitchell (Out)"
+      "Alex Caruso (Out)",
+      "Chet Holmgren (Out)",
+      "Jalen Williams (Out)",
+      "Thomas Sorber (Out)"
     ],
     "8": [
       "Taurean Prince (Out)",
@@ -15,26 +15,27 @@
       "Jalen Duren (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
+      "Jakob Poeltl (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "9": [
       "Jimmy Butler III (Out)",
       "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)",
+      "De'Anthony Melton (Out)",
+      "Al Horford (Out)",
       "Stephen Curry (Out)",
       "Draymond Green (Out)",
-      "Al Horford (Out)",
-      "De'Anthony Melton (Out)"
+      "Kristaps Porzingis (Out)"
     ],
     "6": [
-      "Dereck Lively II (Out)",
-      "Sergio de Larrea (Out)",
-      "P.J. Washington (Out)",
+      "Jett Howard (Out)",
       "Kyrie Irving (Out)",
+      "Sergio de Larrea (Out)",
       "Tarik Biberovic (Out)",
-      "Jett Howard (Out)"
+      "Dereck Lively II (Out)",
+      "P.J. Washington (Out)"
     ],
     "27": [
       "Tristan Vukcevic (Out)",
@@ -44,27 +45,31 @@
   },
   "alerted_poly_keys": [
     "7991406_UNDER",
+    "7977977_UNDER",
+    "7978411_UNDER",
+    "7978325_UNDER",
+    "7977927_OVER",
     "7981914_OVER",
     "7989566_UNDER",
-    "7978309_OVER",
-    "7979344_OVER",
-    "7981908_UNDER",
     "7981406_UNDER",
-    "7977977_UNDER",
+    "7977624_OVER",
     "7977959_OVER",
-    "7977971_OVER",
+    "7977642_OVER",
+    "7978309_OVER",
+    "7981908_UNDER",
     "7981413_UNDER",
-    "7979234_OVER",
-    "7978411_UNDER",
-    "7977921_OVER",
-    "7991409_UNDER",
-    "7988323_OVER",
     "7977620_OVER",
-    "7977927_OVER",
-    "7981407_UNDER"
+    "7978294_OVER",
+    "7988323_OVER",
+    "7977921_OVER",
+    "7979344_OVER",
+    "7977971_OVER",
+    "7981407_UNDER",
+    "7979234_OVER",
+    "7991409_UNDER"
   ],
-  "last_poly_scan_ts": 1797976728.985952,
-  "last_heartbeat_hour": 23,
+  "last_poly_scan_ts": 1797980687.5890138,
+  "last_heartbeat_hour": 0,
   "no_games_notified": false,
   "last_settle_attempt_ts": 0
 }
