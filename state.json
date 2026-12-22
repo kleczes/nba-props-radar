@@ -1,51 +1,52 @@
 {
   "game_date": "2026-12-22",
   "known_injuries": {
-    "9": [
-      "Moses Moody (Out)",
-      "Jimmy Butler III (Out)",
-      "De'Anthony Melton (Out)",
-      "Kristaps Porzingis (Out)"
-    ],
-    "27": [
-      "Tristan Vukcevic (Out)",
-      "Justin Champagnie (Out)",
-      "Jamir Watkins (Out)"
-    ],
-    "6": [
-      "Jett Howard (Out)",
-      "Sergio de Larrea (Out)",
-      "Tarik Biberovic (Out)",
-      "P.J. Washington (Out)",
-      "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)"
-    ],
-    "28": [
-      "Trayce Jackson-Davis (Out)",
-      "Kawhi Leonard (Out)",
-      "Scottie Barnes (Out)"
-    ],
-    "8": [
-      "Taurean Prince (Out)",
-      "Cade Cunningham (Out)",
-      "Jalen Duren (Out)"
-    ],
     "25": [
-      "Jalen Williams (Out)",
-      "Thomas Sorber (Out)",
       "Alex Caruso (Out)",
       "Chet Holmgren (Out)",
       "Ajay Mitchell (Out)",
-      "Cason Wallace (Out)"
+      "Thomas Sorber (Out)",
+      "Cason Wallace (Out)",
+      "Jalen Williams (Out)"
+    ],
+    "9": [
+      "Jimmy Butler III (Out)",
+      "De'Anthony Melton (Out)",
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)"
+    ],
+    "8": [
+      "Cade Cunningham (Out)",
+      "Jalen Duren (Out)",
+      "Taurean Prince (Out)"
+    ],
+    "27": [
+      "Justin Champagnie (Out)",
+      "Tristan Vukcevic (Out)",
+      "Jamir Watkins (Out)"
+    ],
+    "6": [
+      "Tarik Biberovic (Out)",
+      "Sergio de Larrea (Out)",
+      "Jett Howard (Out)",
+      "Kyrie Irving (Out)",
+      "Dereck Lively II (Out)",
+      "P.J. Washington (Out)"
+    ],
+    "28": [
+      "Scottie Barnes (Out)",
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "7979344_OVER",
+    "7977921_OVER",
     "7977971_OVER",
-    "7977959_OVER",
-    "7977921_OVER"
+    "7979344_OVER",
+    "7977959_OVER"
   ],
-  "last_poly_scan_ts": 1797934673.1463933,
+  "last_poly_scan_ts": 1797936137.0105975,
   "last_heartbeat_hour": 11,
-  "no_games_notified": false
+  "no_games_notified": false,
+  "last_settle_attempt_ts": 0
 }
