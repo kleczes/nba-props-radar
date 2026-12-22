@@ -12,6 +12,11 @@ on:
         required: false
         default: 'true'
         type: boolean
+      force_settle:
+        description: 'Rozlicz zaległe typy i wyślij bilans łączny na Telegram'
+        required: false
+        default: 'false'
+        type: boolean
 
 permissions:
   contents: write
@@ -32,16 +37,18 @@ jobs:
       - name: Zainstaluj biblioteki
         run: pip install -r requirements.txt
 
-      - name: Uruchom analizę i monitor
+      - name: Uruchom analizę, monitor i rozliczenia
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FORCE_FULL_REPORT: ${{ github.event.inputs.force_full_report || 'false' }}
+          FORCE_SETTLE: ${{ github.event.inputs.force_settle || 'false' }}
         run: python nba_bot.py
 
-      - name: Zapisz stan pamięci (state.json)
+      - name: Zapisz stan pamięci i historię (state.json, history.json)
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add -A state.json
-          git diff --staged --quiet || (git commit -m "chore: update radar state" && git push)
+          if [ -f state.json ]; then git add state.json; fi
+          if [ -f history.json ]; then git add history.json; fi
+          git diff --staged --quiet || (git commit -m "chore: update radar state & history" && git push)
