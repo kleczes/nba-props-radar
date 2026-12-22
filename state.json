@@ -2,49 +2,50 @@
   "game_date": "2026-12-22",
   "known_injuries": {
     "9": [
-      "De'Anthony Melton (Out)",
+      "Moses Moody (Out)",
       "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
-      "Moses Moody (Out)"
+      "De'Anthony Melton (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "27": [
-      "Justin Champagnie (Out)",
       "Tristan Vukcevic (Out)",
+      "Justin Champagnie (Out)",
       "Jamir Watkins (Out)"
     ],
     "6": [
-      "Kyrie Irving (Out)",
+      "Jett Howard (Out)",
+      "Sergio de Larrea (Out)",
+      "Tarik Biberovic (Out)",
       "P.J. Washington (Out)",
       "Dereck Lively II (Out)",
-      "Jett Howard (Out)",
-      "Tarik Biberovic (Out)",
-      "Sergio de Larrea (Out)"
+      "Kyrie Irving (Out)"
     ],
     "28": [
+      "Trayce Jackson-Davis (Out)",
       "Kawhi Leonard (Out)",
-      "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Scottie Barnes (Out)"
     ],
     "8": [
-      "Jalen Duren (Out)",
       "Taurean Prince (Out)",
-      "Cade Cunningham (Out)"
+      "Cade Cunningham (Out)",
+      "Jalen Duren (Out)"
     ],
     "25": [
-      "Thomas Sorber (Out)",
-      "Chet Holmgren (Out)",
       "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)",
+      "Thomas Sorber (Out)",
       "Alex Caruso (Out)",
+      "Chet Holmgren (Out)",
+      "Ajay Mitchell (Out)",
       "Cason Wallace (Out)"
     ]
   },
   "alerted_poly_keys": [
     "7979344_OVER",
-    "7977921_OVER",
-    "7977959_OVER"
+    "7977971_OVER",
+    "7977959_OVER",
+    "7977921_OVER"
   ],
-  "last_poly_scan_ts": 1797928902.9148543,
-  "last_heartbeat_hour": 10,
+  "last_poly_scan_ts": 1797934673.1463933,
+  "last_heartbeat_hour": 11,
   "no_games_notified": false
 }
