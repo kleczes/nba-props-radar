@@ -2,31 +2,31 @@
   "game_date": "2026-12-23",
   "known_injuries": {
     "8": [
-      "Taurean Prince (Out)",
+      "Jalen Duren (Out)",
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)"
+      "Taurean Prince (Out)"
     ],
     "24": [
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)",
-      "Keldon Johnson (Out)"
+      "Keldon Johnson (Out)",
+      "Jayden Quaintance (Out)"
     ],
     "19": [
-      "Goga Bitadze (Out)",
       "Noah Penda (Out)",
-      "Franz Wagner (Out)",
-      "Jonathan Isaac (Out)",
+      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
-      "Izaiyah Nelson (Out)"
+      "Jonathan Isaac (Out)",
+      "Franz Wagner (Out)",
+      "Goga Bitadze (Out)"
     ],
     "22": [
-      "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)",
+      "Damian Lillard (Out)",
       "Vit Krejci (Out)"
     ],
     "30": [
-      "Kon Knueppel (Out)",
-      "Moussa Diabate (Out)"
+      "Moussa Diabate (Out)",
+      "Kon Knueppel (Out)"
     ],
     "27": [
       "Tristan Vukcevic (Out)",
@@ -40,29 +40,29 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "1": [
-      "Asa Newell (Out)",
-      "Mouhamed Gueye (Out)",
       "CJ McCollum (Out)",
+      "Asa Newell (Out)",
       "Aaron Wiggins (Out)",
-      "Jalen Johnson (Out)",
-      "Henri Veesaar (Out)"
+      "Mouhamed Gueye (Out)",
+      "Henri Veesaar (Out)",
+      "Jalen Johnson (Out)"
     ],
     "2": [],
     "4": [
-      "Jalen Smith (Out)",
-      "Caleb Wilson (Out)"
+      "Caleb Wilson (Out)",
+      "Jalen Smith (Out)"
     ],
     "20": [
-      "LeBron James (Out)",
       "Ariel Hukporti (Out)",
-      "Joel Embiid (Out)"
+      "Joel Embiid (Out)",
+      "LeBron James (Out)"
     ],
     "29": [
-      "GG Jackson (Out)",
-      "Karim Lopez (Out)",
       "Quinten Post (Out)",
-      "Richie Saunders (Out)",
-      "Ty Jerome (Out)"
+      "Ty Jerome (Out)",
+      "Karim Lopez (Out)",
+      "GG Jackson (Out)",
+      "Richie Saunders (Out)"
     ],
     "14": [],
     "26": [
@@ -70,8 +70,8 @@
       "Darryn Peterson (Out)"
     ],
     "18": [
-      "Landry Shamet (Out)",
       "Jordan Clarkson (Out)",
+      "Landry Shamet (Out)",
       "Mohamed Diawara (Out)",
       "Miles McBride (Out)"
     ],
@@ -79,15 +79,15 @@
       "Jabari Smith Jr. (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "15": [
       "Caris LeVert (Out)",
-      "Myles Turner (Out)",
       "Tyler Herro (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Jaime Jaquez Jr. (Out)",
+      "Myles Turner (Out)"
     ],
     "3": [
       "Bennedict Mathurin (Out)",
@@ -95,8 +95,8 @@
     ],
     "21": [
       "Mark Williams (Out)",
-      "Koa Peat (Out)",
       "Dillon Brooks (Out)",
+      "Koa Peat (Out)",
       "Collin Gillespie (Out)"
     ],
     "16": [
@@ -114,59 +114,62 @@
       "Trevon Brazile (Out)"
     ],
     "6": [
-      "Kyrie Irving (Out)",
-      "P.J. Washington (Out)",
       "Jett Howard (Out)",
+      "P.J. Washington (Out)",
+      "Dereck Lively II (Out)",
       "Tarik Biberovic (Out)",
-      "Dereck Lively II (Out)"
+      "Kyrie Irving (Out)"
     ],
     "23": [
       "Ben Simmons (Out)",
       "Keegan Murray (Out)"
     ],
     "25": [
-      "Ajay Mitchell (Out)",
       "Alex Caruso (Out)",
       "Jalen Williams (Out)",
       "Chet Holmgren (Out)",
-      "Cason Wallace (Out)",
-      "Thomas Sorber (Out)"
+      "Thomas Sorber (Out)",
+      "Ajay Mitchell (Out)",
+      "Cason Wallace (Out)"
     ],
     "9": [
       "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
       "Draymond Green (Out)",
-      "Jimmy Butler III (Out)"
+      "Jimmy Butler III (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "12": [
       "Bradley Beal (Out)",
-      "Keaton Wagler (Out)",
+      "Jordan Miller (Out)",
       "Isaiah Jackson (Out)",
-      "Jordan Miller (Out)"
+      "Keaton Wagler (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8000183_OVER",
-    "7996700_OVER",
-    "7998954_OVER",
-    "8000852_UNDER",
-    "7996694_OVER",
-    "7999266_UNDER",
-    "8005208_OVER",
-    "8005217_OVER",
-    "8003855_OVER",
-    "8004247_OVER",
     "7999825_OVER",
+    "7996700_OVER",
+    "8003855_OVER",
     "7994219_UNDER",
-    "7999804_OVER",
-    "8000202_OVER",
+    "8000852_UNDER",
+    "7999247_UNDER",
+    "7999266_UNDER",
+    "8000011_OVER",
+    "8004247_OVER",
+    "7998944_OVER",
     "8000988_UNDER",
+    "8005208_OVER",
+    "7999804_OVER",
+    "8005217_OVER",
+    "8000202_OVER",
+    "7996694_OVER",
     "7996624_OVER",
-    "7998944_OVER"
+    "8000183_OVER",
+    "7998954_OVER",
+    "7996457_OVER"
   ],
-  "last_poly_scan_ts": 1798038622.5044918,
-  "last_heartbeat_hour": 16,
+  "last_poly_scan_ts": 1798043605.5661035,
+  "last_heartbeat_hour": 17,
   "no_games_notified": false,
   "last_settle_attempt_ts": 1798015302.0767572
 }
