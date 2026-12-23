@@ -1780,6 +1780,27 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8005208_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-23",
+      "market": "PTS",
+      "player": "Day'Ron Sharpe",
+      "norm_name": "dayron sharpe",
+      "match": "BKN vs SA",
+      "side": "OVER / YES",
+      "line": 8.5,
+      "odds": 3.12,
+      "ask_cents": 32.0,
+      "model_prob": 54.4,
+      "value_pct": 70.0,
+      "proj": 8.58,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
