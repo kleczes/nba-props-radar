@@ -1201,6 +1201,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "7977952_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "PTS",
+      "player": "John Collins",
+      "norm_name": "john collins",
+      "match": "DET vs OKC",
+      "side": "OVER / YES",
+      "line": 9.5,
+      "odds": 3.23,
+      "ask_cents": 31.0,
+      "model_prob": 69.4,
+      "value_pct": 123.8,
+      "proj": 13.16,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "7979370_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-22",
+      "market": "AST",
+      "player": "Paul Reed",
+      "norm_name": "paul reed",
+      "match": "DET vs OKC",
+      "side": "OVER / YES",
+      "line": 1.5,
+      "odds": 3.45,
+      "ask_cents": 29.0,
+      "model_prob": 56.0,
+      "value_pct": 93.1,
+      "proj": 1.84,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
