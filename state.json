@@ -3,36 +3,37 @@
   "known_injuries": {
     "8": [
       "Taurean Prince (Out)",
-      "Cade Cunningham (Out)",
-      "Jalen Duren (Out)"
+      "Jalen Duren (Out)",
+      "Cade Cunningham (Out)"
     ],
     "24": [
       "Jayden Quaintance (Out)",
-      "Keldon Johnson (Out)",
-      "De'Aaron Fox (Out)"
+      "De'Aaron Fox (Out)",
+      "Keldon Johnson (Out)"
     ],
     "19": [
-      "Paolo Banchero (Out)",
-      "Franz Wagner (Out)",
-      "Noah Penda (Out)",
-      "Goga Bitadze (Out)",
       "Izaiyah Nelson (Out)",
+      "Goga Bitadze (Out)",
       "Jonathan Isaac (Out)",
-      "Jase Richardson (Out)"
+      "Noah Penda (Out)",
+      "Jase Richardson (Out)",
+      "Franz Wagner (Out)",
+      "Paolo Banchero (Out)"
     ],
     "22": [
       "Shaedon Sharpe (Out)",
       "Vit Krejci (Out)",
-      "Damian Lillard (Out)"
+      "Damian Lillard (Out)",
+      "Ja Morant (Out)"
     ],
     "30": [
-      "Moussa Diabate (Out)",
-      "Kon Knueppel (Out)"
+      "Kon Knueppel (Out)",
+      "Moussa Diabate (Out)"
     ],
     "27": [
       "Tristan Vukcevic (Out)",
-      "Justin Champagnie (Out)",
-      "Jamir Watkins (Out)"
+      "Jamir Watkins (Out)",
+      "Justin Champagnie (Out)"
     ],
     "17": [
       "Nolan Traore (Out)"
@@ -42,30 +43,30 @@
       "Nae'Qwan Tomlin (Out)"
     ],
     "1": [
-      "CJ McCollum (Out)",
-      "Henri Veesaar (Out)",
-      "Mouhamed Gueye (Out)",
+      "Asa Newell (Out)",
       "Aaron Wiggins (Out)",
+      "Mouhamed Gueye (Out)",
       "Jalen Johnson (Out)",
-      "Asa Newell (Out)"
+      "Henri Veesaar (Out)",
+      "CJ McCollum (Out)"
     ],
     "2": [
       "Amari Williams (Out)"
     ],
     "4": [
-      "Jalen Smith (Out)",
-      "Caleb Wilson (Out)"
+      "Caleb Wilson (Out)",
+      "Jalen Smith (Out)"
     ],
     "20": [
-      "LeBron James (Out)",
       "Ariel Hukporti (Out)",
+      "LeBron James (Out)",
       "Joel Embiid (Out)"
     ],
     "29": [
-      "Richie Saunders (Out)",
       "Ty Jerome (Out)",
-      "GG Jackson (Out)",
+      "Richie Saunders (Out)",
       "Karim Lopez (Out)",
+      "GG Jackson (Out)",
       "Quinten Post (Out)"
     ],
     "14": [],
@@ -75,39 +76,39 @@
     ],
     "18": [
       "Landry Shamet (Out)",
+      "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
-      "Jordan Clarkson (Out)",
-      "Miles McBride (Out)"
+      "Jordan Clarkson (Out)"
     ],
     "10": [
       "Jabari Smith Jr. (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
       "Kawhi Leonard (Out)",
+      "Scottie Barnes (Out)",
       "Trayce Jackson-Davis (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
       "Tyler Herro (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Caris LeVert (Out)"
+      "Caris LeVert (Out)",
+      "Myles Turner (Out)"
     ],
     "3": [
-      "Zion Williamson (Out)",
       "Karlo Matkovic (Out)",
+      "Zion Williamson (Out)",
       "Bennedict Mathurin (Out)"
     ],
     "21": [
-      "Mark Williams (Out)",
       "Collin Gillespie (Out)",
+      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
       "Koa Peat (Out)"
     ],
     "16": [
+      "Terrence Shannon Jr. (Out)",
       "Anthony Edwards (Out)",
       "Donte DiVincenzo (Out)",
-      "Terrence Shannon Jr. (Out)",
       "Joan Beringer (Out)"
     ],
     "13": [],
@@ -121,70 +122,71 @@
     ],
     "6": [
       "P.J. Washington (Out)",
-      "Kyrie Irving (Out)",
-      "Tarik Biberovic (Out)",
       "Dereck Lively II (Out)",
-      "Jett Howard (Out)"
+      "Jett Howard (Out)",
+      "Kyrie Irving (Out)",
+      "Tarik Biberovic (Out)"
     ],
     "23": [
-      "Keegan Murray (Out)",
-      "Ben Simmons (Out)"
+      "Ben Simmons (Out)",
+      "Keegan Murray (Out)"
     ],
     "25": [
-      "Thomas Sorber (Out)",
-      "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)",
-      "Cason Wallace (Out)",
       "Chet Holmgren (Out)",
-      "Alex Caruso (Out)"
+      "Cason Wallace (Out)",
+      "Jalen Williams (Out)",
+      "Alex Caruso (Out)",
+      "Ajay Mitchell (Out)",
+      "Thomas Sorber (Out)"
     ],
     "9": [
+      "Moses Moody (Out)",
+      "Draymond Green (Out)",
       "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
-      "Draymond Green (Out)",
-      "Moses Moody (Out)",
       "De'Anthony Melton (Out)"
     ],
     "12": [
+      "Keaton Wagler (Out)",
       "Jordan Miller (Out)",
       "Bradley Beal (Out)",
-      "Isaiah Jackson (Out)",
-      "Keaton Wagler (Out)"
+      "Isaiah Jackson (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8004247_OVER",
-    "8000183_OVER",
-    "7994141_UNDER",
-    "8000202_OVER",
-    "7999543_OVER",
-    "8005217_OVER",
-    "7995707_OVER",
-    "8002514_OVER",
     "8001002_UNDER",
-    "8003855_OVER",
-    "8000988_UNDER",
-    "8000011_OVER",
-    "7999247_UNDER",
-    "7998944_OVER",
-    "7998954_OVER",
-    "8002424_UNDER",
-    "7996624_OVER",
+    "8002034_OVER",
     "7996694_OVER",
-    "7999897_UNDER",
-    "7995526_OVER",
-    "7996457_OVER",
-    "7999266_UNDER",
-    "7996700_OVER",
-    "7994323_UNDER",
-    "7999825_OVER",
-    "8005208_OVER",
     "8000852_UNDER",
+    "7996700_OVER",
+    "8000183_OVER",
+    "8002424_UNDER",
+    "8002514_OVER",
+    "8005208_OVER",
+    "7999247_UNDER",
+    "8000988_UNDER",
+    "7996457_OVER",
     "7999804_OVER",
-    "7994219_UNDER"
+    "7998954_OVER",
+    "8004247_OVER",
+    "7994219_UNDER",
+    "7995526_OVER",
+    "8000202_OVER",
+    "7994141_UNDER",
+    "8005217_OVER",
+    "7999543_OVER",
+    "7999825_OVER",
+    "7998944_OVER",
+    "8003855_OVER",
+    "7995707_OVER",
+    "7999266_UNDER",
+    "7994323_UNDER",
+    "8000011_OVER",
+    "7999897_UNDER",
+    "7996624_OVER"
   ],
-  "last_poly_scan_ts": 1798048792.0978296,
-  "last_heartbeat_hour": 18,
+  "last_poly_scan_ts": 1798051277.7821903,
+  "last_heartbeat_hour": 19,
   "no_games_notified": false,
   "last_settle_attempt_ts": 1798015302.0767572
 }
