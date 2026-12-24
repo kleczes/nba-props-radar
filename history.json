@@ -350,11 +350,11 @@
       "szn_avg": 6.43,
       "proj": 9.13,
       "edge_pct": 41.9,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 8.0,
+      "hit_szn": true,
+      "hit_proj": false,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|AST|austin reaves",
@@ -367,11 +367,11 @@
       "szn_avg": 5.22,
       "proj": 6.56,
       "edge_pct": 25.8,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "hit_szn": false,
+      "hit_proj": false,
+      "status": "MISS"
     },
     {
       "id": "2026-12-23|AST|darius garland",
@@ -384,11 +384,11 @@
       "szn_avg": 6.96,
       "proj": 8.48,
       "edge_pct": 21.7,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "hit_szn": false,
+      "hit_proj": false,
+      "status": "MISS"
     },
     {
       "id": "2026-12-23|FTM|cooper flagg",
@@ -401,11 +401,11 @@
       "szn_avg": 7.22,
       "proj": 10.14,
       "edge_pct": 40.5,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "hit_szn": true,
+      "hit_proj": true,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|FTM|immanuel quickley",
@@ -418,11 +418,11 @@
       "szn_avg": 3.69,
       "proj": 4.83,
       "edge_pct": 30.9,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "hit_szn": true,
+      "hit_proj": false,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|FTM|nickeil alexanderwalker",
@@ -435,11 +435,11 @@
       "szn_avg": 4.14,
       "proj": 5.12,
       "edge_pct": 23.6,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "hit_szn": true,
+      "hit_proj": true,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|3PM|aaron nesmith",
@@ -452,11 +452,11 @@
       "szn_avg": 1.88,
       "proj": 2.63,
       "edge_pct": 39.3,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 3.0,
+      "hit_szn": true,
+      "hit_proj": true,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|3PM|ace bailey",
@@ -469,11 +469,11 @@
       "szn_avg": 1.8,
       "proj": 2.46,
       "edge_pct": 36.5,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "hit_szn": true,
+      "hit_proj": false,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|3PM|deandre hunter",
@@ -486,11 +486,11 @@
       "szn_avg": 2.15,
       "proj": 2.72,
       "edge_pct": 26.4,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 1.0,
+      "hit_szn": false,
+      "hit_proj": false,
+      "status": "MISS"
     },
     {
       "id": "2026-12-23|PTS|ryan rollins",
@@ -503,11 +503,11 @@
       "szn_avg": 12.62,
       "proj": 16.47,
       "edge_pct": 30.5,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 21.0,
+      "hit_szn": true,
+      "hit_proj": true,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|PTS|mikal bridges",
@@ -520,11 +520,11 @@
       "szn_avg": 11.24,
       "proj": 14.58,
       "edge_pct": 29.7,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 27.0,
+      "hit_szn": true,
+      "hit_proj": true,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|PTS|aaron nesmith",
@@ -537,11 +537,11 @@
       "szn_avg": 13.08,
       "proj": 16.53,
       "edge_pct": 26.4,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 24.0,
+      "hit_szn": true,
+      "hit_proj": true,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|2PM|bam adebayo",
@@ -554,11 +554,11 @@
       "szn_avg": 5.76,
       "proj": 7.48,
       "edge_pct": 30.0,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "hit_szn": false,
+      "hit_proj": false,
+      "status": "MISS"
     },
     {
       "id": "2026-12-23|2PM|cedric coward",
@@ -571,11 +571,11 @@
       "szn_avg": 3.77,
       "proj": 4.8,
       "edge_pct": 27.4,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "hit_szn": false,
+      "hit_proj": false,
+      "status": "MISS"
     },
     {
       "id": "2026-12-23|2PM|davion mitchell",
@@ -588,11 +588,11 @@
       "szn_avg": 3.79,
       "proj": 4.76,
       "edge_pct": 25.7,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 3.0,
+      "hit_szn": false,
+      "hit_proj": false,
+      "status": "MISS"
     },
     {
       "id": "2026-12-23|REB|daniel gafford",
@@ -605,11 +605,11 @@
       "szn_avg": 6.36,
       "proj": 7.98,
       "edge_pct": 25.6,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "hit_szn": true,
+      "hit_proj": false,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|REB|josh giddey",
@@ -622,11 +622,11 @@
       "szn_avg": 6.63,
       "proj": 8.11,
       "edge_pct": 22.3,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "hit_szn": true,
+      "hit_proj": false,
+      "status": "HIT"
     },
     {
       "id": "2026-12-23|REB|cooper flagg",
@@ -639,11 +639,11 @@
       "szn_avg": 6.89,
       "proj": 8.14,
       "edge_pct": 18.1,
-      "settled": false,
-      "actual": null,
-      "hit_szn": null,
-      "hit_proj": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "hit_szn": true,
+      "hit_proj": false,
+      "status": "HIT"
     }
   ],
   "poly_picks": [
@@ -1565,11 +1565,11 @@
       "model_prob": 83.7,
       "value_pct": 161.4,
       "proj": 16.72,
-      "settled": false,
+      "settled": true,
       "actual": null,
       "won": null,
-      "profit_u": null,
-      "status": null
+      "profit_u": 0.0,
+      "status": "DNP"
     },
     {
       "id": "7996700_OVER",
@@ -1586,11 +1586,11 @@
       "model_prob": 64.3,
       "value_pct": 89.2,
       "proj": 6.59,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": true,
+      "profit_u": 1.94,
+      "status": "WIN"
     },
     {
       "id": "7998944_OVER",
@@ -1607,11 +1607,11 @@
       "model_prob": 57.8,
       "value_pct": 75.2,
       "proj": 11.34,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 13.0,
+      "won": true,
+      "profit_u": 2.03,
+      "status": "WIN"
     },
     {
       "id": "7998954_OVER",
@@ -1628,11 +1628,11 @@
       "model_prob": 54.6,
       "value_pct": 70.7,
       "proj": 3.93,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 5.0,
+      "won": true,
+      "profit_u": 2.12,
+      "status": "WIN"
     },
     {
       "id": "8000988_UNDER",
@@ -1649,11 +1649,11 @@
       "model_prob": 53.8,
       "value_pct": 58.1,
       "proj": 5.53,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 9.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7996624_OVER",
@@ -1670,11 +1670,11 @@
       "model_prob": 76.8,
       "value_pct": 45.0,
       "proj": 15.35,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 22.0,
+      "won": true,
+      "profit_u": 0.89,
+      "status": "WIN"
     },
     {
       "id": "7996694_OVER",
@@ -1691,11 +1691,11 @@
       "model_prob": 69.1,
       "value_pct": 44.0,
       "proj": 6.51,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": true,
+      "profit_u": 1.08,
+      "status": "WIN"
     },
     {
       "id": "8003855_OVER",
@@ -1712,11 +1712,11 @@
       "model_prob": 59.9,
       "value_pct": 27.4,
       "proj": 3.7,
-      "settled": false,
+      "settled": true,
       "actual": null,
       "won": null,
-      "profit_u": null,
-      "status": null
+      "profit_u": 0.0,
+      "status": "DNP"
     },
     {
       "id": "8000183_OVER",
@@ -1733,11 +1733,11 @@
       "model_prob": 52.6,
       "value_pct": 81.5,
       "proj": 13.14,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 13.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8000202_OVER",
@@ -1754,11 +1754,11 @@
       "model_prob": 51.2,
       "value_pct": 70.7,
       "proj": 9.96,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 8.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8005217_OVER",
@@ -1775,11 +1775,11 @@
       "model_prob": 53.5,
       "value_pct": 67.3,
       "proj": 3.44,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8005208_OVER",
@@ -1796,11 +1796,11 @@
       "model_prob": 54.4,
       "value_pct": 70.0,
       "proj": 8.58,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8000852_UNDER",
@@ -1817,11 +1817,11 @@
       "model_prob": 69.2,
       "value_pct": 47.2,
       "proj": 7.42,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 12.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999825_OVER",
@@ -1838,11 +1838,11 @@
       "model_prob": 75.7,
       "value_pct": 18.3,
       "proj": 12.49,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 5.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999266_UNDER",
@@ -1859,11 +1859,11 @@
       "model_prob": 59.3,
       "value_pct": 16.3,
       "proj": 5.94,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": true,
+      "profit_u": 0.96,
+      "status": "WIN"
     },
     {
       "id": "8000011_OVER",
@@ -1880,11 +1880,11 @@
       "model_prob": 61.6,
       "value_pct": 18.4,
       "proj": 31.06,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 25.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7996457_OVER",
@@ -1901,11 +1901,11 @@
       "model_prob": 64.6,
       "value_pct": 17.4,
       "proj": 1.89,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 1.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999247_UNDER",
@@ -1922,11 +1922,11 @@
       "model_prob": 69.8,
       "value_pct": 10.8,
       "proj": 12.63,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999543_OVER",
@@ -1943,11 +1943,11 @@
       "model_prob": 85.8,
       "value_pct": 56.1,
       "proj": 8.14,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": true,
+      "profit_u": 0.82,
+      "status": "WIN"
     },
     {
       "id": "8002514_OVER",
@@ -1964,11 +1964,11 @@
       "model_prob": 84.9,
       "value_pct": 46.3,
       "proj": 8.48,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7994323_UNDER",
@@ -1985,11 +1985,11 @@
       "model_prob": 71.1,
       "value_pct": 16.6,
       "proj": 4.29,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7995707_OVER",
@@ -2006,11 +2006,11 @@
       "model_prob": 63.1,
       "value_pct": 10.7,
       "proj": 3.91,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8001002_UNDER",
@@ -2027,11 +2027,11 @@
       "model_prob": 80.0,
       "value_pct": 35.5,
       "proj": 0.69,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8002424_UNDER",
@@ -2048,11 +2048,11 @@
       "model_prob": 51.8,
       "value_pct": 29.5,
       "proj": 5.76,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 0.0,
+      "won": true,
+      "profit_u": 1.5,
+      "status": "WIN"
     },
     {
       "id": "7995526_OVER",
@@ -2069,11 +2069,11 @@
       "model_prob": 55.1,
       "value_pct": 25.2,
       "proj": 7.13,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 12.0,
+      "won": true,
+      "profit_u": 1.27,
+      "status": "WIN"
     },
     {
       "id": "7999897_UNDER",
@@ -2090,11 +2090,11 @@
       "model_prob": 58.5,
       "value_pct": 24.5,
       "proj": 10.52,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 11.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7994141_UNDER",
@@ -2111,11 +2111,11 @@
       "model_prob": 71.1,
       "value_pct": 18.5,
       "proj": 18.48,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 20.0,
+      "won": true,
+      "profit_u": 0.67,
+      "status": "WIN"
     },
     {
       "id": "8002034_OVER",
@@ -2132,11 +2132,11 @@
       "model_prob": 76.3,
       "value_pct": 33.8,
       "proj": 6.28,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "won": true,
+      "profit_u": 0.75,
+      "status": "WIN"
     },
     {
       "id": "8007097_OVER",
@@ -2153,11 +2153,11 @@
       "model_prob": 74.5,
       "value_pct": 140.2,
       "proj": 12.47,
-      "settled": false,
+      "settled": true,
       "actual": null,
       "won": null,
-      "profit_u": null,
-      "status": null
+      "profit_u": 0.0,
+      "status": "DNP"
     },
     {
       "id": "7999548_OVER",
@@ -2174,11 +2174,11 @@
       "model_prob": 83.7,
       "value_pct": 94.6,
       "proj": 12.47,
-      "settled": false,
+      "settled": true,
       "actual": null,
       "won": null,
-      "profit_u": null,
-      "status": null
+      "profit_u": 0.0,
+      "status": "DNP"
     },
     {
       "id": "7996640_OVER",
@@ -2195,11 +2195,11 @@
       "model_prob": 69.4,
       "value_pct": 26.2,
       "proj": 8.58,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 8.0,
+      "won": true,
+      "profit_u": 0.82,
+      "status": "WIN"
     },
     {
       "id": "7995549_UNDER",
@@ -2216,11 +2216,11 @@
       "model_prob": 60.5,
       "value_pct": 26.0,
       "proj": 11.61,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": true,
+      "profit_u": 1.08,
+      "status": "WIN"
     },
     {
       "id": "8005893_UNDER",
@@ -2237,11 +2237,11 @@
       "model_prob": 57.5,
       "value_pct": 25.1,
       "proj": 2.01,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8015132_UNDER",
@@ -2258,11 +2258,11 @@
       "model_prob": 59.2,
       "value_pct": 23.2,
       "proj": 13.18,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 16.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7995203_UNDER",
@@ -2279,11 +2279,11 @@
       "model_prob": 77.6,
       "value_pct": 17.6,
       "proj": 11.03,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8000948_OVER",
@@ -2300,11 +2300,11 @@
       "model_prob": 65.5,
       "value_pct": 17.0,
       "proj": 4.19,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 1.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8000575_OVER",
@@ -2321,11 +2321,11 @@
       "model_prob": 66.6,
       "value_pct": 35.9,
       "proj": 6.54,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8012263_UNDER",
@@ -2342,11 +2342,11 @@
       "model_prob": 67.6,
       "value_pct": 35.3,
       "proj": 11.03,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999246_UNDER",
@@ -2363,11 +2363,11 @@
       "model_prob": 77.0,
       "value_pct": 28.3,
       "proj": 21.59,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "won": true,
+      "profit_u": 0.67,
+      "status": "WIN"
     },
     {
       "id": "7997343_OVER",
@@ -2384,11 +2384,11 @@
       "model_prob": 58.0,
       "value_pct": 26.1,
       "proj": 8.11,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7997403_OVER",
@@ -2405,11 +2405,11 @@
       "model_prob": 55.0,
       "value_pct": 17.0,
       "proj": 3.99,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 0.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8000536_OVER",
@@ -2426,11 +2426,11 @@
       "model_prob": 66.1,
       "value_pct": 16.0,
       "proj": 8.64,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 8.0,
+      "won": true,
+      "profit_u": 0.75,
+      "status": "WIN"
     },
     {
       "id": "8002413_UNDER",
@@ -2447,11 +2447,11 @@
       "model_prob": 91.5,
       "value_pct": 40.8,
       "proj": 9.39,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": true,
+      "profit_u": 0.54,
+      "status": "WIN"
     },
     {
       "id": "8001999_OVER",
@@ -2468,11 +2468,11 @@
       "model_prob": 59.6,
       "value_pct": 32.5,
       "proj": 5.73,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999869_OVER",
@@ -2489,11 +2489,11 @@
       "model_prob": 55.9,
       "value_pct": 27.0,
       "proj": 7.11,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 14.0,
+      "won": true,
+      "profit_u": 1.27,
+      "status": "WIN"
     },
     {
       "id": "8015235_UNDER",
@@ -2510,11 +2510,11 @@
       "model_prob": 56.3,
       "value_pct": 25.1,
       "proj": 8.97,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 10.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8000264_UNDER",
@@ -2531,11 +2531,11 @@
       "model_prob": 81.1,
       "value_pct": 24.8,
       "proj": 4.07,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8016119_UNDER",
@@ -2552,11 +2552,11 @@
       "model_prob": 71.6,
       "value_pct": 13.6,
       "proj": 6.99,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "won": true,
+      "profit_u": 0.59,
+      "status": "WIN"
     },
     {
       "id": "7999853_UNDER",
@@ -2573,11 +2573,11 @@
       "model_prob": 61.9,
       "value_pct": 10.6,
       "proj": 10.52,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 11.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8003674_UNDER",
@@ -2594,11 +2594,11 @@
       "model_prob": 71.4,
       "value_pct": 42.9,
       "proj": 9.26,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8007764_OVER",
@@ -2615,11 +2615,11 @@
       "model_prob": 69.2,
       "value_pct": 33.1,
       "proj": 15.36,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 22.0,
+      "won": true,
+      "profit_u": 0.92,
+      "status": "WIN"
     },
     {
       "id": "8012710_OVER",
@@ -2636,11 +2636,11 @@
       "model_prob": 48.6,
       "value_pct": 27.9,
       "proj": 1.43,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 1.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999146_UNDER",
@@ -2657,11 +2657,11 @@
       "model_prob": 70.8,
       "value_pct": 26.4,
       "proj": 9.83,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 16.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999122_OVER",
@@ -2678,11 +2678,11 @@
       "model_prob": 60.4,
       "value_pct": 23.2,
       "proj": 16.3,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 21.0,
+      "won": true,
+      "profit_u": 1.04,
+      "status": "WIN"
     },
     {
       "id": "7999134_UNDER",
@@ -2699,11 +2699,11 @@
       "model_prob": 59.6,
       "value_pct": 16.9,
       "proj": 10.98,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 11.0,
+      "won": true,
+      "profit_u": 0.96,
+      "status": "WIN"
     },
     {
       "id": "8009434_OVER",
@@ -2720,11 +2720,11 @@
       "model_prob": 50.1,
       "value_pct": 13.9,
       "proj": 4.13,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 3.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7999473_OVER",
@@ -2741,11 +2741,11 @@
       "model_prob": 60.3,
       "value_pct": 13.8,
       "proj": 30.89,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 39.0,
+      "won": true,
+      "profit_u": 0.89,
+      "status": "WIN"
     },
     {
       "id": "7999936_OVER",
@@ -2762,11 +2762,11 @@
       "model_prob": 56.1,
       "value_pct": 47.6,
       "proj": 9.75,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8013693_OVER",
@@ -2783,11 +2783,11 @@
       "model_prob": 71.9,
       "value_pct": 35.7,
       "proj": 14.2,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 8.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8008259_UNDER",
@@ -2804,11 +2804,11 @@
       "model_prob": 60.3,
       "value_pct": 28.2,
       "proj": 21.11,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 26.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7998968_OVER",
@@ -2825,11 +2825,11 @@
       "model_prob": 65.3,
       "value_pct": 25.6,
       "proj": 2.24,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": true,
+      "profit_u": 0.92,
+      "status": "WIN"
     },
     {
       "id": "7998958_OVER",
@@ -2846,11 +2846,11 @@
       "model_prob": 50.4,
       "value_pct": 19.9,
       "proj": 7.53,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 11.0,
+      "won": true,
+      "profit_u": 1.38,
+      "status": "WIN"
     },
     {
       "id": "7999864_OVER",
@@ -2867,11 +2867,11 @@
       "model_prob": 48.9,
       "value_pct": 19.2,
       "proj": 5.77,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": true,
+      "profit_u": 1.44,
+      "status": "WIN"
     },
     {
       "id": "7996684_OVER",
@@ -2888,11 +2888,11 @@
       "model_prob": 78.7,
       "value_pct": 19.2,
       "proj": 7.21,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": true,
+      "profit_u": 0.52,
+      "status": "WIN"
     },
     {
       "id": "7999123_UNDER",
@@ -2909,11 +2909,11 @@
       "model_prob": 66.7,
       "value_pct": 19.1,
       "proj": 17.71,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 18.0,
+      "won": true,
+      "profit_u": 0.79,
+      "status": "WIN"
     },
     {
       "id": "8003685_OVER",
@@ -2930,11 +2930,11 @@
       "model_prob": 73.3,
       "value_pct": 59.4,
       "proj": 8.12,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 5.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8003672_UNDER",
@@ -2951,11 +2951,11 @@
       "model_prob": 77.0,
       "value_pct": 32.8,
       "proj": 16.58,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 19.0,
+      "won": true,
+      "profit_u": 0.72,
+      "status": "WIN"
     },
     {
       "id": "7994367_OVER",
@@ -2972,11 +2972,11 @@
       "model_prob": 59.7,
       "value_pct": 29.7,
       "proj": 6.06,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8004259_OVER",
@@ -2993,11 +2993,11 @@
       "model_prob": 57.6,
       "value_pct": 27.9,
       "proj": 9.13,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 8.0,
+      "won": true,
+      "profit_u": 1.22,
+      "status": "WIN"
     },
     {
       "id": "8016386_UNDER",
@@ -3014,11 +3014,11 @@
       "model_prob": 58.0,
       "value_pct": 26.2,
       "proj": 8.51,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": true,
+      "profit_u": 1.17,
+      "status": "WIN"
     },
     {
       "id": "8000249_UNDER",
@@ -3035,11 +3035,11 @@
       "model_prob": 70.9,
       "value_pct": 20.1,
       "proj": 5.59,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": true,
+      "profit_u": 0.69,
+      "status": "WIN"
     },
     {
       "id": "8000903_OVER",
@@ -3056,11 +3056,11 @@
       "model_prob": 51.6,
       "value_pct": 17.3,
       "proj": 4.29,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 4.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8004251_OVER",
@@ -3077,11 +3077,11 @@
       "model_prob": 64.3,
       "value_pct": 14.8,
       "proj": 7.07,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 6.0,
+      "won": true,
+      "profit_u": 0.79,
+      "status": "WIN"
     },
     {
       "id": "8001944_OVER",
@@ -3098,11 +3098,11 @@
       "model_prob": 62.7,
       "value_pct": 172.5,
       "proj": 6.41,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 7.0,
+      "won": true,
+      "profit_u": 3.35,
+      "status": "WIN"
     },
     {
       "id": "7999957_OVER",
@@ -3119,11 +3119,11 @@
       "model_prob": 63.4,
       "value_pct": 153.5,
       "proj": 16.02,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 12.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7997685_OVER",
@@ -3140,11 +3140,11 @@
       "model_prob": 56.1,
       "value_pct": 133.9,
       "proj": 4.03,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 1.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7995533_OVER",
@@ -3161,11 +3161,11 @@
       "model_prob": 59.8,
       "value_pct": 129.9,
       "proj": 9.87,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 9.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8001971_OVER",
@@ -3182,11 +3182,11 @@
       "model_prob": 78.0,
       "value_pct": 129.5,
       "proj": 9.85,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 0.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7994105_UNDER",
@@ -3203,11 +3203,11 @@
       "model_prob": 65.1,
       "value_pct": 97.3,
       "proj": 21.06,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 27.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "8002019_OVER",
@@ -3224,11 +3224,11 @@
       "model_prob": 63.6,
       "value_pct": 87.0,
       "proj": 5.23,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 2.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     },
     {
       "id": "7997742_OVER",
@@ -3245,11 +3245,11 @@
       "model_prob": 65.7,
       "value_pct": 82.4,
       "proj": 4.15,
-      "settled": false,
-      "actual": null,
-      "won": null,
-      "profit_u": null,
-      "status": null
+      "settled": true,
+      "actual": 3.0,
+      "won": false,
+      "profit_u": -1.0,
+      "status": "LOSS"
     }
   ]
 }
