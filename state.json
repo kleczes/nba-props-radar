@@ -2,13 +2,13 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
+      "Miles McBride (Out)",
       "Landry Shamet (Out)"
     ],
     "24": [
-      "De'Aaron Fox (Out)",
       "Jayden Quaintance (Out)",
+      "De'Aaron Fox (Out)",
       "Keldon Johnson (Out)"
     ],
     "13": [
@@ -29,24 +29,24 @@
       "Anthony Edwards (Out)"
     ],
     "25": [
-      "Jalen Williams (Out)",
+      "Jaylin Williams (Out)",
       "Chet Holmgren (Out)",
       "Ajay Mitchell (Out)",
       "Cason Wallace (Out)",
-      "Jaylin Williams (Out)",
+      "Jalen Williams (Out)",
       "Thomas Sorber (Out)"
     ],
     "9": [
-      "Draymond Green (Out)",
       "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
       "Moses Moody (Out)",
-      "De'Anthony Melton (Out)"
+      "Kristaps Porzingis (Out)",
+      "De'Anthony Melton (Out)",
+      "Draymond Green (Out)"
     ],
     "7": [
-      "DeMar DeRozan (Out)",
+      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
-      "Spencer Jones (Out)"
+      "DeMar DeRozan (Out)"
     ],
     "14": []
   },
@@ -92,7 +92,7 @@
     "8019870_OVER"
   ],
   "last_poly_scan_ts": 1798217945.7583551,
-  "last_heartbeat_hour": 17,
+  "last_heartbeat_hour": 18,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }
