@@ -3,14 +3,14 @@
   "known_injuries": {
     "18": [
       "Landry Shamet (Out)",
-      "Jordan Clarkson (Out)",
+      "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
-      "Miles McBride (Out)"
+      "Jordan Clarkson (Out)"
     ],
     "24": [
+      "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)",
-      "Keldon Johnson (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "13": [
       "Luka Doncic (Out)"
@@ -23,31 +23,31 @@
       "Amari Williams (Out)"
     ],
     "16": [
-      "Donte DiVincenzo (Out)",
-      "Anthony Edwards (Out)",
-      "Joan Beringer (Out)",
+      "Terrence Shannon Jr. (Out)",
       "Bones Hyland (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Donte DiVincenzo (Out)",
+      "Joan Beringer (Out)",
+      "Anthony Edwards (Out)"
     ],
     "25": [
-      "Cason Wallace (Out)",
-      "Jalen Williams (Out)",
-      "Chet Holmgren (Out)",
-      "Jaylin Williams (Out)",
+      "Ajay Mitchell (Out)",
       "Thomas Sorber (Out)",
-      "Ajay Mitchell (Out)"
+      "Cason Wallace (Out)",
+      "Chet Holmgren (Out)",
+      "Jalen Williams (Out)",
+      "Jaylin Williams (Out)"
     ],
     "9": [
-      "Moses Moody (Out)",
-      "Draymond Green (Out)",
-      "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
-      "De'Anthony Melton (Out)"
+      "De'Anthony Melton (Out)",
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)",
+      "Draymond Green (Out)"
     ],
     "7": [
-      "Trevon Brazile (Out)",
       "Spencer Jones (Out)",
-      "DeMar DeRozan (Out)"
+      "DeMar DeRozan (Out)",
+      "Trevon Brazile (Out)"
     ],
     "14": []
   },
