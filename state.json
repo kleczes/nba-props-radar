@@ -2,65 +2,66 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Landry Shamet (Out)",
+      "Jordan Clarkson (Out)",
       "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
-      "Jordan Clarkson (Out)"
+      "Landry Shamet (Out)"
     ],
     "24": [
-      "Keldon Johnson (Out)",
+      "Jayden Quaintance (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)"
+      "Keldon Johnson (Out)"
     ],
     "13": [
       "Luka Doncic (Out)"
     ],
     "20": [
-      "Joel Embiid (Out)",
-      "Ariel Hukporti (Out)"
+      "Ariel Hukporti (Out)",
+      "Joel Embiid (Out)"
     ],
     "2": [
       "Amari Williams (Out)"
     ],
     "16": [
-      "Terrence Shannon Jr. (Out)",
-      "Bones Hyland (Out)",
       "Donte DiVincenzo (Out)",
+      "Bones Hyland (Out)",
+      "Anthony Edwards (Out)",
       "Joan Beringer (Out)",
-      "Anthony Edwards (Out)"
+      "Terrence Shannon Jr. (Out)"
     ],
     "25": [
-      "Ajay Mitchell (Out)",
-      "Thomas Sorber (Out)",
       "Cason Wallace (Out)",
+      "Jaylin Williams (Out)",
       "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)",
       "Jalen Williams (Out)",
-      "Jaylin Williams (Out)"
+      "Ajay Mitchell (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "De'Anthony Melton (Out)",
-      "Moses Moody (Out)",
+      "Draymond Green (Out)",
       "Kristaps Porzingis (Out)",
-      "Draymond Green (Out)"
+      "Jimmy Butler III (Out)",
+      "Moses Moody (Out)"
     ],
     "7": [
       "Spencer Jones (Out)",
-      "DeMar DeRozan (Out)",
-      "Trevon Brazile (Out)"
+      "Trevon Brazile (Out)",
+      "DeMar DeRozan (Out)"
     ],
     "14": []
   },
   "alerted_poly_keys": [
-    "8029712_UNDER",
-    "8024684_OVER",
+    "8019870_OVER",
     "8018400_OVER",
-    "8000864_OVER",
+    "8024684_OVER",
+    "8019502_OVER",
     "8028182_OVER",
-    "8019502_OVER"
+    "8000864_OVER",
+    "8029712_UNDER"
   ],
-  "last_poly_scan_ts": 1798197952.0105295,
-  "last_heartbeat_hour": 12,
+  "last_poly_scan_ts": 1798202504.865989,
+  "last_heartbeat_hour": 13,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }

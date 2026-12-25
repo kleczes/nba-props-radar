@@ -3682,6 +3682,27 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8019870_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-25",
+      "market": "PTS",
+      "player": "Stephon Castle",
+      "norm_name": "stephon castle",
+      "match": "SA vs NY",
+      "side": "OVER / YES",
+      "line": 15.5,
+      "odds": 1.89,
+      "ask_cents": 53.0,
+      "model_prob": 62.1,
+      "value_pct": 17.1,
+      "proj": 17.75,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
