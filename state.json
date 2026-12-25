@@ -16,38 +16,38 @@
       "Luka Doncic (Out)"
     ],
     "20": [
-      "Joel Embiid (Out)",
-      "Ariel Hukporti (Out)"
+      "Ariel Hukporti (Out)",
+      "Joel Embiid (Out)"
     ],
     "2": [
       "Amari Williams (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
       "Anthony Edwards (Out)",
       "Donte DiVincenzo (Out)",
-      "Terrence Shannon Jr. (Out)",
-      "Bones Hyland (Out)"
+      "Bones Hyland (Out)",
+      "Joan Beringer (Out)",
+      "Terrence Shannon Jr. (Out)"
     ],
     "25": [
-      "Cason Wallace (Out)",
-      "Jalen Williams (Out)",
       "Thomas Sorber (Out)",
-      "Chet Holmgren (Out)",
       "Ajay Mitchell (Out)",
+      "Chet Holmgren (Out)",
+      "Jalen Williams (Out)",
+      "Cason Wallace (Out)",
       "Jaylin Williams (Out)"
     ],
     "9": [
-      "De'Anthony Melton (Out)",
-      "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
+      "Kristaps Porzingis (Out)",
       "Moses Moody (Out)",
-      "Draymond Green (Out)"
+      "Draymond Green (Out)",
+      "De'Anthony Melton (Out)"
     ],
     "7": [
-      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
-      "DeMar DeRozan (Out)"
+      "DeMar DeRozan (Out)",
+      "Spencer Jones (Out)"
     ],
     "14": []
   },
@@ -62,7 +62,7 @@
     "8028182_OVER"
   ],
   "last_poly_scan_ts": 1798208524.9499364,
-  "last_heartbeat_hour": 15,
+  "last_heartbeat_hour": 16,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }
