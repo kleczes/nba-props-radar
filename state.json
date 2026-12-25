@@ -3,8 +3,8 @@
   "known_injuries": {
     "18": [
       "Jordan Clarkson (Out)",
-      "Mohamed Diawara (Out)",
       "Miles McBride (Out)",
+      "Mohamed Diawara (Out)",
       "Landry Shamet (Out)"
     ],
     "24": [
@@ -16,38 +16,38 @@
       "Luka Doncic (Out)"
     ],
     "20": [
-      "Joel Embiid (Out)",
-      "Ariel Hukporti (Out)"
+      "Ariel Hukporti (Out)",
+      "Joel Embiid (Out)"
     ],
     "2": [
       "Amari Williams (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
+      "Terrence Shannon Jr. (Out)",
       "Donte DiVincenzo (Out)",
       "Anthony Edwards (Out)",
       "Bones Hyland (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Joan Beringer (Out)"
     ],
     "25": [
-      "Chet Holmgren (Out)",
-      "Ajay Mitchell (Out)",
-      "Thomas Sorber (Out)",
+      "Jaylin Williams (Out)",
       "Cason Wallace (Out)",
       "Jalen Williams (Out)",
-      "Jaylin Williams (Out)"
+      "Ajay Mitchell (Out)",
+      "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "Draymond Green (Out)",
+      "Jimmy Butler III (Out)",
+      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
-      "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)"
+      "Moses Moody (Out)"
     ],
     "7": [
+      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
-      "DeMar DeRozan (Out)",
-      "Spencer Jones (Out)"
+      "DeMar DeRozan (Out)"
     ],
     "14": []
   },
@@ -58,7 +58,7 @@
     "8024684_OVER"
   ],
   "last_poly_scan_ts": 1798188062.8812747,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }
