@@ -2,9 +2,9 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Jordan Clarkson (Out)",
       "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
+      "Jordan Clarkson (Out)",
       "Landry Shamet (Out)"
     ],
     "24": [
@@ -16,49 +16,49 @@
       "Luka Doncic (Out)"
     ],
     "20": [
-      "Ariel Hukporti (Out)",
-      "Joel Embiid (Out)"
+      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)"
     ],
     "2": [
       "Amari Williams (Out)"
     ],
     "16": [
       "Terrence Shannon Jr. (Out)",
+      "Joan Beringer (Out)",
       "Donte DiVincenzo (Out)",
       "Anthony Edwards (Out)",
-      "Bones Hyland (Out)",
-      "Joan Beringer (Out)"
+      "Bones Hyland (Out)"
     ],
     "25": [
-      "Jaylin Williams (Out)",
       "Cason Wallace (Out)",
+      "Jaylin Williams (Out)",
+      "Thomas Sorber (Out)",
       "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)",
       "Chet Holmgren (Out)",
-      "Thomas Sorber (Out)"
+      "Ajay Mitchell (Out)"
     ],
     "9": [
       "Draymond Green (Out)",
-      "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
+      "Kristaps Porzingis (Out)",
+      "Jimmy Butler III (Out)",
       "Moses Moody (Out)"
     ],
     "7": [
-      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
+      "Spencer Jones (Out)",
       "DeMar DeRozan (Out)"
     ],
     "14": []
   },
   "alerted_poly_keys": [
-    "8028182_OVER",
     "8029712_UNDER",
+    "8028182_OVER",
     "8000864_OVER",
     "8024684_OVER"
   ],
-  "last_poly_scan_ts": 1798188062.8812747,
-  "last_heartbeat_hour": 10,
+  "last_poly_scan_ts": 1798193532.6787674,
+  "last_heartbeat_hour": 11,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }
