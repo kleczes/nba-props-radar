@@ -2,14 +2,14 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Landry Shamet (Out)",
       "Mohamed Diawara (Out)",
+      "Landry Shamet (Out)",
       "Miles McBride (Out)"
     ],
     "24": [
-      "Keldon Johnson (Out)",
       "Jayden Quaintance (Out)",
-      "De'Aaron Fox (Out)"
+      "De'Aaron Fox (Out)",
+      "Keldon Johnson (Out)"
     ],
     "13": [
       "Luka Doncic (Out)"
@@ -22,31 +22,31 @@
       "Amari Williams (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
-      "Donte DiVincenzo (Out)",
-      "Bones Hyland (Out)",
       "Jonathan Kuminga (Out)",
       "Anthony Edwards (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Donte DiVincenzo (Out)",
+      "Bones Hyland (Out)",
+      "Terrence Shannon Jr. (Out)",
+      "Joan Beringer (Out)"
     ],
     "25": [
-      "Jaylin Williams (Out)",
-      "Ajay Mitchell (Out)",
+      "Thomas Sorber (Out)",
+      "Chet Holmgren (Out)",
       "Cason Wallace (Out)",
       "Jalen Williams (Out)",
-      "Thomas Sorber (Out)",
-      "Chet Holmgren (Out)"
+      "Jaylin Williams (Out)",
+      "Ajay Mitchell (Out)"
     ],
     "9": [
+      "Kristaps Porzingis (Out)",
       "Moses Moody (Out)",
       "Draymond Green (Out)",
       "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)"
     ],
     "7": [
-      "Trevon Brazile (Out)",
       "Spencer Jones (Out)",
+      "Trevon Brazile (Out)",
       "DeMar DeRozan (Out)"
     ],
     "14": []
