@@ -2,66 +2,67 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
-      "Landry Shamet (Out)",
-      "Jordan Clarkson (Out)"
+      "Miles McBride (Out)",
+      "Jordan Clarkson (Out)",
+      "Landry Shamet (Out)"
     ],
     "24": [
-      "Jayden Quaintance (Out)",
+      "De'Aaron Fox (Out)",
       "Keldon Johnson (Out)",
-      "De'Aaron Fox (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "13": [
       "Luka Doncic (Out)"
     ],
     "20": [
-      "Ariel Hukporti (Out)",
-      "Joel Embiid (Out)"
+      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)"
     ],
     "2": [
       "Amari Williams (Out)"
     ],
     "16": [
-      "Terrence Shannon Jr. (Out)",
-      "Donte DiVincenzo (Out)",
       "Joan Beringer (Out)",
-      "Bones Hyland (Out)",
-      "Anthony Edwards (Out)"
+      "Anthony Edwards (Out)",
+      "Donte DiVincenzo (Out)",
+      "Terrence Shannon Jr. (Out)",
+      "Bones Hyland (Out)"
     ],
     "25": [
-      "Ajay Mitchell (Out)",
+      "Cason Wallace (Out)",
+      "Jalen Williams (Out)",
       "Thomas Sorber (Out)",
       "Chet Holmgren (Out)",
-      "Jalen Williams (Out)",
-      "Jaylin Williams (Out)",
-      "Cason Wallace (Out)"
+      "Ajay Mitchell (Out)",
+      "Jaylin Williams (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
-      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
+      "Moses Moody (Out)",
       "Draymond Green (Out)"
     ],
     "7": [
+      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
-      "DeMar DeRozan (Out)",
-      "Spencer Jones (Out)"
+      "DeMar DeRozan (Out)"
     ],
     "14": []
   },
   "alerted_poly_keys": [
-    "8019870_OVER",
     "8018400_OVER",
     "8024684_OVER",
-    "8019502_OVER",
-    "8028182_OVER",
+    "8029712_UNDER",
+    "8000924_UNDER",
     "8000864_OVER",
-    "8029712_UNDER"
+    "8019870_OVER",
+    "8019502_OVER",
+    "8028182_OVER"
   ],
-  "last_poly_scan_ts": 1798202504.865989,
-  "last_heartbeat_hour": 14,
+  "last_poly_scan_ts": 1798208524.9499364,
+  "last_heartbeat_hour": 15,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }

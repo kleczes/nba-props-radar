@@ -3703,6 +3703,27 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8000924_UNDER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-25",
+      "market": "AST",
+      "player": "LeBron James",
+      "norm_name": "lebron james",
+      "match": "PHI vs LAL",
+      "side": "UNDER",
+      "line": 6.5,
+      "odds": 2.33,
+      "ask_cents": 43.0,
+      "model_prob": 53.8,
+      "value_pct": 25.2,
+      "proj": 6.93,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
