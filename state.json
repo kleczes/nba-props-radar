@@ -2,15 +2,15 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Jordan Clarkson (Out)",
       "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
-      "Landry Shamet (Out)"
+      "Landry Shamet (Out)",
+      "Jordan Clarkson (Out)"
     ],
     "24": [
       "Jayden Quaintance (Out)",
-      "De'Aaron Fox (Out)",
-      "Keldon Johnson (Out)"
+      "Keldon Johnson (Out)",
+      "De'Aaron Fox (Out)"
     ],
     "13": [
       "Luka Doncic (Out)"
@@ -23,31 +23,31 @@
       "Amari Williams (Out)"
     ],
     "16": [
+      "Terrence Shannon Jr. (Out)",
       "Donte DiVincenzo (Out)",
-      "Bones Hyland (Out)",
-      "Anthony Edwards (Out)",
       "Joan Beringer (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Bones Hyland (Out)",
+      "Anthony Edwards (Out)"
     ],
     "25": [
-      "Cason Wallace (Out)",
-      "Jaylin Williams (Out)",
-      "Chet Holmgren (Out)",
+      "Ajay Mitchell (Out)",
       "Thomas Sorber (Out)",
+      "Chet Holmgren (Out)",
       "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)"
+      "Jaylin Williams (Out)",
+      "Cason Wallace (Out)"
     ],
     "9": [
-      "De'Anthony Melton (Out)",
-      "Draymond Green (Out)",
       "Kristaps Porzingis (Out)",
+      "De'Anthony Melton (Out)",
+      "Moses Moody (Out)",
       "Jimmy Butler III (Out)",
-      "Moses Moody (Out)"
+      "Draymond Green (Out)"
     ],
     "7": [
-      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
-      "DeMar DeRozan (Out)"
+      "DeMar DeRozan (Out)",
+      "Spencer Jones (Out)"
     ],
     "14": []
   },
@@ -61,7 +61,7 @@
     "8029712_UNDER"
   ],
   "last_poly_scan_ts": 1798202504.865989,
-  "last_heartbeat_hour": 13,
+  "last_heartbeat_hour": 14,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }
