@@ -3640,6 +3640,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8019502_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-25",
+      "market": "REB",
+      "player": "Jonathan Kuminga",
+      "norm_name": "jonathan kuminga",
+      "match": "MIN vs OKC",
+      "side": "OVER / YES",
+      "line": 5.5,
+      "odds": 3.57,
+      "ask_cents": 28.0,
+      "model_prob": 53.8,
+      "value_pct": 92.1,
+      "proj": 5.48,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "8018400_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-25",
+      "market": "AST",
+      "player": "Davion Mitchell",
+      "norm_name": "davion mitchell",
+      "match": "MIA vs BOS",
+      "side": "OVER / YES",
+      "line": 7.5,
+      "odds": 1.79,
+      "ask_cents": 56.0,
+      "model_prob": 73.1,
+      "value_pct": 30.5,
+      "proj": 8.95,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
