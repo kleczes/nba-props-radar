@@ -3976,6 +3976,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8029947_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-25",
+      "market": "PTS",
+      "player": "Jonathan Kuminga",
+      "norm_name": "jonathan kuminga",
+      "match": "MIN vs OKC",
+      "side": "OVER / YES",
+      "line": 15.5,
+      "odds": 2.78,
+      "ask_cents": 36.0,
+      "model_prob": 54.0,
+      "value_pct": 49.9,
+      "proj": 14.53,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "8017735_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-25",
+      "market": "PTS",
+      "player": "Jared McCain",
+      "norm_name": "jared mccain",
+      "match": "OKC vs MIN",
+      "side": "OVER / YES",
+      "line": 15.5,
+      "odds": 1.96,
+      "ask_cents": 51.0,
+      "model_prob": 71.1,
+      "value_pct": 39.4,
+      "proj": 17.85,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
