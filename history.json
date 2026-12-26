@@ -5047,6 +5047,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8049493_UNDER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-26",
+      "market": "PTS",
+      "player": "Keaton Wagler",
+      "norm_name": "keaton wagler",
+      "match": "LAC vs MEM",
+      "side": "UNDER",
+      "line": 14.5,
+      "odds": 1.69,
+      "ask_cents": 59.0,
+      "model_prob": 76.5,
+      "value_pct": 29.7,
+      "proj": 10.83,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "8048876_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-26",
+      "market": "AST",
+      "player": "Day'Ron Sharpe",
+      "norm_name": "dayron sharpe",
+      "match": "BKN vs NO",
+      "side": "OVER / YES",
+      "line": 3.5,
+      "odds": 2.08,
+      "ask_cents": 48.0,
+      "model_prob": 54.1,
+      "value_pct": 12.8,
+      "proj": 4.0,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
