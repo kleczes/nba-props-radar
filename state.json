@@ -14,16 +14,16 @@
       "Nolan Traore (Out)"
     ],
     "30": [
-      "Moussa Diabate (Out)",
       "Kon Knueppel (Out)",
-      "Coby White (Out)"
+      "Coby White (Out)",
+      "Moussa Diabate (Out)"
     ],
     "1": [
-      "Mouhamed Gueye (Out)",
+      "Asa Newell (Out)",
       "Jalen Johnson (Out)",
       "CJ McCollum (Out)",
-      "Asa Newell (Out)",
       "Henri Veesaar (Out)",
+      "Mouhamed Gueye (Out)",
       "Aaron Wiggins (Out)"
     ],
     "26": [
@@ -31,15 +31,15 @@
       "Darryn Peterson (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)",
+      "Jakob Poeltl (Out)",
       "Kawhi Leonard (Out)",
-      "Jakob Poeltl (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Scottie Barnes (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
+      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
-      "Ben Sheppard (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "27": [
       "Justin Champagnie (Out)",
@@ -52,39 +52,39 @@
     ],
     "21": [
       "Dillon Brooks (Out)",
+      "Mark Williams (Out)",
       "Collin Gillespie (Out)",
-      "Koa Peat (Out)",
-      "Mark Williams (Out)"
+      "Koa Peat (Out)"
     ],
     "8": [
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)",
-      "Taurean Prince (Out)"
+      "Taurean Prince (Out)",
+      "Jalen Duren (Out)"
     ],
     "6": [
-      "Tarik Biberovic (Out)",
       "Jett Howard (Out)",
       "Kyrie Irving (Out)",
+      "P.J. Washington (Out)",
       "Dereck Lively II (Out)",
-      "P.J. Washington (Out)"
+      "Tarik Biberovic (Out)"
     ],
     "12": [
-      "Bradley Beal (Out)",
       "Darius Garland (Out)",
-      "Isaiah Jackson (Out)",
-      "Jordan Miller (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)",
+      "Isaiah Jackson (Out)"
     ],
     "19": [
-      "Paolo Banchero (Out)",
       "Goga Bitadze (Out)",
-      "Jonathan Isaac (Out)",
-      "Izaiyah Nelson (Out)",
+      "Franz Wagner (Out)",
+      "Paolo Banchero (Out)",
       "Noah Penda (Out)",
-      "Franz Wagner (Out)"
+      "Jonathan Isaac (Out)",
+      "Izaiyah Nelson (Out)"
     ],
     "29": [
-      "GG Jackson (Out)",
       "Ty Jerome (Out)",
+      "GG Jackson (Out)",
       "Karim Lopez (Out)",
       "Quinten Post (Out)",
       "Richie Saunders (Out)"
@@ -92,7 +92,7 @@
   },
   "alerted_poly_keys": [],
   "last_poly_scan_ts": 1798273828.8853467,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798273828.8853467
 }
