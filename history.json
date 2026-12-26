@@ -5026,6 +5026,27 @@
       "won": false,
       "profit_u": -1.0,
       "status": "LOSS"
+    },
+    {
+      "id": "8048839_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-26",
+      "market": "REB",
+      "player": "Saddiq Bey",
+      "norm_name": "saddiq bey",
+      "match": "NO vs BKN",
+      "side": "OVER / YES",
+      "line": 3.5,
+      "odds": 2.04,
+      "ask_cents": 49.0,
+      "model_prob": 54.5,
+      "value_pct": 11.3,
+      "proj": 3.9,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
