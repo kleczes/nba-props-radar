@@ -3,47 +3,48 @@
   "known_injuries": {
     "22": [
       "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)",
-      "Vit Krejci (Out)"
+      "Vit Krejci (Out)",
+      "Shaedon Sharpe (Out)"
     ],
     "3": [],
     "17": [
       "Nolan Traore (Out)"
     ],
     "30": [
-      "Kon Knueppel (Out)",
       "Moussa Diabate (Out)",
+      "Grayson Allen (Out)",
+      "Kon Knueppel (Out)",
       "Coby White (Out)"
     ],
     "1": [
       "Aaron Wiggins (Out)",
-      "Mouhamed Gueye (Out)",
-      "Asa Newell (Out)",
       "CJ McCollum (Out)",
+      "Jalen Johnson (Out)",
+      "Mouhamed Gueye (Out)",
       "Henri Veesaar (Out)",
-      "Jalen Johnson (Out)"
+      "Asa Newell (Out)"
     ],
     "26": [
       "Josh Green (Out)",
       "Darryn Peterson (Out)"
     ],
     "28": [
-      "Jakob Poeltl (Out)",
-      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Kawhi Leonard (Out)",
+      "Trayce Jackson-Davis (Out)",
+      "Jakob Poeltl (Out)"
     ],
     "11": [
       "Tyrese Haliburton (Out)",
-      "Ben Sheppard (Out)",
-      "Quenton Jackson (Out)"
+      "Quenton Jackson (Out)",
+      "Ben Sheppard (Out)"
     ],
     "27": [
-      "Kyshawn George (Out)",
-      "Tristan Vukcevic (Out)",
       "Justin Champagnie (Out)",
       "Jamir Watkins (Out)",
-      "Anthony Davis (Out)"
+      "Anthony Davis (Out)",
+      "Kyshawn George (Out)",
+      "Tristan Vukcevic (Out)"
     ],
     "4": [
       "Patrick Williams (Out)",
@@ -57,67 +58,81 @@
       "Dillon Brooks (Out)"
     ],
     "8": [
-      "Cade Cunningham (Out)",
       "Taurean Prince (Out)",
-      "Jalen Duren (Out)"
+      "Jalen Duren (Out)",
+      "Cade Cunningham (Out)"
     ],
     "6": [
+      "Jett Howard (Out)",
+      "Kyrie Irving (Out)",
       "P.J. Washington (Out)",
       "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)",
-      "Jett Howard (Out)",
       "Tarik Biberovic (Out)"
     ],
     "12": [
       "Darius Garland (Out)",
-      "Isaiah Jackson (Out)",
       "Jordan Miller (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Isaiah Jackson (Out)"
     ],
     "19": [
       "Jase Richardson (Out)",
-      "Goga Bitadze (Out)",
-      "Noah Penda (Out)",
-      "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
-      "Franz Wagner (Out)",
-      "Izaiyah Nelson (Out)"
+      "Paolo Banchero (Out)",
+      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)",
+      "Goga Bitadze (Out)",
+      "Franz Wagner (Out)"
     ],
     "29": [
+      "Ty Jerome (Out)",
+      "Richie Saunders (Out)",
       "Quinten Post (Out)",
       "GG Jackson (Out)",
-      "Ty Jerome (Out)",
-      "Karim Lopez (Out)",
-      "Richie Saunders (Out)"
+      "Karim Lopez (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8049316_OVER",
-    "8049587_OVER",
+    "8054502_UNDER",
     "8050315_UNDER",
-    "8045484_UNDER",
-    "8049575_OVER",
-    "8050083_OVER",
     "8048839_OVER",
     "8045713_UNDER",
-    "8049578_OVER",
-    "8056063_UNDER",
+    "8046579_OVER",
+    "8045558_UNDER",
     "8054141_OVER",
     "8054143_UNDER",
-    "8045766_OVER",
+    "8047670_OVER",
+    "8049575_OVER",
+    "8046581_OVER",
     "8045717_UNDER",
-    "8045430_OVER",
-    "8049493_UNDER",
-    "8056076_UNDER",
-    "8048876_OVER",
-    "8047654_UNDER",
+    "8045581_OVER",
+    "8046559_OVER",
     "8045458_OVER",
+    "8056255_OVER",
+    "8045766_OVER",
+    "8048876_OVER",
+    "8045725_OVER",
+    "8045430_OVER",
     "8054139_OVER",
+    "8045484_UNDER",
+    "8047619_UNDER",
     "8050049_UNDER",
-    "8045725_OVER"
+    "8049578_OVER",
+    "8056076_UNDER",
+    "8054496_UNDER",
+    "8049493_UNDER",
+    "8050083_OVER",
+    "8056063_UNDER",
+    "8045444_OVER",
+    "8047655_OVER",
+    "8047654_UNDER",
+    "8049316_OVER",
+    "8056261_OVER",
+    "8045554_UNDER",
+    "8049587_OVER"
   ],
-  "last_poly_scan_ts": 1798308315.3751361,
-  "last_heartbeat_hour": 19,
+  "last_poly_scan_ts": 1798312803.2669852,
+  "last_heartbeat_hour": 20,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798273828.8853467
 }
