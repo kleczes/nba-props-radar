@@ -2,13 +2,13 @@
   "game_date": "2026-12-25",
   "known_injuries": {
     "18": [
-      "Miles McBride (Out)",
       "Mohamed Diawara (Out)",
-      "Landry Shamet (Out)"
+      "Landry Shamet (Out)",
+      "Miles McBride (Out)"
     ],
     "24": [
-      "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
+      "Keldon Johnson (Out)",
       "Jayden Quaintance (Out)"
     ],
     "13": [
@@ -22,31 +22,31 @@
       "Amari Williams (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
       "Anthony Edwards (Out)",
-      "Bones Hyland (Out)",
+      "Jonathan Kuminga (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Jonathan Kuminga (Out)"
+      "Bones Hyland (Out)",
+      "Joan Beringer (Out)"
     ],
     "25": [
-      "Cason Wallace (Out)",
-      "Thomas Sorber (Out)",
       "Chet Holmgren (Out)",
       "Ajay Mitchell (Out)",
       "Jalen Williams (Out)",
+      "Cason Wallace (Out)",
+      "Thomas Sorber (Out)",
       "Jaylin Williams (Out)"
     ],
     "9": [
-      "Draymond Green (Out)",
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
+      "Jimmy Butler III (Out)",
       "Moses Moody (Out)",
-      "Jimmy Butler III (Out)"
+      "Kristaps Porzingis (Out)",
+      "Draymond Green (Out)"
     ],
     "7": [
-      "DeMar DeRozan (Out)",
       "Spencer Jones (Out)",
       "Rui Hachimura (Out)",
+      "DeMar DeRozan (Out)",
       "Trevon Brazile (Out)"
     ],
     "14": []
@@ -133,7 +133,7 @@
     "8031433_UNDER"
   ],
   "last_poly_scan_ts": 1798242604.986514,
-  "last_heartbeat_hour": 0,
+  "last_heartbeat_hour": 1,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798101827.3032603
 }
