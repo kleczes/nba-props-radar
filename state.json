@@ -2,44 +2,44 @@
   "game_date": "2026-12-26",
   "known_injuries": {
     "22": [
-      "Shaedon Sharpe (Out)",
       "Damian Lillard (Out)",
-      "Vit Krejci (Out)"
+      "Vit Krejci (Out)",
+      "Shaedon Sharpe (Out)"
     ],
     "3": [
-      "Karlo Matkovic (Out)",
-      "Bennedict Mathurin (Out)"
+      "Bennedict Mathurin (Out)",
+      "Karlo Matkovic (Out)"
     ],
     "17": [
       "Nolan Traore (Out)"
     ],
     "30": [
+      "Moussa Diabate (Out)",
       "Kon Knueppel (Out)",
-      "Coby White (Out)",
-      "Moussa Diabate (Out)"
+      "Coby White (Out)"
     ],
     "1": [
       "Mouhamed Gueye (Out)",
       "Aaron Wiggins (Out)",
-      "Jalen Johnson (Out)",
       "CJ McCollum (Out)",
+      "Jalen Johnson (Out)",
       "Henri Veesaar (Out)",
       "Asa Newell (Out)"
     ],
     "26": [
-      "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Darryn Peterson (Out)"
     ],
     "28": [
       "Jakob Poeltl (Out)",
       "Kawhi Leonard (Out)",
-      "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Scottie Barnes (Out)"
     ],
     "11": [
-      "Ben Sheppard (Out)",
       "Tyrese Haliburton (Out)",
-      "Quenton Jackson (Out)"
+      "Quenton Jackson (Out)",
+      "Ben Sheppard (Out)"
     ],
     "27": [
       "Justin Champagnie (Out)",
@@ -51,61 +51,62 @@
       "Caleb Wilson (Out)"
     ],
     "21": [
-      "Collin Gillespie (Out)",
-      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
-      "Koa Peat (Out)"
+      "Mark Williams (Out)",
+      "Koa Peat (Out)",
+      "Collin Gillespie (Out)"
     ],
     "8": [
-      "Cade Cunningham (Out)",
       "Taurean Prince (Out)",
+      "Cade Cunningham (Out)",
       "Jalen Duren (Out)"
     ],
     "6": [
-      "Jett Howard (Out)",
-      "P.J. Washington (Out)",
-      "Tarik Biberovic (Out)",
+      "Kyrie Irving (Out)",
       "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)"
+      "P.J. Washington (Out)",
+      "Jett Howard (Out)",
+      "Tarik Biberovic (Out)"
     ],
     "12": [
-      "Isaiah Jackson (Out)",
-      "Bradley Beal (Out)",
       "Jordan Miller (Out)",
-      "Darius Garland (Out)"
+      "Isaiah Jackson (Out)",
+      "Darius Garland (Out)",
+      "Bradley Beal (Out)"
     ],
     "19": [
       "Franz Wagner (Out)",
       "Goga Bitadze (Out)",
-      "Izaiyah Nelson (Out)",
-      "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
-      "Noah Penda (Out)"
+      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)",
+      "Paolo Banchero (Out)"
     ],
     "29": [
+      "Quinten Post (Out)",
       "GG Jackson (Out)",
       "Richie Saunders (Out)",
-      "Quinten Post (Out)",
-      "Karim Lopez (Out)",
-      "Ty Jerome (Out)"
+      "Ty Jerome (Out)",
+      "Karim Lopez (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8048876_OVER",
-    "8054139_OVER",
+    "8049587_OVER",
     "8048839_OVER",
-    "8050049_UNDER",
-    "8049316_OVER",
-    "8050083_OVER",
-    "8047654_UNDER",
-    "8049493_UNDER",
     "8049575_OVER",
+    "8049316_OVER",
+    "8054141_OVER",
+    "8050083_OVER",
+    "8049493_UNDER",
     "8054143_UNDER",
-    "8049578_OVER",
+    "8054139_OVER",
     "8045458_OVER",
-    "8049587_OVER"
+    "8047654_UNDER",
+    "8050049_UNDER",
+    "8049578_OVER",
+    "8048876_OVER"
   ],
-  "last_poly_scan_ts": 1798295822.809714,
+  "last_poly_scan_ts": 1798299462.3681335,
   "last_heartbeat_hour": 16,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798273828.8853467
