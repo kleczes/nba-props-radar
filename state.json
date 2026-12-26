@@ -14,92 +14,98 @@
       "Nolan Traore (Out)"
     ],
     "30": [
-      "Kon Knueppel (Out)",
       "Moussa Diabate (Out)",
-      "Coby White (Out)"
+      "Coby White (Out)",
+      "Kon Knueppel (Out)"
     ],
     "1": [
+      "Aaron Wiggins (Out)",
+      "Asa Newell (Out)",
       "Mouhamed Gueye (Out)",
       "Jalen Johnson (Out)",
-      "Aaron Wiggins (Out)",
       "Henri Veesaar (Out)",
-      "Asa Newell (Out)",
       "CJ McCollum (Out)"
     ],
     "26": [
-      "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Darryn Peterson (Out)"
     ],
     "28": [
-      "Jakob Poeltl (Out)",
+      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)",
-      "Kawhi Leonard (Out)"
+      "Jakob Poeltl (Out)",
+      "Trayce Jackson-Davis (Out)"
     ],
     "11": [
-      "Quenton Jackson (Out)",
       "Tyrese Haliburton (Out)",
+      "Quenton Jackson (Out)",
       "Ben Sheppard (Out)"
     ],
     "27": [
+      "Jamir Watkins (Out)",
       "Justin Champagnie (Out)",
-      "Tristan Vukcevic (Out)",
-      "Jamir Watkins (Out)"
+      "Tristan Vukcevic (Out)"
     ],
     "4": [
       "Jalen Smith (Out)",
       "Caleb Wilson (Out)"
     ],
     "21": [
-      "Collin Gillespie (Out)",
-      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
-      "Koa Peat (Out)"
+      "Koa Peat (Out)",
+      "Mark Williams (Out)",
+      "Collin Gillespie (Out)"
     ],
     "8": [
-      "Taurean Prince (Out)",
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)"
+      "Jalen Duren (Out)",
+      "Taurean Prince (Out)"
     ],
     "6": [
       "P.J. Washington (Out)",
-      "Jett Howard (Out)",
-      "Tarik Biberovic (Out)",
       "Dereck Lively II (Out)",
-      "Kyrie Irving (Out)"
+      "Kyrie Irving (Out)",
+      "Jett Howard (Out)",
+      "Tarik Biberovic (Out)"
     ],
     "12": [
-      "Isaiah Jackson (Out)",
-      "Bradley Beal (Out)",
       "Darius Garland (Out)",
-      "Jordan Miller (Out)"
+      "Isaiah Jackson (Out)",
+      "Jordan Miller (Out)",
+      "Bradley Beal (Out)"
     ],
     "19": [
       "Goga Bitadze (Out)",
-      "Izaiyah Nelson (Out)",
-      "Jonathan Isaac (Out)",
-      "Paolo Banchero (Out)",
       "Noah Penda (Out)",
-      "Franz Wagner (Out)"
+      "Paolo Banchero (Out)",
+      "Jonathan Isaac (Out)",
+      "Franz Wagner (Out)",
+      "Izaiyah Nelson (Out)"
     ],
     "29": [
-      "Quinten Post (Out)",
-      "GG Jackson (Out)",
       "Richie Saunders (Out)",
+      "Ty Jerome (Out)",
       "Karim Lopez (Out)",
-      "Ty Jerome (Out)"
+      "GG Jackson (Out)",
+      "Quinten Post (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8049587_OVER",
     "8048876_OVER",
-    "8050049_UNDER",
+    "8054139_OVER",
     "8048839_OVER",
+    "8050049_UNDER",
+    "8049316_OVER",
+    "8050083_OVER",
+    "8047654_UNDER",
+    "8049493_UNDER",
     "8049575_OVER",
+    "8054143_UNDER",
+    "8049578_OVER",
     "8045458_OVER",
-    "8049493_UNDER"
+    "8049587_OVER"
   ],
-  "last_poly_scan_ts": 1798291922.2511928,
+  "last_poly_scan_ts": 1798295822.809714,
   "last_heartbeat_hour": 15,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798273828.8853467
