@@ -5320,6 +5320,27 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8045430_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-26",
+      "market": "PTS",
+      "player": "Toumani Camara",
+      "norm_name": "toumani camara",
+      "match": "POR vs WSH",
+      "side": "OVER / YES",
+      "line": 13.5,
+      "odds": 1.92,
+      "ask_cents": 52.0,
+      "model_prob": 67.4,
+      "value_pct": 29.5,
+      "proj": 16.02,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
