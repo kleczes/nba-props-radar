@@ -4,58 +4,57 @@
     "10": [],
     "14": [],
     "25": [
-      "Isaiah Hartenstein (Out)",
+      "Alex Caruso (Out)",
       "Thomas Sorber (Out)",
       "Jaylin Williams (Out)",
-      "Alex Caruso (Out)",
-      "Shai Gilgeous-Alexander (Out)",
-      "Cason Wallace (Out)",
+      "Ajay Mitchell (Out)",
       "Chet Holmgren (Out)",
+      "Cason Wallace (Out)",
       "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)"
+      "Shai Gilgeous-Alexander (Out)",
+      "Isaiah Hartenstein (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "18": [
       "Mohamed Diawara (Out)",
-      "Miles McBride (Out)",
-      "Landry Shamet (Out)"
+      "Miles McBride (Out)"
     ],
     "27": [
-      "Jamir Watkins (Out)",
-      "Kyshawn George (Out)",
       "Justin Champagnie (Out)",
-      "Tristan Vukcevic (Out)"
+      "Kyshawn George (Out)",
+      "Tristan Vukcevic (Out)",
+      "Jamir Watkins (Out)"
     ],
     "30": [
-      "Kon Knueppel (Out)",
-      "Coby White (Out)",
       "Moussa Diabate (Out)",
-      "Naz Reid (Out)"
+      "Naz Reid (Out)",
+      "Coby White (Out)",
+      "Kon Knueppel (Out)"
     ],
     "17": [
       "Nolan Traore (Out)"
     ],
     "19": [
       "Franz Wagner (Out)",
-      "Noah Penda (Out)",
       "Goga Bitadze (Out)",
-      "Jonathan Isaac (Out)",
+      "Noah Penda (Out)",
       "Paolo Banchero (Out)",
       "Izaiyah Nelson (Out)",
-      "Jase Richardson (Out)"
+      "Jase Richardson (Out)",
+      "Jonathan Isaac (Out)"
     ],
     "8": [
-      "Taurean Prince (Out)",
       "Jalen Duren (Out)",
+      "Cade Cunningham (Out)",
       "John Collins (Out)",
-      "Cade Cunningham (Out)"
+      "Taurean Prince (Out)"
     ],
     "26": [
-      "Darryn Peterson (Out)",
       "Josh Green (Out)",
+      "Darryn Peterson (Out)",
       "Jusuf Nurkic (Out)"
     ],
     "23": [
@@ -66,122 +65,128 @@
     "15": [
       "Ousmane Dieng (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Myles Turner (Out)",
-      "Kyle Kuzma (Out)"
+      "Kyle Kuzma (Out)",
+      "Myles Turner (Out)"
     ],
     "20": [
-      "Ariel Hukporti (Out)",
       "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)",
       "LeBron James (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
-      "Quenton Jackson (Out)",
+      "Aaron Nesmith (Out)",
       "Pascal Siakam (Out)",
+      "Tyrese Haliburton (Out)",
       "Ben Sheppard (Out)",
-      "Aaron Nesmith (Out)"
+      "Quenton Jackson (Out)"
     ],
     "13": [],
     "22": [
-      "Vit Krejci (Out)",
-      "Robert Williams III (Out)",
+      "Damian Lillard (Out)",
       "Shaedon Sharpe (Out)",
-      "Damian Lillard (Out)"
+      "Robert Williams III (Out)",
+      "Vit Krejci (Out)"
     ],
     "16": [
-      "Anthony Edwards (Out)",
       "Bones Hyland (Out)",
+      "Joan Beringer (Out)",
       "Donte DiVincenzo (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Joan Beringer (Out)",
-      "Jaylen Clark (Out)"
+      "Jaylen Clark (Out)",
+      "Anthony Edwards (Out)"
     ],
     "7": [
       "DeMar DeRozan (Out)",
-      "Spencer Jones (Out)",
-      "Trevon Brazile (Out)"
+      "Trevon Brazile (Out)",
+      "Spencer Jones (Out)"
     ],
     "1": [
-      "CJ McCollum (Out)",
-      "Henri Veesaar (Out)",
-      "Corey Kispert (Out)",
-      "Asa Newell (Out)",
       "Jalen Johnson (Out)",
+      "Corey Kispert (Out)",
       "Aaron Wiggins (Out)",
-      "Mouhamed Gueye (Out)"
+      "Asa Newell (Out)",
+      "Mouhamed Gueye (Out)",
+      "CJ McCollum (Out)",
+      "Henri Veesaar (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
+      "Bradley Beal (Out)",
+      "Darius Garland (Out)",
       "Isaiah Jackson (Out)",
-      "Bradley Beal (Out)"
+      "Brandon Ingram (Out)",
+      "Jordan Miller (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
-      "De'Anthony Melton (Out)",
       "Kristaps Porzingis (Out)",
+      "De'Anthony Melton (Out)",
+      "Jimmy Butler III (Out)",
       "Moses Moody (Out)"
     ],
     "24": [
+      "Jayden Quaintance (Out)",
       "Keldon Johnson (Out)",
-      "Victor Wembanyama (Out)",
-      "Jordan McLaughlin (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)"
+      "Victor Wembanyama (Out)",
+      "Jordan McLaughlin (Out)"
     ],
     "29": [
-      "GG Jackson (Out)",
-      "Richie Saunders (Out)",
       "Ty Jerome (Out)",
       "Quinten Post (Out)",
+      "GG Jackson (Out)",
+      "Richie Saunders (Out)",
       "Karim Lopez (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8079914_OVER",
-    "8064476_OVER",
-    "8076167_OVER",
-    "8066109_UNDER",
-    "8067804_UNDER",
-    "8067255_OVER",
-    "8070742_OVER",
-    "8076514_OVER",
-    "8068964_UNDER",
-    "8071016_UNDER",
-    "8063857_UNDER",
-    "8071598_UNDER",
     "8065939_UNDER",
-    "8071563_UNDER",
-    "8064634_OVER",
-    "8065975_OVER",
-    "8065794_UNDER",
-    "8068438_OVER",
+    "8079914_OVER",
+    "8070742_OVER",
     "8069518_OVER",
-    "8076246_OVER",
-    "8067055_OVER",
-    "8067370_OVER",
-    "8066023_OVER",
-    "8068162_UNDER",
-    "8065703_UNDER",
     "8078560_OVER",
-    "8071579_UNDER",
-    "8067993_OVER",
-    "8063902_UNDER",
-    "8071027_UNDER",
-    "8065811_UNDER",
+    "8071598_UNDER",
     "8078413_UNDER",
-    "8066005_OVER",
-    "8063778_UNDER",
+    "8067055_OVER",
     "8065994_UNDER",
-    "8071117_OVER",
-    "8063889_UNDER",
+    "8065106_UNDER",
+    "8077613_OVER",
     "8066058_OVER",
+    "8065794_UNDER",
+    "8066023_OVER",
+    "8064634_OVER",
+    "8071579_UNDER",
+    "8071563_UNDER",
+    "8068162_UNDER",
+    "8068964_UNDER",
+    "8063902_UNDER",
+    "8065811_UNDER",
+    "8071027_UNDER",
+    "8067993_OVER",
+    "8067370_OVER",
+    "8066005_OVER",
+    "8067804_UNDER",
+    "8068438_OVER",
     "8070770_UNDER",
     "8068174_OVER",
+    "8069057_UNDER",
+    "8076167_OVER",
+    "8065703_UNDER",
+    "8063889_UNDER",
+    "8071016_UNDER",
+    "8076514_OVER",
     "8063883_UNDER",
-    "8065106_UNDER",
-    "8077613_OVER"
+    "8064476_OVER",
+    "8081971_UNDER",
+    "8067255_OVER",
+    "8076246_OVER",
+    "8079903_UNDER",
+    "8063857_UNDER",
+    "8063778_UNDER",
+    "8066109_UNDER",
+    "8071117_OVER",
+    "8064438_OVER",
+    "8065975_OVER"
   ],
-  "last_poly_scan_ts": 1798405915.5223746,
+  "last_poly_scan_ts": 1798407588.6672776,
   "last_heartbeat_hour": 22,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798360240.7613864
