@@ -7249,6 +7249,27 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8067055_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-27",
+      "market": "AST",
+      "player": "Yaxel Lendeborg",
+      "norm_name": "yaxel lendeborg",
+      "match": "GS vs MIN",
+      "side": "OVER / YES",
+      "line": 3.5,
+      "odds": 1.56,
+      "ask_cents": 64.0,
+      "model_prob": 80.1,
+      "value_pct": 25.2,
+      "proj": 5.02,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }

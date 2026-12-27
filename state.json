@@ -4,24 +4,24 @@
     "10": [],
     "14": [],
     "25": [
-      "Shai Gilgeous-Alexander (Out)",
+      "Alex Caruso (Out)",
       "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)",
       "Jalen Williams (Out)",
       "Cason Wallace (Out)",
-      "Jaylin Williams (Out)",
       "Ajay Mitchell (Out)",
-      "Alex Caruso (Out)",
       "Isaiah Hartenstein (Out)",
-      "Thomas Sorber (Out)"
+      "Jaylin Williams (Out)",
+      "Shai Gilgeous-Alexander (Out)"
     ],
     "5": [
-      "Jaylon Tyson (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Jaylon Tyson (Out)"
     ],
     "18": [
-      "Landry Shamet (Out)",
       "Miles McBride (Out)",
-      "Mohamed Diawara (Out)"
+      "Mohamed Diawara (Out)",
+      "Landry Shamet (Out)"
     ],
     "27": [
       "Justin Champagnie (Out)",
@@ -35,17 +35,17 @@
       "Nolan Traore (Out)"
     ],
     "19": [
-      "Noah Penda (Out)",
       "Goga Bitadze (Out)",
       "Izaiyah Nelson (Out)",
+      "Paolo Banchero (Out)",
       "Franz Wagner (Out)",
-      "Jonathan Isaac (Out)",
-      "Paolo Banchero (Out)"
+      "Noah Penda (Out)",
+      "Jonathan Isaac (Out)"
     ],
     "8": [
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)",
-      "Taurean Prince (Out)"
+      "Taurean Prince (Out)",
+      "Jalen Duren (Out)"
     ],
     "26": [
       "Josh Green (Out)",
@@ -53,24 +53,24 @@
       "Darryn Peterson (Out)"
     ],
     "23": [
+      "Ben Simmons (Out)",
       "Leaky Black (Out)",
-      "Keegan Murray (Out)",
-      "Ben Simmons (Out)"
+      "Keegan Murray (Out)"
     ],
     "15": [
-      "Kyle Kuzma (Out)",
+      "Caris LeVert (Out)",
       "Myles Turner (Out)",
       "Ousmane Dieng (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Caris LeVert (Out)"
+      "Kyle Kuzma (Out)"
     ],
     "20": [
       "Joel Embiid (Out)",
       "Ariel Hukporti (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
       "Quenton Jackson (Out)",
+      "Tyrese Haliburton (Out)",
       "Ben Sheppard (Out)"
     ],
     "13": [],
@@ -80,25 +80,25 @@
       "Damian Lillard (Out)"
     ],
     "16": [
-      "Jaylen Clark (Out)",
-      "Terrence Shannon Jr. (Out)",
-      "Bones Hyland (Out)",
-      "Anthony Edwards (Out)",
       "Donte DiVincenzo (Out)",
-      "Joan Beringer (Out)"
+      "Terrence Shannon Jr. (Out)",
+      "Anthony Edwards (Out)",
+      "Bones Hyland (Out)",
+      "Joan Beringer (Out)",
+      "Jaylen Clark (Out)"
     ],
     "7": [
-      "Spencer Jones (Out)",
+      "Trevon Brazile (Out)",
       "DeMar DeRozan (Out)",
-      "Trevon Brazile (Out)"
+      "Spencer Jones (Out)"
     ],
     "1": [
-      "Aaron Wiggins (Out)",
       "Henri Veesaar (Out)",
-      "Asa Newell (Out)",
+      "Aaron Wiggins (Out)",
+      "Mouhamed Gueye (Out)",
       "CJ McCollum (Out)",
-      "Jalen Johnson (Out)",
-      "Mouhamed Gueye (Out)"
+      "Asa Newell (Out)",
+      "Jalen Johnson (Out)"
     ],
     "12": [
       "Bradley Beal (Out)",
@@ -106,31 +106,32 @@
       "Jordan Miller (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
       "De'Anthony Melton (Out)",
       "Moses Moody (Out)",
-      "Jimmy Butler III (Out)"
+      "Jimmy Butler III (Out)",
+      "Kristaps Porzingis (Out)"
     ],
     "24": [
-      "Jayden Quaintance (Out)",
+      "De'Aaron Fox (Out)",
       "Keldon Johnson (Out)",
-      "De'Aaron Fox (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "29": [
-      "Richie Saunders (Out)",
-      "GG Jackson (Out)",
-      "Quinten Post (Out)",
       "Ty Jerome (Out)",
-      "Karim Lopez (Out)"
+      "Karim Lopez (Out)",
+      "GG Jackson (Out)",
+      "Richie Saunders (Out)",
+      "Quinten Post (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8065794_UNDER",
     "8066058_OVER",
-    "8063883_UNDER",
-    "8065975_OVER"
+    "8067055_OVER",
+    "8065794_UNDER",
+    "8065975_OVER",
+    "8063883_UNDER"
   ],
-  "last_poly_scan_ts": 1798360240.7613864,
+  "last_poly_scan_ts": 1798364714.9618254,
   "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798360240.7613864
