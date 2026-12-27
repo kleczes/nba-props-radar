@@ -4,15 +4,15 @@
     "10": [],
     "14": [],
     "25": [
-      "Cason Wallace (Out)",
-      "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)",
-      "Chet Holmgren (Out)",
       "Thomas Sorber (Out)",
-      "Isaiah Hartenstein (Out)",
+      "Chet Holmgren (Out)",
       "Jaylin Williams (Out)",
+      "Isaiah Hartenstein (Out)",
+      "Alex Caruso (Out)",
+      "Ajay Mitchell (Out)",
+      "Cason Wallace (Out)",
       "Shai Gilgeous-Alexander (Out)",
-      "Alex Caruso (Out)"
+      "Jalen Williams (Out)"
     ],
     "5": [
       "Jaylon Tyson (Out)",
@@ -24,118 +24,118 @@
     ],
     "27": [
       "Jamir Watkins (Out)",
-      "Justin Champagnie (Out)",
       "Tristan Vukcevic (Out)",
-      "Kyshawn George (Out)"
+      "Kyshawn George (Out)",
+      "Justin Champagnie (Out)"
     ],
     "30": [
-      "Kon Knueppel (Out)",
       "Coby White (Out)",
-      "Naz Reid (Out)",
-      "Moussa Diabate (Out)"
+      "Kon Knueppel (Out)",
+      "Moussa Diabate (Out)",
+      "Naz Reid (Out)"
     ],
     "17": [
       "Nolan Traore (Out)"
     ],
     "19": [
+      "Goga Bitadze (Out)",
+      "Noah Penda (Out)",
       "Izaiyah Nelson (Out)",
       "Jonathan Isaac (Out)",
-      "Paolo Banchero (Out)",
       "Franz Wagner (Out)",
-      "Goga Bitadze (Out)",
       "Jase Richardson (Out)",
-      "Noah Penda (Out)"
+      "Paolo Banchero (Out)"
     ],
     "8": [
       "Taurean Prince (Out)",
       "Jalen Duren (Out)",
-      "John Collins (Out)",
       "Cade Cunningham (Out)",
+      "John Collins (Out)",
       "Tolu Smith (Out)"
     ],
     "26": [
-      "Jusuf Nurkic (Out)",
+      "Josh Green (Out)",
       "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Jusuf Nurkic (Out)"
     ],
     "23": [
-      "Keegan Murray (Out)",
       "Leaky Black (Out)",
+      "Keegan Murray (Out)",
       "Ben Simmons (Out)"
     ],
     "15": [
-      "Jaime Jaquez Jr. (Out)",
-      "Kyle Kuzma (Out)",
       "Ousmane Dieng (Out)",
+      "Kyle Kuzma (Out)",
+      "Jaime Jaquez Jr. (Out)",
       "Myles Turner (Out)"
     ],
     "20": [
-      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)",
       "LeBron James (Out)",
-      "Ariel Hukporti (Out)"
+      "Joel Embiid (Out)"
     ],
     "11": [
+      "Pascal Siakam (Out)",
+      "Quenton Jackson (Out)",
       "Aaron Nesmith (Out)",
       "Ben Sheppard (Out)",
-      "Tyrese Haliburton (Out)",
-      "Quenton Jackson (Out)",
-      "Pascal Siakam (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "13": [],
     "22": [
-      "Vit Krejci (Out)",
       "Shaedon Sharpe (Out)",
       "Robert Williams III (Out)",
+      "Vit Krejci (Out)",
       "Damian Lillard (Out)"
     ],
     "16": [
       "Jaylen Clark (Out)",
+      "Anthony Edwards (Out)",
       "Joan Beringer (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Bones Hyland (Out)",
       "Donte DiVincenzo (Out)",
-      "Anthony Edwards (Out)"
+      "Bones Hyland (Out)"
     ],
     "7": [
       "DeMar DeRozan (Out)",
-      "Spencer Jones (Out)",
-      "Trevon Brazile (Out)"
+      "Trevon Brazile (Out)",
+      "Spencer Jones (Out)"
     ],
     "1": [
       "CJ McCollum (Out)",
       "Asa Newell (Out)",
+      "Mouhamed Gueye (Out)",
+      "Jalen Johnson (Out)",
       "Corey Kispert (Out)",
       "Henri Veesaar (Out)",
-      "Aaron Wiggins (Out)",
-      "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)"
+      "Aaron Wiggins (Out)"
     ],
     "12": [
+      "Jordan Miller (Out)",
       "Bradley Beal (Out)",
       "Darius Garland (Out)",
       "Brandon Ingram (Out)",
-      "Isaiah Jackson (Out)",
-      "Jordan Miller (Out)"
+      "Isaiah Jackson (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
       "Jimmy Butler III (Out)",
+      "Kristaps Porzingis (Out)",
       "Moses Moody (Out)",
       "De'Anthony Melton (Out)"
     ],
     "24": [
       "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
+      "Jordan McLaughlin (Out)",
       "Victor Wembanyama (Out)",
-      "Jayden Quaintance (Out)",
-      "Jordan McLaughlin (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "29": [
-      "GG Jackson (Out)",
-      "Ty Jerome (Out)",
-      "Richie Saunders (Out)",
       "Quinten Post (Out)",
-      "Karim Lopez (Out)"
+      "GG Jackson (Out)",
+      "Karim Lopez (Out)",
+      "Richie Saunders (Out)",
+      "Ty Jerome (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -208,7 +208,7 @@
     "8067837_OVER"
   ],
   "last_poly_scan_ts": 1798411321.7759137,
-  "last_heartbeat_hour": 23,
+  "last_heartbeat_hour": 0,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798360240.7613864
 }
