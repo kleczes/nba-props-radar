@@ -4,23 +4,23 @@
     "10": [],
     "14": [],
     "25": [
-      "Cason Wallace (Out)",
       "Ajay Mitchell (Out)",
-      "Alex Caruso (Out)",
-      "Jalen Williams (Out)",
-      "Thomas Sorber (Out)",
-      "Jaylin Williams (Out)",
-      "Chet Holmgren (Out)",
       "Shai Gilgeous-Alexander (Out)",
+      "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)",
+      "Cason Wallace (Out)",
+      "Jalen Williams (Out)",
+      "Jaylin Williams (Out)",
+      "Alex Caruso (Out)",
       "Isaiah Hartenstein (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "18": [
-      "Miles McBride (Out)",
       "Landry Shamet (Out)",
+      "Miles McBride (Out)",
       "Mohamed Diawara (Out)"
     ],
     "27": [
@@ -35,32 +35,32 @@
       "Nolan Traore (Out)"
     ],
     "19": [
-      "Goga Bitadze (Out)",
-      "Noah Penda (Out)",
-      "Franz Wagner (Out)",
+      "Jonathan Isaac (Out)",
       "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
-      "Jonathan Isaac (Out)"
+      "Noah Penda (Out)",
+      "Goga Bitadze (Out)",
+      "Franz Wagner (Out)"
     ],
     "8": [
+      "Taurean Prince (Out)",
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)",
-      "Taurean Prince (Out)"
+      "Jalen Duren (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
       "Darryn Peterson (Out)",
-      "Jusuf Nurkic (Out)"
+      "Jusuf Nurkic (Out)",
+      "Josh Green (Out)"
     ],
     "23": [
+      "Keegan Murray (Out)",
       "Leaky Black (Out)",
-      "Ben Simmons (Out)",
-      "Keegan Murray (Out)"
+      "Ben Simmons (Out)"
     ],
     "15": [
+      "Jaime Jaquez Jr. (Out)",
       "Kyle Kuzma (Out)",
       "Caris LeVert (Out)",
-      "Jaime Jaquez Jr. (Out)",
       "Ousmane Dieng (Out)",
       "Myles Turner (Out)"
     ],
@@ -69,36 +69,36 @@
       "Ariel Hukporti (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
+      "Quenton Jackson (Out)",
       "Ben Sheppard (Out)",
-      "Quenton Jackson (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "13": [],
     "22": [
       "Shaedon Sharpe (Out)",
-      "Damian Lillard (Out)",
-      "Vit Krejci (Out)"
+      "Vit Krejci (Out)",
+      "Damian Lillard (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
-      "Anthony Edwards (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Bones Hyland (Out)",
+      "Joan Beringer (Out)",
       "Donte DiVincenzo (Out)",
-      "Jaylen Clark (Out)"
+      "Jaylen Clark (Out)",
+      "Anthony Edwards (Out)",
+      "Bones Hyland (Out)"
     ],
     "7": [
       "DeMar DeRozan (Out)",
-      "Trevon Brazile (Out)",
-      "Spencer Jones (Out)"
+      "Spencer Jones (Out)",
+      "Trevon Brazile (Out)"
     ],
     "1": [
-      "CJ McCollum (Out)",
+      "Jalen Johnson (Out)",
+      "Asa Newell (Out)",
       "Henri Veesaar (Out)",
       "Aaron Wiggins (Out)",
-      "Asa Newell (Out)",
       "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)"
+      "CJ McCollum (Out)"
     ],
     "12": [
       "Isaiah Jackson (Out)",
@@ -106,22 +106,22 @@
       "Jordan Miller (Out)"
     ],
     "9": [
-      "Moses Moody (Out)",
-      "De'Anthony Melton (Out)",
       "Kristaps Porzingis (Out)",
-      "Jimmy Butler III (Out)"
+      "Jimmy Butler III (Out)",
+      "Moses Moody (Out)",
+      "De'Anthony Melton (Out)"
     ],
     "24": [
-      "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)"
+      "Jayden Quaintance (Out)",
+      "Keldon Johnson (Out)"
     ],
     "29": [
+      "Quinten Post (Out)",
+      "Richie Saunders (Out)",
       "GG Jackson (Out)",
       "Karim Lopez (Out)",
-      "Ty Jerome (Out)",
-      "Quinten Post (Out)",
-      "Richie Saunders (Out)"
+      "Ty Jerome (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -133,7 +133,7 @@
     "8067055_OVER"
   ],
   "last_poly_scan_ts": 1798377886.9984753,
-  "last_heartbeat_hour": 14,
+  "last_heartbeat_hour": 15,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798360240.7613864
 }
