@@ -1,248 +1,137 @@
 {
-  "game_date": "2026-12-26",
+  "game_date": "2026-12-27",
   "known_injuries": {
-    "22": [
-      "Shaedon Sharpe (Out)",
-      "Damian Lillard (Out)",
-      "Vit Krejci (Out)"
+    "10": [],
+    "14": [],
+    "25": [
+      "Alex Caruso (Out)",
+      "Shai Gilgeous-Alexander (Out)",
+      "Isaiah Hartenstein (Out)",
+      "Chet Holmgren (Out)",
+      "Ajay Mitchell (Out)",
+      "Thomas Sorber (Out)",
+      "Cason Wallace (Out)",
+      "Jalen Williams (Out)",
+      "Jaylin Williams (Out)"
     ],
-    "3": [],
-    "17": [
-      "Nolan Traore (Out)"
+    "5": [
+      "Nae'Qwan Tomlin (Out)",
+      "Jaylon Tyson (Out)"
+    ],
+    "18": [
+      "Mohamed Diawara (Out)",
+      "Miles McBride (Out)",
+      "Landry Shamet (Out)"
+    ],
+    "27": [
+      "Justin Champagnie (Out)",
+      "Tristan Vukcevic (Out)",
+      "Jamir Watkins (Out)"
     ],
     "30": [
       "Kon Knueppel (Out)"
     ],
-    "1": [
-      "Jalen Johnson (Out)",
-      "CJ McCollum (Out)",
-      "Aaron Wiggins (Out)",
-      "Henri Veesaar (Out)",
-      "Asa Newell (Out)",
-      "Mouhamed Gueye (Out)"
+    "17": [
+      "Nolan Traore (Out)"
     ],
-    "26": [
-      "Darryn Peterson (Out)",
-      "Josh Green (Out)",
-      "Jusuf Nurkic (Out)"
-    ],
-    "28": [
-      "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)",
-      "Scottie Barnes (Out)",
-      "Jamison Battle (Out)"
-    ],
-    "11": [
-      "Ben Sheppard (Out)",
-      "Quenton Jackson (Out)",
-      "Tyrese Haliburton (Out)"
-    ],
-    "27": [
-      "Jamir Watkins (Out)",
-      "Justin Champagnie (Out)",
-      "Tristan Vukcevic (Out)"
-    ],
-    "4": [
-      "Jalen Smith (Out)",
-      "Patrick Williams (Out)"
-    ],
-    "21": [
-      "Dillon Brooks (Out)",
-      "Mark Williams (Out)",
-      "Koa Peat (Out)"
+    "19": [
+      "Paolo Banchero (Out)",
+      "Goga Bitadze (Out)",
+      "Jonathan Isaac (Out)",
+      "Izaiyah Nelson (Out)",
+      "Noah Penda (Out)",
+      "Franz Wagner (Out)"
     ],
     "8": [
-      "Jalen Duren (Out)",
-      "Taurean Prince (Out)",
       "Cade Cunningham (Out)",
-      "John Collins (Out)"
+      "Jalen Duren (Out)",
+      "Taurean Prince (Out)"
     ],
-    "6": [
-      "Tobi Lawal (Out)",
-      "Kyrie Irving (Out)",
-      "Dereck Lively II (Out)",
-      "Jett Howard (Out)",
-      "P.J. Washington (Out)"
+    "26": [
+      "Josh Green (Out)",
+      "Jusuf Nurkic (Out)",
+      "Darryn Peterson (Out)"
+    ],
+    "23": [
+      "Leaky Black (Out)",
+      "Keegan Murray (Out)",
+      "Ben Simmons (Out)"
+    ],
+    "15": [
+      "Ousmane Dieng (Out)",
+      "Jaime Jaquez Jr. (Out)",
+      "Kyle Kuzma (Out)",
+      "Caris LeVert (Out)",
+      "Myles Turner (Out)"
+    ],
+    "20": [
+      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)"
+    ],
+    "11": [
+      "Tyrese Haliburton (Out)",
+      "Quenton Jackson (Out)",
+      "Ben Sheppard (Out)"
+    ],
+    "13": [],
+    "22": [
+      "Vit Krejci (Out)",
+      "Damian Lillard (Out)",
+      "Shaedon Sharpe (Out)"
+    ],
+    "16": [
+      "Joan Beringer (Out)",
+      "Jaylen Clark (Out)",
+      "Donte DiVincenzo (Out)",
+      "Anthony Edwards (Out)",
+      "Bones Hyland (Out)",
+      "Terrence Shannon Jr. (Out)"
+    ],
+    "7": [
+      "Trevon Brazile (Out)",
+      "DeMar DeRozan (Out)",
+      "Spencer Jones (Out)"
+    ],
+    "1": [
+      "Mouhamed Gueye (Out)",
+      "Jalen Johnson (Out)",
+      "CJ McCollum (Out)",
+      "Asa Newell (Out)",
+      "Henri Veesaar (Out)",
+      "Aaron Wiggins (Out)"
     ],
     "12": [
       "Bradley Beal (Out)",
-      "Darius Garland (Out)",
-      "Jordan Miller (Out)",
-      "Isaiah Jackson (Out)"
+      "Isaiah Jackson (Out)",
+      "Jordan Miller (Out)"
     ],
-    "19": [
-      "Jonathan Isaac (Out)",
-      "Franz Wagner (Out)",
-      "Jase Richardson (Out)",
-      "Kevin Porter Jr. (Out)",
-      "Goga Bitadze (Out)",
-      "Izaiyah Nelson (Out)",
-      "Paolo Banchero (Out)",
-      "Noah Penda (Out)"
+    "9": [
+      "Jimmy Butler III (Out)",
+      "De'Anthony Melton (Out)",
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)"
+    ],
+    "24": [
+      "De'Aaron Fox (Out)",
+      "Keldon Johnson (Out)",
+      "Jayden Quaintance (Out)"
     ],
     "29": [
-      "Quinten Post (Out)",
-      "Ty Jerome (Out)",
       "GG Jackson (Out)",
+      "Ty Jerome (Out)",
       "Karim Lopez (Out)",
+      "Quinten Post (Out)",
       "Richie Saunders (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8049260_OVER",
-    "8048986_UNDER",
-    "8056518_OVER",
-    "8047991_OVER",
-    "8059110_OVER",
-    "8050891_UNDER",
-    "8045558_UNDER",
-    "8049493_UNDER",
-    "8050083_OVER",
-    "8046579_OVER",
-    "8056076_UNDER",
-    "8046618_OVER",
-    "8057022_OVER",
-    "8046651_UNDER",
-    "8056255_OVER",
-    "8049267_OVER",
-    "8062596_OVER",
-    "8046376_OVER",
-    "8047655_OVER",
-    "8051928_UNDER",
-    "8048016_UNDER",
-    "8059615_OVER",
-    "8049316_OVER",
-    "8049155_UNDER",
-    "8054143_UNDER",
-    "8046561_OVER",
-    "8050395_OVER",
-    "8049496_OVER",
-    "8057007_OVER",
-    "8049163_OVER",
-    "8062834_OVER",
-    "8063369_UNDER",
-    "8047987_UNDER",
-    "8047912_OVER",
-    "8054496_UNDER",
-    "8047665_OVER",
-    "8047623_UNDER",
-    "8047742_OVER",
-    "8049181_OVER",
-    "8048022_UNDER",
-    "8047796_UNDER",
-    "8051904_UNDER",
-    "8054502_UNDER",
-    "8047749_UNDER",
-    "8046295_OVER",
-    "8046330_UNDER",
-    "8058961_OVER",
-    "8046289_UNDER",
-    "8047843_UNDER",
-    "8049374_UNDER",
-    "8045713_UNDER",
-    "8047654_UNDER",
-    "8056261_OVER",
-    "8045952_UNDER",
-    "8045892_UNDER",
-    "8049200_OVER",
-    "8047656_UNDER",
-    "8057010_UNDER",
-    "8047619_UNDER",
-    "8055140_OVER",
-    "8047938_UNDER",
-    "8047725_UNDER",
-    "8047622_OVER",
-    "8051864_OVER",
-    "8046272_UNDER",
-    "8047844_OVER",
-    "8054139_OVER",
-    "8047681_OVER",
-    "8045484_UNDER",
-    "8045761_UNDER",
-    "8045581_OVER",
-    "8055299_OVER",
-    "8049250_UNDER",
-    "8050894_OVER",
-    "8047766_UNDER",
-    "8049255_OVER",
-    "8049578_OVER",
-    "8063854_OVER",
-    "8049204_OVER",
-    "8050048_UNDER",
-    "8047652_OVER",
-    "8047867_OVER",
-    "8048839_OVER",
-    "8049406_OVER",
-    "8045717_UNDER",
-    "8063370_OVER",
-    "8047890_UNDER",
-    "8056063_UNDER",
-    "8045444_OVER",
-    "8047918_OVER",
-    "8045718_UNDER",
-    "8047819_UNDER",
-    "8050397_UNDER",
-    "8050315_UNDER",
-    "8056258_OVER",
-    "8049106_UNDER",
-    "8049268_OVER",
-    "8045725_OVER",
-    "8045554_UNDER",
-    "8045755_UNDER",
-    "8046581_OVER",
-    "8049166_UNDER",
-    "8048684_OVER",
-    "8047711_OVER",
-    "8046565_OVER",
-    "8047804_OVER",
-    "8047842_OVER",
-    "8047678_OVER",
-    "8049502_OVER",
-    "8047936_UNDER",
-    "8049587_OVER",
-    "8045730_UNDER",
-    "8054141_OVER",
-    "8051627_OVER",
-    "8048834_OVER",
-    "8047694_UNDER",
-    "8046646_UNDER",
-    "8049575_OVER",
-    "8048022_OVER",
-    "8047638_OVER",
-    "8059112_OVER",
-    "8054494_UNDER",
-    "8045766_OVER",
-    "8049506_UNDER",
-    "8046597_UNDER",
-    "8046301_UNDER",
-    "8051630_OVER",
-    "8046326_UNDER",
-    "8048876_OVER",
-    "8048885_OVER",
-    "8046287_UNDER",
-    "8058670_OVER",
-    "8063862_OVER",
-    "8046291_OVER",
-    "8046673_OVER",
-    "8045430_OVER",
-    "8050049_UNDER",
-    "8045733_UNDER",
-    "8048680_UNDER",
-    "8048846_OVER",
-    "8045850_OVER",
-    "8049202_OVER",
-    "8046586_UNDER",
-    "8047670_OVER",
-    "8049313_OVER",
-    "8062086_UNDER",
-    "8050899_UNDER",
-    "8046275_OVER",
-    "8046559_OVER",
-    "8047646_OVER",
-    "8045458_OVER"
+    "8065794_UNDER",
+    "8066058_OVER",
+    "8063883_UNDER",
+    "8065975_OVER"
   ],
-  "last_poly_scan_ts": 1798338659.804539,
-  "last_heartbeat_hour": 3,
+  "last_poly_scan_ts": 1798360240.7613864,
+  "last_heartbeat_hour": 9,
   "no_games_notified": true,
-  "last_settle_attempt_ts": 1798273828.8853467
+  "last_settle_attempt_ts": 1798360240.7613864
 }
