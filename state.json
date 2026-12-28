@@ -2,14 +2,14 @@
   "game_date": "2026-12-28",
   "known_injuries": {
     "7": [
-      "Spencer Jones (Out)",
       "DeMar DeRozan (Out)",
-      "Trevon Brazile (Out)"
+      "Trevon Brazile (Out)",
+      "Spencer Jones (Out)"
     ],
     "21": [
       "Mark Williams (Out)",
-      "Koa Peat (Out)",
-      "Dillon Brooks (Out)"
+      "Dillon Brooks (Out)",
+      "Koa Peat (Out)"
     ],
     "28": [
       "Kawhi Leonard (Out)",
@@ -17,46 +17,55 @@
       "Scottie Barnes (Out)"
     ],
     "9": [
-      "De'Anthony Melton (Out)",
-      "Stephen Curry (Out)",
+      "Al Horford (Out)",
       "Moses Moody (Out)",
+      "De'Anthony Melton (Out)",
       "Kristaps Porzingis (Out)",
+      "Stephen Curry (Out)",
       "Jimmy Butler III (Out)",
-      "Draymond Green (Out)",
-      "Al Horford (Out)"
+      "Draymond Green (Out)"
     ],
     "5": [
       "Nae'Qwan Tomlin (Out)",
       "Jaylon Tyson (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
+      "Anthony Edwards (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Anthony Edwards (Out)"
+      "Joan Beringer (Out)"
     ],
     "2": [],
     "3": []
   },
   "alerted_poly_keys": [
-    "8086234_UNDER",
-    "8086823_UNDER",
-    "8087620_OVER",
     "8085370_OVER",
-    "8086327_UNDER",
-    "8086908_OVER",
-    "8088683_OVER",
-    "8086758_UNDER",
-    "8086739_OVER",
-    "8086097_OVER",
+    "8090975_OVER",
+    "8087323_OVER",
+    "8090097_OVER",
     "8087692_OVER",
-    "8086798_OVER",
-    "8086090_OVER",
-    "8087051_OVER",
     "8085297_OVER",
-    "8090975_OVER"
+    "8086327_UNDER",
+    "8088683_OVER",
+    "8086908_OVER",
+    "8093842_OVER",
+    "8087080_OVER",
+    "8086283_OVER",
+    "8086097_OVER",
+    "8086138_OVER",
+    "8086758_UNDER",
+    "8086234_UNDER",
+    "8087620_OVER",
+    "8086739_OVER",
+    "8086090_OVER",
+    "8086798_OVER",
+    "8086804_OVER",
+    "8087051_OVER",
+    "8090093_OVER",
+    "8086823_UNDER",
+    "8085280_OVER"
   ],
-  "last_poly_scan_ts": 1798474406.764807,
-  "last_heartbeat_hour": 17,
+  "last_poly_scan_ts": 1798479653.917247,
+  "last_heartbeat_hour": 18,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
