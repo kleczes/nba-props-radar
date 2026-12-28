@@ -2,32 +2,32 @@
   "game_date": "2026-12-28",
   "known_injuries": {
     "7": [
-      "DeMar DeRozan (Out)",
+      "Spencer Jones (Out)",
       "Trevon Brazile (Out)",
-      "Spencer Jones (Out)"
+      "DeMar DeRozan (Out)"
     ],
     "21": [
-      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
-      "Koa Peat (Out)"
+      "Koa Peat (Out)",
+      "Mark Williams (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
       "Trayce Jackson-Davis (Out)",
-      "Scottie Barnes (Out)"
+      "Scottie Barnes (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "9": [
+      "Stephen Curry (Out)",
+      "Draymond Green (Out)",
       "Al Horford (Out)",
-      "Moses Moody (Out)",
       "De'Anthony Melton (Out)",
       "Kristaps Porzingis (Out)",
-      "Stephen Curry (Out)",
       "Jimmy Butler III (Out)",
-      "Draymond Green (Out)"
+      "Moses Moody (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "16": [
       "Anthony Edwards (Out)",
@@ -65,7 +65,7 @@
     "8085280_OVER"
   ],
   "last_poly_scan_ts": 1798479653.917247,
-  "last_heartbeat_hour": 18,
+  "last_heartbeat_hour": 19,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
