@@ -2,9 +2,9 @@
   "game_date": "2026-12-28",
   "known_injuries": {
     "7": [
-      "Trevon Brazile (Out)",
       "DeMar DeRozan (Out)",
       "Rui Hachimura (Out)",
+      "Trevon Brazile (Out)",
       "Spencer Jones (Out)"
     ],
     "21": [
@@ -13,45 +13,50 @@
       "Mark Williams (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
       "Trayce Jackson-Davis (Out)",
+      "Scottie Barnes (Out)",
       "Kawhi Leonard (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
-      "Al Horford (Out)",
-      "Moses Moody (Out)",
       "Draymond Green (Out)",
+      "Al Horford (Out)",
+      "De'Anthony Melton (Out)",
+      "Jimmy Butler III (Out)",
       "Stephen Curry (Out)",
-      "De'Anthony Melton (Out)"
+      "Kristaps Porzingis (Out)",
+      "Moses Moody (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "16": [
-      "Anthony Edwards (Out)",
       "Terrence Shannon Jr. (Out)",
+      "Anthony Edwards (Out)",
       "Donte DiVincenzo (Out)",
-      "Jaylen Clark (Out)",
-      "Bones Hyland (Out)",
-      "Joan Beringer (Out)"
+      "Joan Beringer (Out)",
+      "Jaylen Clark (Out)"
     ],
     "2": [],
     "3": []
   },
   "alerted_poly_keys": [
-    "8088683_OVER",
-    "8086823_UNDER",
-    "8085370_OVER",
     "8086234_UNDER",
-    "8086090_OVER",
+    "8087620_OVER",
     "8085297_OVER",
-    "8087620_OVER"
+    "8086823_UNDER",
+    "8090975_OVER",
+    "8088683_OVER",
+    "8086758_UNDER",
+    "8086090_OVER",
+    "8086908_OVER",
+    "8085370_OVER",
+    "8086798_OVER",
+    "8086327_UNDER",
+    "8086739_OVER"
   ],
-  "last_poly_scan_ts": 1798465962.3721638,
-  "last_heartbeat_hour": 15,
+  "last_poly_scan_ts": 1798471493.987422,
+  "last_heartbeat_hour": 16,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
