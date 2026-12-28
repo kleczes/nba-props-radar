@@ -2,39 +2,39 @@
   "game_date": "2026-12-28",
   "known_injuries": {
     "7": [
-      "Spencer Jones (Out)",
-      "Trevon Brazile (Out)"
+      "Trevon Brazile (Out)",
+      "Spencer Jones (Out)"
     ],
     "21": [
+      "Mark Williams (Out)",
       "Koa Peat (Out)",
-      "Dillon Brooks (Out)",
-      "Mark Williams (Out)"
+      "Dillon Brooks (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
       "Trayce Jackson-Davis (Out)",
-      "Kawhi Leonard (Out)"
+      "Kawhi Leonard (Out)",
+      "Scottie Barnes (Out)"
     ],
     "9": [
-      "Kristaps Porzingis (Out)",
-      "Moses Moody (Out)",
-      "Al Horford (Out)",
-      "Draymond Green (Out)",
       "Jimmy Butler III (Out)",
+      "Draymond Green (Out)",
       "Stephen Curry (Out)",
-      "De'Anthony Melton (Out)"
+      "Kristaps Porzingis (Out)",
+      "De'Anthony Melton (Out)",
+      "Moses Moody (Out)",
+      "Al Horford (Out)"
     ],
     "5": [
-      "Jaylon Tyson (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Jaylon Tyson (Out)"
     ],
     "16": [
-      "Anthony Edwards (Out)",
-      "Jaylen Clark (Out)",
-      "Joan Beringer (Out)",
-      "Bones Hyland (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Jonathan Kuminga (Out)"
+      "Joan Beringer (Out)",
+      "Anthony Edwards (Out)",
+      "Bones Hyland (Out)",
+      "Jonathan Kuminga (Out)",
+      "Jaylen Clark (Out)"
     ],
     "2": [],
     "3": []
@@ -97,7 +97,7 @@
     "8086256_OVER"
   ],
   "last_poly_scan_ts": 1798498732.9290986,
-  "last_heartbeat_hour": 23,
+  "last_heartbeat_hour": 0,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
