@@ -6,23 +6,23 @@
       "Trevon Brazile (Out)"
     ],
     "21": [
-      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
-      "Koa Peat (Out)"
+      "Koa Peat (Out)",
+      "Mark Williams (Out)"
     ],
     "28": [
       "Scottie Barnes (Out)",
-      "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "9": [
-      "De'Anthony Melton (Out)",
-      "Kristaps Porzingis (Out)",
-      "Stephen Curry (Out)",
-      "Jimmy Butler III (Out)",
-      "Moses Moody (Out)",
       "Draymond Green (Out)",
-      "Al Horford (Out)"
+      "Kristaps Porzingis (Out)",
+      "Jimmy Butler III (Out)",
+      "Stephen Curry (Out)",
+      "De'Anthony Melton (Out)",
+      "Al Horford (Out)",
+      "Moses Moody (Out)"
     ],
     "5": [
       "Nae'Qwan Tomlin (Out)",
@@ -30,11 +30,11 @@
     ],
     "16": [
       "Jaylen Clark (Out)",
-      "Anthony Edwards (Out)",
       "Joan Beringer (Out)",
+      "Bones Hyland (Out)",
+      "Anthony Edwards (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Jonathan Kuminga (Out)",
-      "Bones Hyland (Out)"
+      "Jonathan Kuminga (Out)"
     ],
     "2": [],
     "3": []
@@ -88,7 +88,7 @@
     "8086234_UNDER"
   ],
   "last_poly_scan_ts": 1798489746.0082054,
-  "last_heartbeat_hour": 21,
+  "last_heartbeat_hour": 22,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
