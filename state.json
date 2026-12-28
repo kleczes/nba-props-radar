@@ -3,47 +3,47 @@
   "known_injuries": {
     "7": [
       "Trevon Brazile (Out)",
-      "DeMar DeRozan (Out)",
       "Rui Hachimura (Out)",
+      "DeMar DeRozan (Out)",
       "Spencer Jones (Out)"
     ],
     "21": [
-      "Dillon Brooks (Out)",
       "Koa Peat (Out)",
+      "Dillon Brooks (Out)",
       "Mark Williams (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
       "Trayce Jackson-Davis (Out)",
+      "Scottie Barnes (Out)",
       "Kawhi Leonard (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "Stephen Curry (Out)",
       "Draymond Green (Out)",
-      "Al Horford (Out)",
       "De'Anthony Melton (Out)",
-      "Moses Moody (Out)",
-      "Kristaps Porzingis (Out)"
+      "Al Horford (Out)",
+      "Kristaps Porzingis (Out)",
+      "Jimmy Butler III (Out)",
+      "Moses Moody (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "16": [
-      "Joan Beringer (Out)",
-      "Jaylen Clark (Out)",
       "Donte DiVincenzo (Out)",
-      "Anthony Edwards (Out)",
+      "Terrence Shannon Jr. (Out)",
       "Bones Hyland (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Joan Beringer (Out)",
+      "Anthony Edwards (Out)",
+      "Jaylen Clark (Out)"
     ],
     "2": [],
     "3": []
   },
   "alerted_poly_keys": [],
   "last_poly_scan_ts": 1798447886.7794497,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
