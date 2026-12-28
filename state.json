@@ -2,8 +2,8 @@
   "game_date": "2026-12-28",
   "known_injuries": {
     "7": [
-      "Spencer Jones (Out)",
-      "Trevon Brazile (Out)"
+      "Trevon Brazile (Out)",
+      "Spencer Jones (Out)"
     ],
     "21": [
       "Mark Williams (Out)",
@@ -16,25 +16,25 @@
       "Trayce Jackson-Davis (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
-      "Kristaps Porzingis (Out)",
-      "Stephen Curry (Out)",
-      "Al Horford (Out)",
       "Draymond Green (Out)",
+      "Stephen Curry (Out)",
+      "Kristaps Porzingis (Out)",
+      "Jimmy Butler III (Out)",
       "Moses Moody (Out)",
-      "De'Anthony Melton (Out)"
+      "De'Anthony Melton (Out)",
+      "Al Horford (Out)"
     ],
     "5": [
-      "Jaylon Tyson (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Jaylon Tyson (Out)"
     ],
     "16": [
       "Joan Beringer (Out)",
-      "Anthony Edwards (Out)",
       "Jaylen Clark (Out)",
-      "Terrence Shannon Jr. (Out)",
+      "Anthony Edwards (Out)",
+      "Jonathan Kuminga (Out)",
       "Bones Hyland (Out)",
-      "Jonathan Kuminga (Out)"
+      "Terrence Shannon Jr. (Out)"
     ],
     "2": [],
     "3": []
@@ -94,7 +94,7 @@
     "8086283_OVER"
   ],
   "last_poly_scan_ts": 1798494153.3825915,
-  "last_heartbeat_hour": 22,
+  "last_heartbeat_hour": 23,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798447886.7794497
 }
