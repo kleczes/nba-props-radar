@@ -2,27 +2,27 @@
   "game_date": "2026-12-29",
   "known_injuries": {
     "29": [
-      "GG Jackson (Out)",
-      "Ty Jerome (Out)",
       "Karim Lopez (Out)",
+      "Ty Jerome (Out)",
+      "GG Jackson (Out)",
       "Quinten Post (Out)",
       "Richie Saunders (Out)"
     ],
     "19": [
-      "Paolo Banchero (Out)",
+      "Jase Richardson (Out)",
+      "Franz Wagner (Out)",
+      "Izaiyah Nelson (Out)",
       "Goga Bitadze (Out)",
       "Jonathan Isaac (Out)",
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)",
-      "Jase Richardson (Out)",
-      "Franz Wagner (Out)"
+      "Paolo Banchero (Out)",
+      "Noah Penda (Out)"
     ],
     "6": [
+      "P.J. Washington (Out)",
       "Jett Howard (Out)",
-      "Kyrie Irving (Out)",
-      "Tobi Lawal (Out)",
       "Dereck Lively II (Out)",
-      "P.J. Washington (Out)"
+      "Tobi Lawal (Out)",
+      "Kyrie Irving (Out)"
     ],
     "12": [
       "Bradley Beal (Out)",
@@ -30,39 +30,39 @@
       "Jordan Miller (Out)"
     ],
     "11": [
+      "Ben Sheppard (Out)",
       "Tyrese Haliburton (Out)",
-      "Quenton Jackson (Out)",
-      "Ben Sheppard (Out)"
+      "Quenton Jackson (Out)"
     ],
     "25": [
-      "Chet Holmgren (Out)",
+      "Jalen Williams (Out)",
       "Ajay Mitchell (Out)",
       "Thomas Sorber (Out)",
-      "Cason Wallace (Out)",
-      "Jalen Williams (Out)",
-      "Jaylin Williams (Out)"
+      "Chet Holmgren (Out)",
+      "Jaylin Williams (Out)",
+      "Cason Wallace (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "14": [],
     "1": [
-      "Mouhamed Gueye (Out)",
+      "Henri Veesaar (Out)",
+      "Aaron Wiggins (Out)",
+      "Asa Newell (Out)",
       "Jalen Johnson (Out)",
       "CJ McCollum (Out)",
-      "Asa Newell (Out)",
-      "Henri Veesaar (Out)",
-      "Aaron Wiggins (Out)"
+      "Mouhamed Gueye (Out)"
     ],
     "24": [
+      "Jayden Quaintance (Out)",
       "De'Aaron Fox (Out)",
-      "Keldon Johnson (Out)",
-      "Jayden Quaintance (Out)"
+      "Keldon Johnson (Out)"
     ],
     "30": [
-      "Moussa Diabate (Out)",
+      "Coby White (Out)",
       "Kon Knueppel (Out)",
-      "Coby White (Out)"
+      "Moussa Diabate (Out)"
     ],
     "15": [
       "Jaime Jaquez Jr. (Out)",
@@ -76,8 +76,8 @@
       "Nolan Traore (Out)"
     ],
     "23": [
-      "Leaky Black (Out)",
       "Keegan Murray (Out)",
+      "Leaky Black (Out)",
       "Ben Simmons (Out)"
     ],
     "10": [],
@@ -85,9 +85,9 @@
       "Cameron Carr (Out)"
     ],
     "22": [
+      "Shaedon Sharpe (Out)",
       "Vit Krejci (Out)",
-      "Damian Lillard (Out)",
-      "Shaedon Sharpe (Out)"
+      "Damian Lillard (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -111,7 +111,7 @@
     "8108293_OVER"
   ],
   "last_poly_scan_ts": 1798533706.2247298,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798533706.2247298
 }
