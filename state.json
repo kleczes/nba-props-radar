@@ -2,72 +2,72 @@
   "game_date": "2026-12-29",
   "known_injuries": {
     "29": [
-      "GG Jackson (Out)",
-      "Karim Lopez (Out)",
-      "Richie Saunders (Out)",
       "Quinten Post (Out)",
-      "Ty Jerome (Out)"
+      "Karim Lopez (Out)",
+      "Ty Jerome (Out)",
+      "Richie Saunders (Out)",
+      "GG Jackson (Out)"
     ],
     "19": [
+      "Izaiyah Nelson (Out)",
       "Goga Bitadze (Out)",
       "Paolo Banchero (Out)",
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)",
       "Franz Wagner (Out)",
+      "Jonathan Isaac (Out)",
       "Jase Richardson (Out)",
-      "Jonathan Isaac (Out)"
+      "Noah Penda (Out)"
     ],
     "6": [
-      "Dereck Lively II (Out)",
+      "Jett Howard (Out)",
       "P.J. Washington (Out)",
       "Kyrie Irving (Out)",
       "Tobi Lawal (Out)",
-      "Jett Howard (Out)"
+      "Dereck Lively II (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
       "Isaiah Jackson (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)"
     ],
     "11": [
-      "Ben Sheppard (Out)",
+      "Quenton Jackson (Out)",
       "Tyrese Haliburton (Out)",
-      "Quenton Jackson (Out)"
+      "Ben Sheppard (Out)"
     ],
     "25": [
-      "Jalen Williams (Out)",
       "Jaylin Williams (Out)",
+      "Cason Wallace (Out)",
       "Chet Holmgren (Out)",
       "Thomas Sorber (Out)",
-      "Cason Wallace (Out)",
-      "Ajay Mitchell (Out)"
+      "Ajay Mitchell (Out)",
+      "Jalen Williams (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "14": [],
     "1": [
-      "Mouhamed Gueye (Out)",
-      "CJ McCollum (Out)",
-      "Aaron Wiggins (Out)",
-      "Asa Newell (Out)",
       "Henri Veesaar (Out)",
-      "Jalen Johnson (Out)"
+      "Asa Newell (Out)",
+      "Aaron Wiggins (Out)",
+      "CJ McCollum (Out)",
+      "Jalen Johnson (Out)",
+      "Mouhamed Gueye (Out)"
     ],
     "24": [
+      "Keldon Johnson (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)",
-      "Keldon Johnson (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "30": [
-      "Coby White (Out)",
+      "Kon Knueppel (Out)",
       "Moussa Diabate (Out)",
-      "Kon Knueppel (Out)"
+      "Coby White (Out)"
     ],
     "15": [
-      "Kyle Kuzma (Out)",
+      "Myles Turner (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Myles Turner (Out)"
+      "Kyle Kuzma (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)"
@@ -76,9 +76,9 @@
       "Nolan Traore (Out)"
     ],
     "23": [
-      "Leaky Black (Out)",
       "Ben Simmons (Out)",
-      "Keegan Murray (Out)"
+      "Keegan Murray (Out)",
+      "Leaky Black (Out)"
     ],
     "10": [],
     "13": [
@@ -91,32 +91,41 @@
     ]
   },
   "alerted_poly_keys": [
-    "8104076_OVER",
-    "8108303_OVER",
-    "8108002_UNDER",
-    "8104097_UNDER",
-    "8108283_OVER",
-    "8103495_OVER",
-    "8108783_OVER",
-    "8103107_OVER",
-    "8110305_UNDER",
-    "8108293_OVER",
-    "8103530_OVER",
-    "8102962_OVER",
-    "8102728_OVER",
-    "8108391_OVER",
-    "8108305_OVER",
-    "8108307_OVER",
-    "8108932_OVER",
-    "8109126_OVER",
-    "8108281_OVER",
     "8104225_OVER",
-    "8108459_OVER",
     "8107131_OVER",
-    "8102940_OVER"
+    "8102160_UNDER",
+    "8108459_OVER",
+    "8103094_OVER",
+    "8102940_OVER",
+    "8108783_OVER",
+    "8104097_UNDER",
+    "8110355_OVER",
+    "8108002_UNDER",
+    "8108307_OVER",
+    "8108305_OVER",
+    "8108283_OVER",
+    "8110694_UNDER",
+    "8108303_OVER",
+    "8103107_OVER",
+    "8108932_OVER",
+    "8102962_OVER",
+    "8103002_OVER",
+    "8110305_UNDER",
+    "8102728_OVER",
+    "8108010_UNDER",
+    "8108293_OVER",
+    "8110223_OVER",
+    "8110221_OVER",
+    "8104076_OVER",
+    "8108281_OVER",
+    "8109126_OVER",
+    "8108391_OVER",
+    "8102970_OVER",
+    "8103495_OVER",
+    "8103530_OVER"
   ],
-  "last_poly_scan_ts": 1798545046.8514783,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1798551413.1230855,
+  "last_heartbeat_hour": 14,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798533706.2247298
 }
