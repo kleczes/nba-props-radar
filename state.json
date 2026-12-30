@@ -3,19 +3,19 @@
   "known_injuries": {
     "3": [],
     "8": [
-      "John Collins (Out)",
-      "Cade Cunningham (Out)",
+      "Taurean Prince (Out)",
       "Jalen Duren (Out)",
-      "Taurean Prince (Out)"
+      "Cade Cunningham (Out)",
+      "John Collins (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "2": [],
     "21": [
-      "Dillon Brooks (Out)",
+      "Mark Williams (Out)",
       "Koa Peat (Out)",
-      "Mark Williams (Out)"
+      "Dillon Brooks (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)"
@@ -27,21 +27,21 @@
     ],
     "26": [
       "Josh Green (Out)",
-      "Jusuf Nurkic (Out)",
-      "Darryn Peterson (Out)"
+      "Darryn Peterson (Out)",
+      "Jusuf Nurkic (Out)"
     ],
     "27": [
-      "Justin Champagnie (Out)",
       "Moses Moody (Out)",
       "Kristaps Porzingis (Out)",
-      "Tristan Vukcevic (Out)",
-      "Jamir Watkins (Out)"
+      "Justin Champagnie (Out)",
+      "Jamir Watkins (Out)",
+      "Tristan Vukcevic (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
       "Stephen Curry (Out)",
       "Anthony Davis (Out)",
-      "De'Anthony Melton (Out)"
+      "De'Anthony Melton (Out)",
+      "Jimmy Butler III (Out)"
     ],
     "10": [],
     "18": [
@@ -58,7 +58,7 @@
     "8133122_OVER"
   ],
   "last_poly_scan_ts": 1798620133.2781353,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
