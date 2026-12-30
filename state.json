@@ -17,45 +17,45 @@
       "Devin Carter (Out)"
     ],
     "21": [
-      "Koa Peat (Out)",
       "Mark Williams (Out)",
-      "Dillon Brooks (Out)"
+      "Dillon Brooks (Out)",
+      "Koa Peat (Out)"
     ],
     "20": [
+      "LeBron James (Out)",
       "Ariel Hukporti (Out)",
-      "Joel Embiid (Out)",
-      "LeBron James (Out)"
+      "Joel Embiid (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
+      "Trayce Jackson-Davis (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Kawhi Leonard (Out)"
     ],
     "26": [
-      "Jusuf Nurkic (Out)",
+      "Darryn Peterson (Out)",
       "Josh Green (Out)",
-      "Darryn Peterson (Out)"
+      "Jusuf Nurkic (Out)"
     ],
     "27": [
-      "Kristaps Porzingis (Out)",
-      "Tristan Vukcevic (Out)",
       "Justin Champagnie (Out)",
-      "Kyshawn George (Out)",
-      "Moses Moody (Out)",
-      "Jamir Watkins (Out)",
+      "Draymond Green (Out)",
       "Will Riley (Out)",
-      "Draymond Green (Out)"
+      "Kyshawn George (Out)",
+      "Tristan Vukcevic (Out)",
+      "Moses Moody (Out)",
+      "Kristaps Porzingis (Out)",
+      "Jamir Watkins (Out)"
     ],
     "9": [
+      "De'Anthony Melton (Out)",
       "Anthony Davis (Out)",
       "Stephen Curry (Out)",
-      "Jimmy Butler III (Out)",
-      "De'Anthony Melton (Out)"
+      "Jimmy Butler III (Out)"
     ],
     "10": [],
     "18": [
-      "Mohamed Diawara (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -104,7 +104,7 @@
     "8132978_OVER"
   ],
   "last_poly_scan_ts": 1798662096.329476,
-  "last_heartbeat_hour": 21,
+  "last_heartbeat_hour": 22,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
