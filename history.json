@@ -13815,6 +13815,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8133008_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-30",
+      "market": "AST",
+      "player": "Derrick White",
+      "norm_name": "derrick white",
+      "match": "BOS vs CHI",
+      "side": "OVER / YES",
+      "line": 4.5,
+      "odds": 1.72,
+      "ask_cents": 58.0,
+      "model_prob": 67.5,
+      "value_pct": 16.4,
+      "proj": 5.44,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "8139670_UNDER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-30",
+      "market": "PTS",
+      "player": "Khaman Maluach",
+      "norm_name": "khaman maluach",
+      "match": "PHX vs PHI",
+      "side": "UNDER",
+      "line": 8.5,
+      "odds": 1.69,
+      "ask_cents": 59.0,
+      "model_prob": 68.4,
+      "value_pct": 15.9,
+      "proj": 6.06,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
