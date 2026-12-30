@@ -3,18 +3,18 @@
   "known_injuries": {
     "3": [],
     "8": [
+      "Jalen Duren (Out)",
       "Taurean Prince (Out)",
-      "John Collins (Out)",
       "Cade Cunningham (Out)",
-      "Jalen Duren (Out)"
+      "John Collins (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "2": [],
     "21": [
-      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
+      "Mark Williams (Out)",
       "Koa Peat (Out)"
     ],
     "20": [
@@ -22,26 +22,26 @@
     ],
     "28": [
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)",
-      "Kawhi Leonard (Out)"
+      "Kawhi Leonard (Out)",
+      "Trayce Jackson-Davis (Out)"
     ],
     "26": [
       "Jusuf Nurkic (Out)",
-      "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Darryn Peterson (Out)"
     ],
     "27": [
-      "Tristan Vukcevic (Out)",
+      "Jamir Watkins (Out)",
       "Moses Moody (Out)",
-      "Justin Champagnie (Out)",
       "Kristaps Porzingis (Out)",
-      "Jamir Watkins (Out)"
+      "Tristan Vukcevic (Out)",
+      "Justin Champagnie (Out)"
     ],
     "9": [
-      "Stephen Curry (Out)",
-      "De'Anthony Melton (Out)",
       "Jimmy Butler III (Out)",
-      "Anthony Davis (Out)"
+      "Stephen Curry (Out)",
+      "Anthony Davis (Out)",
+      "De'Anthony Melton (Out)"
     ],
     "10": [],
     "18": [
@@ -79,7 +79,7 @@
     "8133089_OVER"
   ],
   "last_poly_scan_ts": 1798641438.3871975,
-  "last_heartbeat_hour": 15,
+  "last_heartbeat_hour": 16,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
