@@ -17,9 +17,9 @@
       "Devin Carter (Out)"
     ],
     "21": [
+      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
-      "Koa Peat (Out)",
-      "Mark Williams (Out)"
+      "Koa Peat (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)"
@@ -30,24 +30,25 @@
       "Trayce Jackson-Davis (Out)"
     ],
     "26": [
-      "Darryn Peterson (Out)",
+      "Josh Green (Out)",
       "Jusuf Nurkic (Out)",
-      "Josh Green (Out)"
+      "Darryn Peterson (Out)"
     ],
     "27": [
-      "Jamir Watkins (Out)",
-      "Kyshawn George (Out)",
-      "Kristaps Porzingis (Out)",
-      "Justin Champagnie (Out)",
       "Tristan Vukcevic (Out)",
+      "Justin Champagnie (Out)",
+      "Will Riley (Out)",
+      "Jamir Watkins (Out)",
+      "Kristaps Porzingis (Out)",
+      "Kyshawn George (Out)",
       "Moses Moody (Out)",
-      "Will Riley (Out)"
+      "Draymond Green (Out)"
     ],
     "9": [
-      "De'Anthony Melton (Out)",
-      "Jimmy Butler III (Out)",
       "Anthony Davis (Out)",
-      "Stephen Curry (Out)"
+      "De'Anthony Melton (Out)",
+      "Stephen Curry (Out)",
+      "Jimmy Butler III (Out)"
     ],
     "10": [],
     "18": [
@@ -56,45 +57,49 @@
     ]
   },
   "alerted_poly_keys": [
-    "8131404_OVER",
-    "8131151_UNDER",
     "8132951_OVER",
-    "8131396_OVER",
-    "8133992_OVER",
-    "8133125_OVER",
-    "8133107_OVER",
-    "8139670_UNDER",
-    "8142477_UNDER",
-    "8135601_OVER",
-    "8132996_OVER",
-    "8133969_OVER",
-    "8137931_OVER",
-    "8133017_OVER",
+    "8133089_OVER",
+    "8133008_OVER",
+    "8133104_UNDER",
+    "8133122_OVER",
+    "8136493_UNDER",
+    "8136836_OVER",
     "8132987_UNDER",
     "8131415_OVER",
-    "8132394_OVER",
+    "8131404_OVER",
     "8131599_OVER",
-    "8136493_UNDER",
-    "8133089_OVER",
-    "8133995_OVER",
-    "8132959_OVER",
-    "8133122_OVER",
-    "8139693_OVER",
-    "8137425_OVER",
-    "8135996_OVER",
-    "8133116_OVER",
-    "8134447_OVER",
-    "8133008_OVER",
+    "8142477_UNDER",
     "8133080_UNDER",
-    "8133014_OVER",
+    "8133002_OVER",
+    "8134447_OVER",
+    "8133116_OVER",
+    "8131151_UNDER",
+    "8137931_OVER",
+    "8132959_OVER",
+    "8135601_OVER",
+    "8133969_OVER",
+    "8139693_OVER",
+    "8135996_OVER",
     "8135962_OVER",
+    "8132996_OVER",
+    "8137425_OVER",
+    "8133995_OVER",
+    "8133107_OVER",
+    "8131396_OVER",
+    "8132978_OVER",
+    "8132394_OVER",
+    "8133014_OVER",
+    "8139677_OVER",
+    "8133125_OVER",
+    "8139670_UNDER",
     "8133083_UNDER",
-    "8133104_UNDER",
     "8132423_OVER",
-    "8133113_OVER"
+    "8133992_OVER",
+    "8133113_OVER",
+    "8133017_OVER"
   ],
-  "last_poly_scan_ts": 1798656867.665087,
-  "last_heartbeat_hour": 19,
+  "last_poly_scan_ts": 1798659497.8562014,
+  "last_heartbeat_hour": 20,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
