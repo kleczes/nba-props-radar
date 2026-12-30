@@ -3,50 +3,50 @@
   "known_injuries": {
     "3": [],
     "8": [
-      "Jalen Duren (Out)",
+      "Taurean Prince (Out)",
       "John Collins (Out)",
       "Cade Cunningham (Out)",
-      "Taurean Prince (Out)"
+      "Jalen Duren (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "2": [],
     "21": [
-      "Dillon Brooks (Out)",
+      "Mark Williams (Out)",
       "Koa Peat (Out)",
-      "Mark Williams (Out)"
+      "Dillon Brooks (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
+      "Kawhi Leonard (Out)",
       "Trayce Jackson-Davis (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
       "Darryn Peterson (Out)",
+      "Josh Green (Out)",
       "Jusuf Nurkic (Out)"
     ],
     "27": [
-      "Tristan Vukcevic (Out)",
+      "Justin Champagnie (Out)",
+      "Moses Moody (Out)",
       "Jamir Watkins (Out)",
       "Kristaps Porzingis (Out)",
-      "Justin Champagnie (Out)",
-      "Moses Moody (Out)"
+      "Tristan Vukcevic (Out)"
     ],
     "9": [
-      "Stephen Curry (Out)",
-      "Jimmy Butler III (Out)",
       "De'Anthony Melton (Out)",
-      "Anthony Davis (Out)"
+      "Anthony Davis (Out)",
+      "Stephen Curry (Out)",
+      "Jimmy Butler III (Out)"
     ],
     "10": [],
     "18": [
-      "Miles McBride (Out)",
-      "Mohamed Diawara (Out)"
+      "Mohamed Diawara (Out)",
+      "Miles McBride (Out)"
     ]
   },
   "alerted_poly_keys": [
