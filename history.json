@@ -13773,6 +13773,48 @@
       "won": null,
       "profit_u": null,
       "status": null
+    },
+    {
+      "id": "8139693_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-30",
+      "market": "REB",
+      "player": "Josh Giddey",
+      "norm_name": "josh giddey",
+      "match": "CHI vs BOS",
+      "side": "OVER / YES",
+      "line": 6.5,
+      "odds": 2.0,
+      "ask_cents": 50.0,
+      "model_prob": 64.7,
+      "value_pct": 29.3,
+      "proj": 6.89,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
+    },
+    {
+      "id": "8137425_OVER",
+      "model_ver": "v3.1",
+      "game_date": "2026-12-30",
+      "market": "PTS",
+      "player": "Derrick White",
+      "norm_name": "derrick white",
+      "match": "BOS vs CHI",
+      "side": "OVER / YES",
+      "line": 13.5,
+      "odds": 1.92,
+      "ask_cents": 52.0,
+      "model_prob": 63.1,
+      "value_pct": 21.4,
+      "proj": 14.6,
+      "settled": false,
+      "actual": null,
+      "won": null,
+      "profit_u": null,
+      "status": null
     }
   ]
 }
