@@ -3,9 +3,9 @@
   "known_injuries": {
     "3": [],
     "8": [
-      "Cade Cunningham (Out)",
       "Jalen Duren (Out)",
       "Taurean Prince (Out)",
+      "Cade Cunningham (Out)",
       "John Collins (Out)"
     ],
     "4": [
@@ -13,9 +13,9 @@
     ],
     "2": [],
     "21": [
-      "Dillon Brooks (Out)",
       "Koa Peat (Out)",
-      "Mark Williams (Out)"
+      "Mark Williams (Out)",
+      "Dillon Brooks (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)"
@@ -27,20 +27,20 @@
     ],
     "26": [
       "Jusuf Nurkic (Out)",
-      "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Darryn Peterson (Out)"
     ],
     "27": [
+      "Tristan Vukcevic (Out)",
+      "Moses Moody (Out)",
       "Justin Champagnie (Out)",
       "Kristaps Porzingis (Out)",
-      "Tristan Vukcevic (Out)",
-      "Jamir Watkins (Out)",
-      "Moses Moody (Out)"
+      "Jamir Watkins (Out)"
     ],
     "9": [
-      "Stephen Curry (Out)",
       "Jimmy Butler III (Out)",
       "Anthony Davis (Out)",
+      "Stephen Curry (Out)",
       "De'Anthony Melton (Out)"
     ],
     "10": [],
@@ -50,30 +50,33 @@
     ]
   },
   "alerted_poly_keys": [
-    "8133113_OVER",
-    "8133122_OVER",
-    "8133995_OVER",
-    "8133089_OVER",
-    "8135962_OVER",
-    "8133969_OVER",
-    "8133116_OVER",
-    "8132996_OVER",
-    "8131396_OVER",
     "8133014_OVER",
-    "8131415_OVER",
-    "8133992_OVER",
-    "8133107_OVER",
-    "8133083_UNDER",
-    "8136493_UNDER",
-    "8133017_OVER",
-    "8137931_OVER",
-    "8135996_OVER",
+    "8132951_OVER",
+    "8133122_OVER",
+    "8133113_OVER",
+    "8133969_OVER",
     "8132423_OVER",
+    "8135996_OVER",
     "8134447_OVER",
+    "8133995_OVER",
+    "8132996_OVER",
+    "8133992_OVER",
+    "8137931_OVER",
     "8132987_UNDER",
-    "8131404_OVER"
+    "8133107_OVER",
+    "8131415_OVER",
+    "8131404_OVER",
+    "8133083_UNDER",
+    "8133116_OVER",
+    "8135962_OVER",
+    "8133089_OVER",
+    "8131396_OVER",
+    "8133080_UNDER",
+    "8132959_OVER",
+    "8136493_UNDER",
+    "8133017_OVER"
   ],
-  "last_poly_scan_ts": 1798630197.3172135,
+  "last_poly_scan_ts": 1798635386.0856571,
   "last_heartbeat_hour": 13,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
