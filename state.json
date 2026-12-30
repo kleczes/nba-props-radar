@@ -3,27 +3,27 @@
   "known_injuries": {
     "3": [],
     "8": [
-      "Taurean Prince (Out)",
       "Jalen Duren (Out)",
+      "John Collins (Out)",
       "Cade Cunningham (Out)",
-      "John Collins (Out)"
+      "Taurean Prince (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "2": [],
     "21": [
-      "Mark Williams (Out)",
+      "Dillon Brooks (Out)",
       "Koa Peat (Out)",
-      "Dillon Brooks (Out)"
+      "Mark Williams (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)"
     ],
     "28": [
+      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)",
-      "Kawhi Leonard (Out)"
+      "Trayce Jackson-Davis (Out)"
     ],
     "26": [
       "Josh Green (Out)",
@@ -31,34 +31,43 @@
       "Jusuf Nurkic (Out)"
     ],
     "27": [
-      "Moses Moody (Out)",
+      "Tristan Vukcevic (Out)",
+      "Jamir Watkins (Out)",
       "Kristaps Porzingis (Out)",
       "Justin Champagnie (Out)",
-      "Jamir Watkins (Out)",
-      "Tristan Vukcevic (Out)"
+      "Moses Moody (Out)"
     ],
     "9": [
       "Stephen Curry (Out)",
-      "Anthony Davis (Out)",
+      "Jimmy Butler III (Out)",
       "De'Anthony Melton (Out)",
-      "Jimmy Butler III (Out)"
+      "Anthony Davis (Out)"
     ],
     "10": [],
     "18": [
-      "Mohamed Diawara (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ]
   },
   "alerted_poly_keys": [
+    "8132423_OVER",
+    "8133014_OVER",
+    "8133113_OVER",
+    "8133107_OVER",
     "8131404_OVER",
-    "8131415_OVER",
+    "8133992_OVER",
     "8131396_OVER",
+    "8133017_OVER",
     "8133969_OVER",
-    "8134447_OVER",
-    "8133122_OVER"
+    "8132987_UNDER",
+    "8132996_OVER",
+    "8135996_OVER",
+    "8131415_OVER",
+    "8133122_OVER",
+    "8134447_OVER"
   ],
-  "last_poly_scan_ts": 1798620133.2781353,
-  "last_heartbeat_hour": 10,
+  "last_poly_scan_ts": 1798625642.6212368,
+  "last_heartbeat_hour": 11,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
