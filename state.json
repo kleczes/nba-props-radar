@@ -9,8 +9,8 @@
     "15": [
       "Myles Turner (Out)",
       "Ryan Rollins (Out)",
-      "Jaime Jaquez Jr. (Out)",
-      "Kyle Kuzma (Out)"
+      "Kyle Kuzma (Out)",
+      "Jaime Jaquez Jr. (Out)"
     ],
     "7": [
       "Rui Hachimura (Out)",
@@ -19,32 +19,32 @@
       "Spencer Jones (Out)"
     ],
     "24": [
-      "Jayden Quaintance (Out)",
+      "De'Aaron Fox (Out)",
       "Keldon Johnson (Out)",
-      "De'Aaron Fox (Out)"
+      "Jayden Quaintance (Out)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
+      "Quenton Jackson (Out)",
       "Ben Sheppard (Out)",
-      "Quenton Jackson (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "23": [
       "De'Andre Hunter (Out)",
-      "Leaky Black (Out)",
       "Gabe Vincent (Out)",
-      "Ben Simmons (Out)"
+      "Ben Simmons (Out)",
+      "Leaky Black (Out)"
     ],
     "12": [
-      "Baba Miller (Out)",
+      "Jordan Miller (Out)",
       "Bradley Beal (Out)",
-      "Jordan Miller (Out)"
+      "Baba Miller (Out)"
     ],
     "16": [
+      "Joan Beringer (Out)",
       "Bones Hyland (Out)",
+      "Jonathan Kuminga (Out)",
       "Jaylen Clark (Out)",
       "Anthony Edwards (Out)",
-      "Jonathan Kuminga (Out)",
-      "Joan Beringer (Out)",
       "Terrence Shannon Jr. (Out)"
     ],
     "3": [
@@ -58,24 +58,24 @@
       "Jaylon Tyson (Out)"
     ],
     "1": [
-      "Jalen Johnson (Out)",
-      "Asa Newell (Out)",
-      "Henri Veesaar (Out)",
       "Aaron Wiggins (Out)",
       "Jock Landale (Out)",
-      "Mouhamed Gueye (Out)"
+      "Henri Veesaar (Out)",
+      "Mouhamed Gueye (Out)",
+      "Jalen Johnson (Out)",
+      "Asa Newell (Out)"
     ],
     "25": [
-      "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)",
+      "Cason Wallace (Out)",
       "Chet Holmgren (Out)",
       "Thomas Sorber (Out)",
-      "Cason Wallace (Out)"
+      "Jalen Williams (Out)",
+      "Ajay Mitchell (Out)"
     ],
     "13": [],
     "18": [
-      "Mohamed Diawara (Out)",
       "OG Anunoby (Out)",
+      "Mohamed Diawara (Out)",
       "Landry Shamet (Out)",
       "Miles McBride (Out)"
     ],
@@ -86,12 +86,12 @@
       "Mark Williams (Out)"
     ],
     "19": [
-      "Jonathan Isaac (Out)",
       "Franz Wagner (Out)",
-      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)",
       "Paolo Banchero (Out)",
       "Goga Bitadze (Out)",
-      "Izaiyah Nelson (Out)"
+      "Jonathan Isaac (Out)",
+      "Noah Penda (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -207,7 +207,7 @@
     "8149772_UNDER"
   ],
   "last_poly_scan_ts": 1798749053.6976454,
-  "last_heartbeat_hour": 21,
+  "last_heartbeat_hour": 22,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798706463.149629
 }
