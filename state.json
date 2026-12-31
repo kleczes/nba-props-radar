@@ -2,14 +2,14 @@
   "game_date": "2026-12-31",
   "known_injuries": {
     "30": [
-      "Kon Knueppel (Out)",
-      "Coby White (Out)"
+      "Coby White (Out)",
+      "Kon Knueppel (Out)"
     ],
     "15": [
+      "Myles Turner (Out)",
       "Jaime Jaquez Jr. (Out)",
       "Ryan Rollins (Out)",
-      "Kyle Kuzma (Out)",
-      "Myles Turner (Out)"
+      "Kyle Kuzma (Out)"
     ],
     "7": [
       "Derrick Jones Jr. (Out)",
@@ -28,88 +28,93 @@
       "Ben Sheppard (Out)"
     ],
     "23": [
-      "Ben Simmons (Out)",
-      "Gabe Vincent (Out)",
       "Leaky Black (Out)",
-      "Keegan Murray (Out)"
+      "Gabe Vincent (Out)",
+      "Keegan Murray (Out)",
+      "Ben Simmons (Out)"
     ],
     "12": [
+      "Bradley Beal (Out)",
       "Jordan Miller (Out)",
-      "Darius Garland (Out)",
-      "Bradley Beal (Out)"
+      "Darius Garland (Out)"
     ],
     "16": [
+      "Jonathan Kuminga (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Bones Hyland (Out)",
-      "Joan Beringer (Out)",
-      "Anthony Edwards (Out)",
       "Jaylen Clark (Out)",
-      "Jonathan Kuminga (Out)"
+      "Anthony Edwards (Out)",
+      "Joan Beringer (Out)",
+      "Bones Hyland (Out)"
     ],
     "3": [],
     "17": [
       "Nolan Traore (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "1": [
-      "Mouhamed Gueye (Out)",
       "Henri Veesaar (Out)",
-      "Jalen Johnson (Out)",
+      "Asa Newell (Out)",
       "Aaron Wiggins (Out)",
-      "Asa Newell (Out)"
+      "Jalen Johnson (Out)",
+      "Mouhamed Gueye (Out)"
     ],
     "25": [
       "Chet Holmgren (Out)",
+      "Thomas Sorber (Out)",
       "Jalen Williams (Out)",
       "Cason Wallace (Out)",
-      "Thomas Sorber (Out)",
       "Ajay Mitchell (Out)"
     ],
     "13": [],
     "18": [
-      "Miles McBride (Out)",
-      "Mohamed Diawara (Out)"
+      "Mohamed Diawara (Out)",
+      "Miles McBride (Out)"
     ],
     "14": [],
     "21": [
-      "Dillon Brooks (Out)",
       "Koa Peat (Out)",
+      "Dillon Brooks (Out)",
       "Mark Williams (Out)"
     ],
     "19": [
+      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)",
       "Goga Bitadze (Out)",
-      "Paolo Banchero (Out)",
       "Jonathan Isaac (Out)",
       "Franz Wagner (Out)",
-      "Noah Penda (Out)",
-      "Izaiyah Nelson (Out)"
+      "Paolo Banchero (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8151358_UNDER",
-    "8150858_OVER",
-    "8151564_UNDER",
-    "8151394_OVER",
-    "8154195_OVER",
-    "8149426_OVER",
-    "8151574_UNDER",
-    "8150809_OVER",
-    "8154152_OVER",
     "8152972_UNDER",
+    "8151350_UNDER",
+    "8149772_UNDER",
+    "8154152_OVER",
+    "8151322_UNDER",
+    "8151574_UNDER",
+    "8158161_OVER",
+    "8154369_OVER",
     "8151366_OVER",
     "8151447_OVER",
+    "8150858_OVER",
     "8152941_UNDER",
+    "8154205_UNDER",
+    "8151564_UNDER",
+    "8149426_OVER",
+    "8154195_OVER",
+    "8148901_OVER",
+    "8158708_OVER",
+    "8151358_UNDER",
     "8152940_OVER",
-    "8151350_UNDER",
-    "8148909_OVER",
-    "8151322_UNDER",
-    "8149772_UNDER"
+    "8150809_OVER",
+    "8151394_OVER",
+    "8148909_OVER"
   ],
-  "last_poly_scan_ts": 1798723387.59299,
-  "last_heartbeat_hour": 15,
+  "last_poly_scan_ts": 1798729505.4711616,
+  "last_heartbeat_hour": 16,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798706463.149629
 }
