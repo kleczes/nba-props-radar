@@ -6,9 +6,9 @@
       "Michael Porter Jr. (Out)"
     ],
     "8": [
-      "Taurean Prince (Out)",
       "Cade Cunningham (Out)",
-      "John Collins (Out)"
+      "John Collins (Out)",
+      "Taurean Prince (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
@@ -17,52 +17,52 @@
       "Devin Carter (Out)"
     ],
     "21": [
-      "Mark Williams (Out)",
       "Dillon Brooks (Out)",
+      "Mark Williams (Out)",
       "Koa Peat (Out)"
     ],
     "20": [
-      "LeBron James (Out)",
       "Joel Embiid (Out)",
-      "Ariel Hukporti (Out)"
+      "Ariel Hukporti (Out)",
+      "LeBron James (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
       "Trayce Jackson-Davis (Out)",
       "Scottie Barnes (Out)",
+      "Kawhi Leonard (Out)",
       "Immanuel Quickley (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
-      "Jaxson Hayes (Out)",
+      "Jusuf Nurkic (Out)",
       "Darryn Peterson (Out)",
-      "Jusuf Nurkic (Out)"
+      "Josh Green (Out)",
+      "Jaxson Hayes (Out)"
     ],
     "27": [
-      "Jamir Watkins (Out)",
-      "Kristaps Porzingis (Out)",
+      "Will Riley (Out)",
+      "Kyshawn George (Out)",
       "Justin Champagnie (Out)",
+      "Moses Moody (Out)",
+      "Jamir Watkins (Out)",
       "Tristan Vukcevic (Out)",
       "Draymond Green (Out)",
-      "Kyshawn George (Out)",
-      "Moses Moody (Out)",
-      "Will Riley (Out)"
+      "Kristaps Porzingis (Out)"
     ],
     "9": [
-      "Stephen Curry (Out)",
-      "Jimmy Butler III (Out)",
+      "Gary Payton II (Out)",
       "Anthony Davis (Out)",
+      "Stephen Curry (Out)",
       "De'Anthony Melton (Out)",
-      "Gary Payton II (Out)"
+      "Jimmy Butler III (Out)"
     ],
     "10": [
-      "Fred VanVleet (Out)",
       "Tari Eason (Out)",
-      "Kevin Durant (Out)"
+      "Kevin Durant (Out)",
+      "Fred VanVleet (Out)"
     ],
     "18": [
-      "Mohamed Diawara (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -176,7 +176,7 @@
     "8133017_OVER"
   ],
   "last_poly_scan_ts": 1798681545.3069344,
-  "last_heartbeat_hour": 2,
+  "last_heartbeat_hour": 3,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
