@@ -6,15 +6,15 @@
       "Kon Knueppel (Out)"
     ],
     "15": [
-      "Jaime Jaquez Jr. (Out)",
-      "Ryan Rollins (Out)",
       "Myles Turner (Out)",
-      "Kyle Kuzma (Out)"
+      "Jaime Jaquez Jr. (Out)",
+      "Kyle Kuzma (Out)",
+      "Ryan Rollins (Out)"
     ],
     "7": [
-      "Trevon Brazile (Out)",
-      "Derrick Jones Jr. (Out)",
       "Rui Hachimura (Out)",
+      "Derrick Jones Jr. (Out)",
+      "Trevon Brazile (Out)",
       "Spencer Jones (Out)"
     ],
     "24": [
@@ -23,83 +23,93 @@
       "De'Aaron Fox (Out)"
     ],
     "11": [
+      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
-      "Tyrese Haliburton (Out)",
-      "Ben Sheppard (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "23": [
-      "Ben Simmons (Out)",
       "Leaky Black (Out)",
-      "Keegan Murray (Out)",
-      "Gabe Vincent (Out)"
+      "Gabe Vincent (Out)",
+      "Ben Simmons (Out)",
+      "Keegan Murray (Out)"
     ],
     "12": [
-      "Darius Garland (Out)",
       "Bradley Beal (Out)",
-      "Jordan Miller (Out)"
+      "Jordan Miller (Out)",
+      "Darius Garland (Out)"
     ],
     "16": [
-      "Terrence Shannon Jr. (Out)",
-      "Joan Beringer (Out)",
-      "Jaylen Clark (Out)",
       "Anthony Edwards (Out)",
+      "Terrence Shannon Jr. (Out)",
+      "Jaylen Clark (Out)",
+      "Jonathan Kuminga (Out)",
       "Bones Hyland (Out)",
-      "Jonathan Kuminga (Out)"
+      "Joan Beringer (Out)"
     ],
     "3": [],
     "17": [
       "Nolan Traore (Out)"
     ],
     "5": [
-      "Nae'Qwan Tomlin (Out)",
-      "Jaylon Tyson (Out)"
+      "Jaylon Tyson (Out)",
+      "Nae'Qwan Tomlin (Out)"
     ],
     "1": [
-      "Aaron Wiggins (Out)",
       "Henri Veesaar (Out)",
-      "Mouhamed Gueye (Out)",
+      "Aaron Wiggins (Out)",
       "Asa Newell (Out)",
+      "Mouhamed Gueye (Out)",
       "Jalen Johnson (Out)"
     ],
     "25": [
-      "Chet Holmgren (Out)",
       "Cason Wallace (Out)",
+      "Chet Holmgren (Out)",
+      "Ajay Mitchell (Out)",
       "Thomas Sorber (Out)",
-      "Jalen Williams (Out)",
-      "Ajay Mitchell (Out)"
+      "Jalen Williams (Out)"
     ],
     "13": [],
     "18": [
-      "Miles McBride (Out)",
-      "Mohamed Diawara (Out)"
+      "Mohamed Diawara (Out)",
+      "Miles McBride (Out)"
     ],
     "14": [],
     "21": [
       "Mark Williams (Out)",
-      "Dillon Brooks (Out)",
-      "Koa Peat (Out)"
+      "Koa Peat (Out)",
+      "Dillon Brooks (Out)"
     ],
     "19": [
-      "Goga Bitadze (Out)",
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)",
-      "Paolo Banchero (Out)",
       "Franz Wagner (Out)",
+      "Izaiyah Nelson (Out)",
+      "Goga Bitadze (Out)",
+      "Paolo Banchero (Out)",
+      "Noah Penda (Out)",
       "Jonathan Isaac (Out)"
     ]
   },
   "alerted_poly_keys": [
-    "8150809_OVER",
-    "8151447_OVER",
-    "8151574_UNDER",
-    "8151394_OVER",
     "8151358_UNDER",
-    "8148909_OVER",
+    "8150858_OVER",
+    "8151564_UNDER",
+    "8151394_OVER",
+    "8154195_OVER",
+    "8149426_OVER",
+    "8151574_UNDER",
+    "8150809_OVER",
+    "8154152_OVER",
+    "8152972_UNDER",
     "8151366_OVER",
-    "8151564_UNDER"
+    "8151447_OVER",
+    "8152941_UNDER",
+    "8152940_OVER",
+    "8151350_UNDER",
+    "8148909_OVER",
+    "8151322_UNDER",
+    "8149772_UNDER"
   ],
-  "last_poly_scan_ts": 1798717147.338798,
-  "last_heartbeat_hour": 13,
+  "last_poly_scan_ts": 1798723387.59299,
+  "last_heartbeat_hour": 14,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798706463.149629
 }
