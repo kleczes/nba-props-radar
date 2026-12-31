@@ -2,12 +2,12 @@
   "game_date": "2026-12-30",
   "known_injuries": {
     "3": [
-      "Saddiq Bey (Out)",
-      "Michael Porter Jr. (Out)"
+      "Michael Porter Jr. (Out)",
+      "Saddiq Bey (Out)"
     ],
     "8": [
-      "John Collins (Out)",
       "Cade Cunningham (Out)",
+      "John Collins (Out)",
       "Taurean Prince (Out)"
     ],
     "4": [
@@ -18,8 +18,8 @@
     ],
     "21": [
       "Mark Williams (Out)",
-      "Koa Peat (Out)",
-      "Dillon Brooks (Out)"
+      "Dillon Brooks (Out)",
+      "Koa Peat (Out)"
     ],
     "20": [
       "Ariel Hukporti (Out)",
@@ -27,40 +27,40 @@
       "Joel Embiid (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
-      "Immanuel Quickley (Out)",
+      "Trayce Jackson-Davis (Out)",
       "Scottie Barnes (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Kawhi Leonard (Out)",
+      "Immanuel Quickley (Out)"
     ],
     "26": [
-      "Josh Green (Out)",
+      "Darryn Peterson (Out)",
       "Jusuf Nurkic (Out)",
-      "Darryn Peterson (Out)"
+      "Josh Green (Out)"
     ],
     "27": [
-      "Justin Champagnie (Out)",
-      "Draymond Green (Out)",
+      "Kristaps Porzingis (Out)",
+      "Kyshawn George (Out)",
       "Tristan Vukcevic (Out)",
       "Jamir Watkins (Out)",
-      "Will Riley (Out)",
-      "Kyshawn George (Out)",
-      "Kristaps Porzingis (Out)",
-      "Moses Moody (Out)"
+      "Draymond Green (Out)",
+      "Justin Champagnie (Out)",
+      "Moses Moody (Out)",
+      "Will Riley (Out)"
     ],
     "9": [
       "Stephen Curry (Out)",
-      "De'Anthony Melton (Out)",
       "Gary Payton II (Out)",
       "Jimmy Butler III (Out)",
+      "De'Anthony Melton (Out)",
       "Anthony Davis (Out)"
     ],
     "10": [
-      "Kevin Durant (Out)",
-      "Fred VanVleet (Out)"
+      "Fred VanVleet (Out)",
+      "Kevin Durant (Out)"
     ],
     "18": [
-      "Miles McBride (Out)",
-      "Mohamed Diawara (Out)"
+      "Mohamed Diawara (Out)",
+      "Miles McBride (Out)"
     ]
   },
   "alerted_poly_keys": [
