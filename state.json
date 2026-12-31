@@ -6,9 +6,9 @@
       "Michael Porter Jr. (Out)"
     ],
     "8": [
-      "Taurean Prince (Out)",
       "John Collins (Out)",
-      "Cade Cunningham (Out)"
+      "Cade Cunningham (Out)",
+      "Taurean Prince (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
@@ -17,50 +17,50 @@
       "Devin Carter (Out)"
     ],
     "21": [
-      "Dillon Brooks (Out)",
       "Mark Williams (Out)",
-      "Koa Peat (Out)"
+      "Koa Peat (Out)",
+      "Dillon Brooks (Out)"
     ],
     "20": [
-      "Joel Embiid (Out)",
+      "Ariel Hukporti (Out)",
       "LeBron James (Out)",
-      "Ariel Hukporti (Out)"
+      "Joel Embiid (Out)"
     ],
     "28": [
-      "Scottie Barnes (Out)",
       "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)",
-      "Immanuel Quickley (Out)"
+      "Immanuel Quickley (Out)",
+      "Scottie Barnes (Out)",
+      "Trayce Jackson-Davis (Out)"
     ],
     "26": [
-      "Darryn Peterson (Out)",
+      "Josh Green (Out)",
       "Jusuf Nurkic (Out)",
-      "Josh Green (Out)"
+      "Darryn Peterson (Out)"
     ],
     "27": [
-      "Kristaps Porzingis (Out)",
-      "Kyshawn George (Out)",
-      "Tristan Vukcevic (Out)",
       "Justin Champagnie (Out)",
       "Draymond Green (Out)",
-      "Moses Moody (Out)",
+      "Tristan Vukcevic (Out)",
       "Jamir Watkins (Out)",
-      "Will Riley (Out)"
+      "Will Riley (Out)",
+      "Kyshawn George (Out)",
+      "Kristaps Porzingis (Out)",
+      "Moses Moody (Out)"
     ],
     "9": [
       "Stephen Curry (Out)",
       "De'Anthony Melton (Out)",
+      "Gary Payton II (Out)",
       "Jimmy Butler III (Out)",
-      "Anthony Davis (Out)",
-      "Gary Payton II (Out)"
+      "Anthony Davis (Out)"
     ],
     "10": [
       "Kevin Durant (Out)",
       "Fred VanVleet (Out)"
     ],
     "18": [
-      "Mohamed Diawara (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -138,7 +138,7 @@
     "8132996_OVER"
   ],
   "last_poly_scan_ts": 1798674863.484431,
-  "last_heartbeat_hour": 0,
+  "last_heartbeat_hour": 1,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798620133.2781353
 }
