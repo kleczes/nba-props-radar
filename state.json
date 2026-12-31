@@ -2,90 +2,90 @@
   "game_date": "2026-12-31",
   "known_injuries": {
     "30": [
-      "Coby White (Out)",
-      "Kon Knueppel (Out)"
+      "Kon Knueppel (Out)",
+      "Coby White (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
       "Jaime Jaquez Jr. (Out)",
+      "Ryan Rollins (Out)",
       "Kyle Kuzma (Out)",
-      "Ryan Rollins (Out)"
+      "Myles Turner (Out)"
     ],
     "7": [
-      "Rui Hachimura (Out)",
       "Derrick Jones Jr. (Out)",
       "Trevon Brazile (Out)",
-      "Spencer Jones (Out)"
+      "Spencer Jones (Out)",
+      "Rui Hachimura (Out)"
     ],
     "24": [
       "Jayden Quaintance (Out)",
-      "Keldon Johnson (Out)",
-      "De'Aaron Fox (Out)"
+      "De'Aaron Fox (Out)",
+      "Keldon Johnson (Out)"
     ],
     "11": [
-      "Ben Sheppard (Out)",
+      "Tyrese Haliburton (Out)",
       "Quenton Jackson (Out)",
-      "Tyrese Haliburton (Out)"
+      "Ben Sheppard (Out)"
     ],
     "23": [
-      "Leaky Black (Out)",
-      "Gabe Vincent (Out)",
       "Ben Simmons (Out)",
+      "Gabe Vincent (Out)",
+      "Leaky Black (Out)",
       "Keegan Murray (Out)"
     ],
     "12": [
-      "Bradley Beal (Out)",
       "Jordan Miller (Out)",
-      "Darius Garland (Out)"
+      "Darius Garland (Out)",
+      "Bradley Beal (Out)"
     ],
     "16": [
-      "Anthony Edwards (Out)",
       "Terrence Shannon Jr. (Out)",
-      "Jaylen Clark (Out)",
-      "Jonathan Kuminga (Out)",
       "Bones Hyland (Out)",
-      "Joan Beringer (Out)"
+      "Joan Beringer (Out)",
+      "Anthony Edwards (Out)",
+      "Jaylen Clark (Out)",
+      "Jonathan Kuminga (Out)"
     ],
     "3": [],
     "17": [
       "Nolan Traore (Out)"
     ],
     "5": [
-      "Jaylon Tyson (Out)",
-      "Nae'Qwan Tomlin (Out)"
+      "Nae'Qwan Tomlin (Out)",
+      "Jaylon Tyson (Out)"
     ],
     "1": [
-      "Henri Veesaar (Out)",
-      "Aaron Wiggins (Out)",
-      "Asa Newell (Out)",
       "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)"
+      "Henri Veesaar (Out)",
+      "Jalen Johnson (Out)",
+      "Aaron Wiggins (Out)",
+      "Asa Newell (Out)"
     ],
     "25": [
-      "Cason Wallace (Out)",
       "Chet Holmgren (Out)",
-      "Ajay Mitchell (Out)",
+      "Jalen Williams (Out)",
+      "Cason Wallace (Out)",
       "Thomas Sorber (Out)",
-      "Jalen Williams (Out)"
+      "Ajay Mitchell (Out)"
     ],
     "13": [],
     "18": [
-      "Mohamed Diawara (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ],
     "14": [],
     "21": [
-      "Mark Williams (Out)",
+      "Dillon Brooks (Out)",
       "Koa Peat (Out)",
-      "Dillon Brooks (Out)"
+      "Mark Williams (Out)"
     ],
     "19": [
-      "Franz Wagner (Out)",
-      "Izaiyah Nelson (Out)",
       "Goga Bitadze (Out)",
       "Paolo Banchero (Out)",
+      "Jonathan Isaac (Out)",
+      "Franz Wagner (Out)",
       "Noah Penda (Out)",
-      "Jonathan Isaac (Out)"
+      "Izaiyah Nelson (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -109,7 +109,7 @@
     "8149772_UNDER"
   ],
   "last_poly_scan_ts": 1798723387.59299,
-  "last_heartbeat_hour": 14,
+  "last_heartbeat_hour": 15,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798706463.149629
 }
