@@ -5,8 +5,8 @@
       "Ariel Hukporti (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
       "Kyle Kuzma (Out)",
+      "Myles Turner (Out)",
       "Jaime Jaquez Jr. (Out)"
     ],
     "8": [
@@ -15,50 +15,50 @@
       "Taurean Prince (Out)"
     ],
     "19": [
-      "Izaiyah Nelson (Out)",
-      "Goga Bitadze (Out)",
       "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)",
       "Franz Wagner (Out)",
       "Jonathan Isaac (Out)",
+      "Goga Bitadze (Out)",
       "Paolo Banchero (Out)"
     ],
     "27": [
-      "Kristaps Porzingis (Out)",
-      "Kyshawn George (Out)",
-      "Tristan Vukcevic (Out)",
-      "Jamir Watkins (Out)",
-      "Draymond Green (Out)",
+      "Justin Champagnie (Out)",
       "Moses Moody (Out)",
-      "Justin Champagnie (Out)"
+      "Kristaps Porzingis (Out)",
+      "Draymond Green (Out)",
+      "Tristan Vukcevic (Out)",
+      "Kyshawn George (Out)",
+      "Jamir Watkins (Out)"
     ],
     "10": [],
     "24": [
+      "Keldon Johnson (Out)",
       "Jayden Quaintance (Out)",
-      "De'Aaron Fox (Out)",
-      "Keldon Johnson (Out)"
+      "De'Aaron Fox (Out)"
     ],
     "12": [
-      "Bradley Beal (Out)",
-      "Jordan Miller (Out)"
+      "Jordan Miller (Out)",
+      "Bradley Beal (Out)"
     ],
     "28": [
-      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
+      "Kawhi Leonard (Out)",
       "Trayce Jackson-Davis (Out)"
     ],
     "6": [
+      "P.J. Washington (Out)",
+      "Jett Howard (Out)",
       "Dereck Lively II (Out)",
       "Tobi Lawal (Out)",
-      "Kyrie Irving (Out)",
-      "Jett Howard (Out)",
-      "P.J. Washington (Out)"
+      "Kyrie Irving (Out)"
     ],
     "26": [
-      "Jusuf Nurkic (Out)",
-      "Darryn Peterson (Out)",
       "Jaxson Hayes (Out)",
       "Ace Bailey (Out)",
-      "Josh Green (Out)"
+      "Josh Green (Out)",
+      "Darryn Peterson (Out)",
+      "Jusuf Nurkic (Out)"
     ],
     "2": []
   },
@@ -185,7 +185,7 @@
     "8170568_UNDER"
   ],
   "last_poly_scan_ts": 1798815371.856721,
-  "last_heartbeat_hour": 15,
+  "last_heartbeat_hour": 16,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798792814.8833168
 }
