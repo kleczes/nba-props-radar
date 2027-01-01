@@ -5,43 +5,43 @@
       "Ariel Hukporti (Out)"
     ],
     "15": [
-      "Myles Turner (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Kyle Kuzma (Out)"
+      "Kyle Kuzma (Out)",
+      "Myles Turner (Out)"
     ],
     "8": [
-      "John Collins (Out)",
       "Cade Cunningham (Out)",
-      "Taurean Prince (Out)"
+      "Taurean Prince (Out)",
+      "John Collins (Out)"
     ],
     "19": [
-      "Goga Bitadze (Out)",
-      "Noah Penda (Out)",
-      "Franz Wagner (Out)",
-      "Jonathan Isaac (Out)",
       "Izaiyah Nelson (Out)",
-      "Paolo Banchero (Out)"
+      "Paolo Banchero (Out)",
+      "Goga Bitadze (Out)",
+      "Jonathan Isaac (Out)",
+      "Franz Wagner (Out)",
+      "Noah Penda (Out)"
     ],
     "27": [
-      "Kristaps Porzingis (Out)",
-      "Kyshawn George (Out)",
-      "Justin Champagnie (Out)",
       "Draymond Green (Out)",
       "Jamir Watkins (Out)",
+      "Kyshawn George (Out)",
+      "Kristaps Porzingis (Out)",
       "Tristan Vukcevic (Out)",
-      "Moses Moody (Out)"
+      "Moses Moody (Out)",
+      "Justin Champagnie (Out)"
     ],
     "10": [],
     "24": [
+      "Stephon Castle (Out)",
       "Keldon Johnson (Out)",
-      "Julian Champagnie (Out)",
-      "Jayden Quaintance (Out)",
       "De'Aaron Fox (Out)",
-      "Stephon Castle (Out)"
+      "Jayden Quaintance (Out)",
+      "Julian Champagnie (Out)"
     ],
     "12": [
-      "Darius Garland (Out)",
       "Bradley Beal (Out)",
+      "Darius Garland (Out)",
       "Baba Miller (Out)",
       "Jordan Miller (Out)"
     ],
@@ -51,23 +51,23 @@
       "Trayce Jackson-Davis (Out)"
     ],
     "6": [
-      "Jett Howard (Out)",
-      "Dereck Lively II (Out)",
       "P.J. Washington (Out)",
       "Kyrie Irving (Out)",
+      "Dereck Lively II (Out)",
+      "Jett Howard (Out)",
       "Tobi Lawal (Out)"
     ],
     "26": [
+      "Jaxson Hayes (Out)",
+      "Darryn Peterson (Out)",
       "Josh Green (Out)",
       "Jusuf Nurkic (Out)",
-      "Ace Bailey (Out)",
-      "Darryn Peterson (Out)",
-      "Jaxson Hayes (Out)"
+      "Ace Bailey (Out)"
     ],
     "2": [
-      "Jayson Tatum (Out)",
+      "Mitchell Robinson (Out)",
       "Devin Carter (Out)",
-      "Mitchell Robinson (Out)"
+      "Jayson Tatum (Out)"
     ]
   },
   "alerted_poly_keys": [
@@ -252,7 +252,7 @@
     "8177420_OVER"
   ],
   "last_poly_scan_ts": 1798831888.4105663,
-  "last_heartbeat_hour": 20,
+  "last_heartbeat_hour": 21,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798792814.8833168
 }
