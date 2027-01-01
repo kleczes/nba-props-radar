@@ -5,9 +5,9 @@
       "Ariel Hukporti (Out)"
     ],
     "15": [
-      "Kyle Kuzma (Out)",
+      "Jaime Jaquez Jr. (Out)",
       "Myles Turner (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Kyle Kuzma (Out)"
     ],
     "8": [
       "Cade Cunningham (Out)",
@@ -15,50 +15,50 @@
       "Taurean Prince (Out)"
     ],
     "19": [
-      "Izaiyah Nelson (Out)",
-      "Noah Penda (Out)",
+      "Paolo Banchero (Out)",
+      "Franz Wagner (Out)",
       "Goga Bitadze (Out)",
       "Jonathan Isaac (Out)",
-      "Franz Wagner (Out)",
-      "Paolo Banchero (Out)"
+      "Noah Penda (Out)",
+      "Izaiyah Nelson (Out)"
     ],
     "27": [
+      "Kyshawn George (Out)",
+      "Tristan Vukcevic (Out)",
+      "Draymond Green (Out)",
       "Moses Moody (Out)",
       "Jamir Watkins (Out)",
-      "Kyshawn George (Out)",
-      "Justin Champagnie (Out)",
-      "Draymond Green (Out)",
-      "Tristan Vukcevic (Out)",
-      "Kristaps Porzingis (Out)"
+      "Kristaps Porzingis (Out)",
+      "Justin Champagnie (Out)"
     ],
     "10": [],
     "24": [
       "Keldon Johnson (Out)",
-      "Jayden Quaintance (Out)",
-      "De'Aaron Fox (Out)"
+      "De'Aaron Fox (Out)",
+      "Jayden Quaintance (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)"
     ],
     "28": [
       "Scottie Barnes (Out)",
-      "Kawhi Leonard (Out)",
-      "Trayce Jackson-Davis (Out)"
+      "Trayce Jackson-Davis (Out)",
+      "Kawhi Leonard (Out)"
     ],
     "6": [
       "Tobi Lawal (Out)",
-      "Jett Howard (Out)",
       "P.J. Washington (Out)",
       "Kyrie Irving (Out)",
+      "Jett Howard (Out)",
       "Dereck Lively II (Out)"
     ],
     "26": [
-      "Darryn Peterson (Out)",
-      "Jaxson Hayes (Out)",
-      "Josh Green (Out)",
       "Ace Bailey (Out)",
-      "Jusuf Nurkic (Out)"
+      "Josh Green (Out)",
+      "Jusuf Nurkic (Out)",
+      "Darryn Peterson (Out)",
+      "Jaxson Hayes (Out)"
     ],
     "2": []
   },
@@ -189,7 +189,7 @@
     "8169541_OVER"
   ],
   "last_poly_scan_ts": 1798820799.46431,
-  "last_heartbeat_hour": 17,
+  "last_heartbeat_hour": 18,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798792814.8833168
 }
