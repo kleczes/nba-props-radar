@@ -5,60 +5,60 @@
       "Ariel Hukporti (Out)"
     ],
     "15": [
-      "Kyle Kuzma (Out)",
+      "Jaime Jaquez Jr. (Out)",
       "Myles Turner (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Kyle Kuzma (Out)"
     ],
     "8": [
+      "John Collins (Out)",
       "Cade Cunningham (Out)",
-      "Taurean Prince (Out)",
-      "John Collins (Out)"
+      "Taurean Prince (Out)"
     ],
     "19": [
-      "Goga Bitadze (Out)",
       "Franz Wagner (Out)",
-      "Jonathan Isaac (Out)",
       "Paolo Banchero (Out)",
-      "Noah Penda (Out)",
-      "Izaiyah Nelson (Out)"
+      "Izaiyah Nelson (Out)",
+      "Jonathan Isaac (Out)",
+      "Goga Bitadze (Out)",
+      "Noah Penda (Out)"
     ],
     "27": [
-      "Moses Moody (Out)",
-      "Justin Champagnie (Out)",
-      "Tristan Vukcevic (Out)",
-      "Draymond Green (Out)",
       "Kyshawn George (Out)",
+      "Justin Champagnie (Out)",
+      "Kristaps Porzingis (Out)",
+      "Moses Moody (Out)",
+      "Tristan Vukcevic (Out)",
       "Jamir Watkins (Out)",
-      "Kristaps Porzingis (Out)"
+      "Draymond Green (Out)"
     ],
     "10": [],
     "24": [
-      "Keldon Johnson (Out)",
+      "Jayden Quaintance (Out)",
       "De'Aaron Fox (Out)",
-      "Jayden Quaintance (Out)"
+      "Keldon Johnson (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)"
     ],
     "28": [
-      "Trayce Jackson-Davis (Out)",
       "Kawhi Leonard (Out)",
-      "Scottie Barnes (Out)"
+      "Scottie Barnes (Out)",
+      "Trayce Jackson-Davis (Out)"
     ],
     "6": [
-      "P.J. Washington (Out)",
       "Jett Howard (Out)",
-      "Tobi Lawal (Out)",
+      "P.J. Washington (Out)",
       "Kyrie Irving (Out)",
-      "Dereck Lively II (Out)"
+      "Dereck Lively II (Out)",
+      "Tobi Lawal (Out)"
     ],
     "26": [
-      "Jaxson Hayes (Out)",
-      "Ace Bailey (Out)",
+      "Darryn Peterson (Out)",
       "Jusuf Nurkic (Out)",
       "Josh Green (Out)",
-      "Darryn Peterson (Out)"
+      "Ace Bailey (Out)",
+      "Jaxson Hayes (Out)"
     ],
     "2": []
   },
@@ -153,7 +153,7 @@
     "8168035_OVER"
   ],
   "last_poly_scan_ts": 1798798723.664778,
-  "last_heartbeat_hour": 11,
+  "last_heartbeat_hour": 12,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798792814.8833168
 }
