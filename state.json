@@ -5,60 +5,60 @@
       "Ariel Hukporti (Out)"
     ],
     "15": [
-      "Kyle Kuzma (Out)",
       "Jaime Jaquez Jr. (Out)",
-      "Myles Turner (Out)"
+      "Myles Turner (Out)",
+      "Kyle Kuzma (Out)"
     ],
     "8": [
-      "John Collins (Out)",
       "Taurean Prince (Out)",
+      "John Collins (Out)",
       "Cade Cunningham (Out)"
     ],
     "19": [
-      "Goga Bitadze (Out)",
-      "Franz Wagner (Out)",
-      "Noah Penda (Out)",
       "Jonathan Isaac (Out)",
-      "Paolo Banchero (Out)",
-      "Izaiyah Nelson (Out)"
+      "Noah Penda (Out)",
+      "Franz Wagner (Out)",
+      "Izaiyah Nelson (Out)",
+      "Goga Bitadze (Out)",
+      "Paolo Banchero (Out)"
     ],
     "27": [
-      "Draymond Green (Out)",
-      "Jamir Watkins (Out)",
-      "Justin Champagnie (Out)",
       "Moses Moody (Out)",
-      "Tristan Vukcevic (Out)",
+      "Justin Champagnie (Out)",
+      "Draymond Green (Out)",
       "Kyshawn George (Out)",
-      "Kristaps Porzingis (Out)"
+      "Kristaps Porzingis (Out)",
+      "Jamir Watkins (Out)",
+      "Tristan Vukcevic (Out)"
     ],
     "10": [],
     "24": [
-      "Jayden Quaintance (Out)",
       "Keldon Johnson (Out)",
-      "De'Aaron Fox (Out)"
+      "De'Aaron Fox (Out)",
+      "Jayden Quaintance (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)"
     ],
     "28": [
+      "Kawhi Leonard (Out)",
       "Trayce Jackson-Davis (Out)",
-      "Scottie Barnes (Out)",
-      "Kawhi Leonard (Out)"
+      "Scottie Barnes (Out)"
     ],
     "6": [
-      "Dereck Lively II (Out)",
-      "Jett Howard (Out)",
       "Kyrie Irving (Out)",
-      "Tobi Lawal (Out)",
-      "P.J. Washington (Out)"
+      "Dereck Lively II (Out)",
+      "P.J. Washington (Out)",
+      "Jett Howard (Out)",
+      "Tobi Lawal (Out)"
     ],
     "26": [
-      "Jusuf Nurkic (Out)",
-      "Jaxson Hayes (Out)",
       "Ace Bailey (Out)",
+      "Josh Green (Out)",
       "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Jaxson Hayes (Out)",
+      "Jusuf Nurkic (Out)"
     ],
     "2": []
   },
@@ -171,7 +171,7 @@
     "8168436_UNDER"
   ],
   "last_poly_scan_ts": 1798809713.0853763,
-  "last_heartbeat_hour": 14,
+  "last_heartbeat_hour": 15,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798792814.8833168
 }
