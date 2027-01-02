@@ -10,15 +10,15 @@
       "Jaylon Tyson (Out)"
     ],
     "7": [
-      "Kris Dunn (Suspension)",
       "Rui Hachimura (Out)",
       "Spencer Jones (Out)",
-      "Derrick Jones Jr. (Out)"
+      "Derrick Jones Jr. (Out)",
+      "Kris Dunn (Suspension)"
     ],
     "11": [
-      "Tyrese Haliburton (Out)",
+      "Ben Sheppard (Out)",
       "Quenton Jackson (Out)",
-      "Ben Sheppard (Out)"
+      "Tyrese Haliburton (Out)"
     ],
     "18": [
       "Jordan Clarkson (Out)",
@@ -27,67 +27,67 @@
     ],
     "14": [],
     "6": [
-      "Jett Howard (Out)",
       "Kyrie Irving (Out)",
+      "P.J. Washington (Out)",
+      "Jett Howard (Out)",
       "Tobi Lawal (Out)",
-      "Dereck Lively II (Out)",
-      "P.J. Washington (Out)"
+      "Dereck Lively II (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "13": [],
     "16": [
-      "Joan Beringer (Out)",
-      "Jaylen Clark (Out)",
-      "Anthony Edwards (Out)",
-      "Bones Hyland (Out)",
+      "Terrence Shannon Jr. (Out)",
       "Jonathan Kuminga (Out)",
-      "Terrence Shannon Jr. (Out)"
+      "Jaylen Clark (Out)",
+      "Joan Beringer (Out)",
+      "Bones Hyland (Out)",
+      "Anthony Edwards (Out)"
     ],
     "3": [],
     "26": [
+      "Darryn Peterson (Out)",
       "Josh Green (Out)",
-      "Jusuf Nurkic (Out)",
-      "Darryn Peterson (Out)"
+      "Jusuf Nurkic (Out)"
     ],
     "1": [
-      "Mouhamed Gueye (Out)",
-      "Jalen Johnson (Out)",
-      "Jock Landale (Out)",
       "Asa Newell (Out)",
+      "Aaron Wiggins (Out)",
+      "Jalen Johnson (Out)",
       "Henri Veesaar (Out)",
-      "Aaron Wiggins (Out)"
+      "Jock Landale (Out)",
+      "Mouhamed Gueye (Out)"
     ],
     "25": [
-      "Chet Holmgren (Out)",
       "Ajay Mitchell (Out)",
-      "Thomas Sorber (Out)",
       "Cason Wallace (Out)",
-      "Jalen Williams (Out)"
+      "Chet Holmgren (Out)",
+      "Jalen Williams (Out)",
+      "Thomas Sorber (Out)"
     ],
     "17": [
       "Nolan Traore (Out)"
     ],
     "23": [
-      "Leaky Black (Out)",
       "Ben Simmons (Out)",
-      "Gabe Vincent (Out)"
+      "Gabe Vincent (Out)",
+      "Leaky Black (Out)"
     ],
     "21": [
-      "Dillon Brooks (Out)",
       "Koa Peat (Out)",
+      "Dillon Brooks (Out)",
       "Mark Williams (Out)"
     ],
     "22": [
-      "Vit Krejci (Out)",
-      "Shaedon Sharpe (Out)"
+      "Shaedon Sharpe (Out)",
+      "Vit Krejci (Out)"
     ],
     "9": [
-      "Jimmy Butler III (Out)",
-      "De'Anthony Melton (Out)",
       "Gary Payton II (Out)",
-      "Brandin Podziemski (Out)"
+      "Jimmy Butler III (Out)",
+      "Brandin Podziemski (Out)",
+      "De'Anthony Melton (Out)"
     ],
     "2": []
   },
@@ -218,7 +218,7 @@
     "8192385_OVER"
   ],
   "last_poly_scan_ts": 1798878614.0101254,
-  "last_heartbeat_hour": 9,
+  "last_heartbeat_hour": 10,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798878614.0101254
 }
