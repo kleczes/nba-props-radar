@@ -2,18 +2,18 @@
   "game_date": "2027-01-02",
   "known_injuries": {
     "30": [
-      "Coby White (Out)",
-      "Kon Knueppel (Out)"
+      "Kon Knueppel (Out)",
+      "Coby White (Out)"
     ],
     "5": [
       "Nae'Qwan Tomlin (Out)",
       "Jaylon Tyson (Out)"
     ],
     "7": [
-      "Spencer Jones (Out)",
-      "Derrick Jones Jr. (Out)",
       "Kris Dunn (Suspension)",
-      "Rui Hachimura (Out)"
+      "Derrick Jones Jr. (Out)",
+      "Rui Hachimura (Out)",
+      "Spencer Jones (Out)"
     ],
     "11": [
       "Tyrese Haliburton (Out)",
@@ -21,58 +21,58 @@
       "Quenton Jackson (Out)"
     ],
     "18": [
-      "Mohamed Diawara (Out)",
       "Jordan Clarkson (Out)",
-      "Miles McBride (Out)"
+      "Miles McBride (Out)",
+      "Mohamed Diawara (Out)"
     ],
     "14": [],
     "6": [
       "P.J. Washington (Out)",
-      "Dereck Lively II (Out)",
       "Jett Howard (Out)",
-      "Tobi Lawal (Out)",
-      "Kyrie Irving (Out)"
+      "Kyrie Irving (Out)",
+      "Dereck Lively II (Out)",
+      "Tobi Lawal (Out)"
     ],
     "4": [
       "Jalen Smith (Out)"
     ],
     "13": [],
     "16": [
-      "Joan Beringer (Out)",
       "Jaylen Clark (Out)",
+      "Jonathan Kuminga (Out)",
+      "Joan Beringer (Out)",
       "Terrence Shannon Jr. (Out)",
       "Bones Hyland (Out)",
-      "Jonathan Kuminga (Out)",
       "Anthony Edwards (Out)"
     ],
     "3": [],
     "26": [
-      "Jusuf Nurkic (Out)",
+      "Josh Green (Out)",
       "Darryn Peterson (Out)",
-      "Josh Green (Out)"
+      "Jusuf Nurkic (Out)"
     ],
     "1": [
-      "Mouhamed Gueye (Out)",
-      "Henri Veesaar (Out)",
-      "Jalen Johnson (Out)",
+      "Aaron Wiggins (Out)",
       "Asa Newell (Out)",
-      "Jock Landale (Out)",
-      "Aaron Wiggins (Out)"
+      "Mouhamed Gueye (Out)",
+      "Jalen Johnson (Out)",
+      "Henri Veesaar (Out)",
+      "Jock Landale (Out)"
     ],
     "25": [
-      "Ajay Mitchell (Out)",
       "Jalen Williams (Out)",
-      "Cason Wallace (Out)",
       "Chet Holmgren (Out)",
-      "Thomas Sorber (Out)"
+      "Thomas Sorber (Out)",
+      "Cason Wallace (Out)",
+      "Ajay Mitchell (Out)"
     ],
     "17": [
       "Nolan Traore (Out)"
     ],
     "23": [
-      "Ben Simmons (Out)",
+      "Leaky Black (Out)",
       "Gabe Vincent (Out)",
-      "Leaky Black (Out)"
+      "Ben Simmons (Out)"
     ],
     "21": [
       "Koa Peat (Out)",
@@ -85,9 +85,9 @@
     ],
     "9": [
       "Gary Payton II (Out)",
-      "De'Anthony Melton (Out)",
+      "Brandin Podziemski (Out)",
       "Jimmy Butler III (Out)",
-      "Brandin Podziemski (Out)"
+      "De'Anthony Melton (Out)"
     ],
     "2": []
   },
