@@ -7,10 +7,10 @@
       "VJ Edgecombe (Out)"
     ],
     "15": [
-      "Ryan Rollins (Out)",
-      "Myles Turner (Out)",
+      "Jaime Jaquez Jr. (Out)",
       "Kyle Kuzma (Out)",
-      "Jaime Jaquez Jr. (Out)"
+      "Myles Turner (Out)",
+      "Ryan Rollins (Out)"
     ],
     "8": [
       "Cade Cunningham (Out)",
@@ -18,65 +18,65 @@
       "Taurean Prince (Out)"
     ],
     "19": [
-      "Noah Penda (Out)",
       "Jonathan Isaac (Out)",
-      "Izaiyah Nelson (Out)",
-      "Goga Bitadze (Out)",
+      "Noah Penda (Out)",
       "Paolo Banchero (Out)",
-      "Franz Wagner (Out)"
+      "Izaiyah Nelson (Out)",
+      "Franz Wagner (Out)",
+      "Goga Bitadze (Out)"
     ],
     "27": [
       "Kyshawn George (Out)",
-      "Jamir Watkins (Out)",
-      "Moses Moody (Out)",
       "Draymond Green (Out)",
-      "Will Riley (Out)",
-      "Justin Champagnie (Out)",
       "Tristan Vukcevic (Out)",
-      "Kristaps Porzingis (Out)"
+      "Kristaps Porzingis (Out)",
+      "Jamir Watkins (Out)",
+      "Justin Champagnie (Out)",
+      "Moses Moody (Out)",
+      "Will Riley (Out)"
     ],
     "10": [
       "Marcus Smart (Out)"
     ],
     "24": [
-      "De'Aaron Fox (Out)",
-      "Keldon Johnson (Out)",
-      "Stephon Castle (Out)",
       "Jayden Quaintance (Out)",
-      "Julian Champagnie (Out)"
+      "Stephon Castle (Out)",
+      "Julian Champagnie (Out)",
+      "De'Aaron Fox (Out)",
+      "Keldon Johnson (Out)"
     ],
     "12": [
-      "Jordan Miller (Out)",
       "Darius Garland (Out)",
-      "Baba Miller (Out)",
-      "Bradley Beal (Out)"
+      "Bradley Beal (Out)",
+      "Jordan Miller (Out)",
+      "Baba Miller (Out)"
     ],
     "28": [
-      "Trayce Jackson-Davis (Out)",
       "Jakob Poeltl (Out)",
+      "Kawhi Leonard (Out)",
       "Scottie Barnes (Out)",
-      "Kawhi Leonard (Out)"
+      "Trayce Jackson-Davis (Out)"
     ],
     "6": [
-      "Dereck Lively II (Out)",
-      "Cooper Flagg (Out)",
       "Kyrie Irving (Out)",
-      "Daniel Gafford (Out)",
       "Jett Howard (Out)",
-      "P.J. Washington (Out)",
+      "Daniel Gafford (Out)",
+      "Cooper Flagg (Out)",
+      "Dereck Lively II (Out)",
       "Caleb Martin (Out)",
-      "Tobi Lawal (Out)"
+      "Tobi Lawal (Out)",
+      "P.J. Washington (Out)"
     ],
     "26": [
-      "Jusuf Nurkic (Out)",
+      "Jaxson Hayes (Out)",
+      "Darryn Peterson (Out)",
       "Josh Green (Out)",
       "Ace Bailey (Out)",
-      "Darryn Peterson (Out)",
-      "Jaxson Hayes (Out)"
+      "Jusuf Nurkic (Out)"
     ],
     "2": [
-      "Mitchell Robinson (Out)",
       "Devin Carter (Out)",
+      "Mitchell Robinson (Out)",
       "Jayson Tatum (Out)"
     ]
   },
@@ -304,7 +304,7 @@
     "8168049_OVER"
   ],
   "last_poly_scan_ts": 1798854245.001686,
-  "last_heartbeat_hour": 2,
+  "last_heartbeat_hour": 3,
   "no_games_notified": true,
   "last_settle_attempt_ts": 1798792814.8833168
 }
